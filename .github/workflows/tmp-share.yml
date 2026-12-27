@@ -5,7 +5,7 @@ jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: share, res: share2, ref: 9ca2b93f9415d3937b2cbb868d7bbfc58184da5d } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: share, res: share3, ref: 1db3ce2643917720b117be98f38075234391c9ae } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
@@ -35,11 +35,11 @@ jobs:
           disk-size: 12288M
           script: |
             adb install -r $(find a -name '*.apk' | head -1)
-            timeout 900 node t/tmp-check/${{ matrix.name }}.mjs out/${{ matrix.name }}
+            timeout 1300 node t/tmp-check/${{ matrix.name }}.mjs out/${{ matrix.name }}
       - name: keep results
         if: always()
         run: |
           mkdir -p out/${{ matrix.name }}; tail -150 build.log > out/${{ matrix.name }}/build.txt
-          cd out && git init -q && git checkout -q -b tmp/gemma-results-share2 && git add -A
+          cd out && git init -q && git checkout -q -b tmp/gemma-results-share3 && git add -A
           git -c user.name=ci -c user.email=ci@localhost commit -qm results
           git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD
