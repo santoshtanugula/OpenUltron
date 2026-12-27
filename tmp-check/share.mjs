@@ -32,35 +32,18 @@ const FAKE = `AbortSignal.any ??= (l) => { const c = new AbortController(); for 
 const sent = async (n) => { const b = await ev(`window.__sent.at(-1) ?? ''`); writeFileSync(`${out}/${n}.json`, b); const pic = b.match(/data:image\/jpeg;base64,([^"]+)/); if (pic) writeFileSync(`${out}/${n}-sent.jpg`, Buffer.from(pic[1], 'base64')); log(`sent ${b.length}: ` + b.replace(/base64,[^"]+/, 'base64…').match(/The user shared[\s\S]{0,700}/)?.[0]); };
 const key = `(() => { const l = JSON.parse(localStorage.getItem('ultron.phone') || '{}'); return Object.keys(l).join() })()`;
 
+const answer = async (n, q) => { log(await click(q)); await wait(5); let b = ''; const t = Date.now(); for (let i = 0; i < 30; i++) { await wait(8); const now = await card(); if (now === b && !/Thinking/.test(now)) break; b = now; } log(`${Math.round((Date.now() - t) / 1000)} s`); await look(n); };
 try {
   adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm size 1080x2340'); adb('shell wm density 420'); await wait(5);
-  const up = () => { try { return adb('shell pidof com.ultron.phone').trim(); } catch { return ''; } };
-  // does it always start again after it was stopped?
-  for (let k = 0; k < 6; k++) {
-    if (k % 2) share(`${ME} -t text/plain --es android.intent.extra.TEXT 'try ${k}'`); else adb('shell am start -n com.ultron.phone/.MainActivity');
-    await wait(k ? 8 : 25); const a = up(); await wait(5); log(`start ${k}: ${a || 'NOT RUNNING'} ${up() || 'NOT RUNNING'}`); if (!up()) shot('start-' + k);
-    adb('shell am force-stop com.ultron.phone'); await wait(2);
-  }
-  logcat();
-  adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(15); await attach();
-  await ev(FAKE);
-  share(`${ME} -t text/plain --es android.intent.extra.TEXT 'hello there'`); await wait(4); log(await click('Sum it up')); await wait(4);
-  log(await click('AI key')); await wait(1); log(await click('OpenRouter')); await wait(1); if (await ev(`!document.querySelector('.pu input')`) === true) { log('again'); log(await click('OpenRouter')); await wait(1); } shot('5-key');
-  log(await ev(`(async () => { const i = document.querySelector('.pu input, .jv-drawer input'); if (!i) return 'no input: ' + (document.querySelector('.pu')?.innerText ?? ''); Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(i, 'sk-or-made-up-key-for-a-test-0000000000'); i.dispatchEvent(new Event('input', { bubbles: true })); await new Promise((r) => setTimeout(r, 500)); const b = [...document.querySelectorAll('.pu button')].map((b) => b.innerText).join(' / '); return b; })()`));
-  log(await click('Add')); await wait(4); shot('5b-key');
-  log(await click('Close setup')); await click('Back'); await wait(1); await click('Close setup'); await wait(1);
-  adb('push t/tmp-check/files/menu.jpg /sdcard/Download/menu.jpg'); adb('push t/tmp-check/files/bill.pdf /sdcard/Download/bill.pdf');
-  await files('menu.jpg', '10-photo'); log(await click('Translate')); await wait(6); await sent('photo');
-  await files('bill.pdf', '11-pdf'); log(await click('What must I do')); await wait(6); await sent('pdf'); shot('11-pdf-answer');
-  await ev(`window.fetch = window.__real`);
+  adb('push t/tmp-check/files/menu.jpg /sdcard/Download/menu.jpg');
+  adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach();
   log(await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronbrain|gemmaget').then(() => 'started', String)`));
-  let st = ''; for (let i = 0; i < 40; i++) { await wait(5); st = await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronbrain|gemmastatus').then((g) => g.state)`); if (st === 'ready' || st === 'failed') break; }
+  let st = ''; for (let i = 0; i < 100; i++) { await wait(5); st = await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronbrain|gemmastatus').then((g) => g.state)`); if (st === 'ready' || st === 'failed') break; }
   log('gemma ' + st);
-  share(`${ME} -t text/plain --es android.intent.extra.SUBJECT 'OpenUltron' --es android.intent.extra.TEXT '${LINK}'`); await wait(4);
-  log(await click('Sum it up'));
-  let before = ''; for (let i = 0; i < 30; i++) { await wait(10); const now = await card(); if (now === before && !/Thinking/.test(now)) break; before = now; }
-  await look('15-gemma'); await reads('gemma'); writeFileSync(`${out}/gemma-1.txt`, await card()); log(await click('Is it worth')); before = ''; for (let i = 0; i < 30; i++) { await wait(10); const now = await card(); if (now === before && !/Thinking/.test(now)) break; before = now; } await look('16-gemma');
-  await files('menu.jpg', '17-photo'); log(await click('Translate')); before = ''; for (let i = 0; i < 24; i++) { await wait(10); const now = await card(); if (now === before && !/Thinking/.test(now)) break; before = now; } await look('18-photo-gemma');
+  share(`${ME} -t text/plain --es android.intent.extra.SUBJECT 'OpenUltron' --es android.intent.extra.TEXT '${LINK}'`); await wait(6);
+  await answer('1-link', 'Sum it up'); await answer('2-worth', 'Is it worth');
+  share(`${ME} -t text/plain --es android.intent.extra.TEXT 'https://www.bbc.com/hindi'`); await wait(6); await reads('hindi'); await answer('3-hindi', 'Sum it up');
+  await files('menu.jpg', '4-photo'); await answer('5-photo', 'Translate');
 } catch (e) { log('STOPPED ' + e.stack); try { shot('99-stopped'); } catch {} }
 logcat();
 process.exit(0);
