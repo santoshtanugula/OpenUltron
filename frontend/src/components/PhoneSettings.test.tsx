@@ -5,6 +5,8 @@ vi.mock('@tauri-apps/api/core', () => ({ Channel: class {}, invoke: async () => 
 vi.mock('./PhoneVision', () => ({ CAM_CSS: '', openCam: vi.fn() }));
 import { loadLink } from '../lib/phone';
 import { pageBefore, PhoneSettings, WhatsNew, type SettingsPage } from './PhoneSettings';
+import { GemmaStep } from './PhoneSetup';
+import type { GemmaState } from '../lib/brain';
 import { NOTES } from '../lib/releaseNotes';
 
 type Props = Parameters<typeof PhoneSettings>[0];
@@ -59,6 +61,22 @@ it('keeps every setting reachable', () => {
   ];
   for (const [page, texts, more] of on) for (const t of texts) expect(html(page, more), page).toContain(t);
   expect(html('talk')).not.toContain('ADHD');
+});
+
+it('says why the Gemma download does not move', () => {
+  const step = (g: Partial<GemmaState>) => renderToStaticMarkup(<GemmaStep link={loadLink()} gemma={{ state: 'waiting', done: 0, lowMemory: false, ...g }} onSave={vi.fn()} />);
+  const metered = step({ why: 'wifi' });
+  expect(metered).toContain('0 of 2482 MB. Waiting for Wi‑Fi.');
+  expect(metered).toContain('Download without Wi‑Fi (2.5 GB)');
+  expect(step({ why: 'wifi', done: 0.4 })).toContain('starts over');
+  for (const [why, words] of [['internet', 'Waiting for the internet'], ['retry', 'tries again by itself'], ['phone', 'hasn’t started the download'], ['start', 'Starting…']] as const) {
+    expect(step({ why })).toContain(words);
+    expect(step({ why })).not.toContain('Waiting for Wi‑Fi');
+    expect(step({ why })).not.toContain('without Wi‑Fi');
+  }
+  expect(step({ state: 'loading', done: 0.004 })).toContain('9 of 2482 MB. You can leave Ultron, it goes on.');
+  expect(step({ state: 'loading', why: 'quiet' })).toContain('Nothing has arrived for a while');
+  expect(step({ state: 'failed', why: 'space' })).toContain('Your phone is full');
 });
 
 it('goes back one page at a time', () => {

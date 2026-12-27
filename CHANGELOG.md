@@ -14,6 +14,9 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 pause, and answers as soon as it reads as finished instead of always waiting the full
 pause. The first words are spoken sooner.
 
+**Fixed (Android):** a Gemma download that waited showed only "0%". It now shows the megabytes and
+what it waits for, and on mobile data or a hotspot you can choose to download anyway.
+
 **Fixed:** short questions ("what time is it?") were ignored with the local ears.
 
 **Fixed:** quitting the desktop app left its server running, so the next launch attached

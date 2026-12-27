@@ -7,6 +7,7 @@ import android.content.ContentValues
 import android.content.ClipboardManager
 import android.content.Context
 import android.content.Intent
+import android.net.ConnectivityManager
 import android.net.Uri
 import android.os.Build
 import android.provider.MediaStore
@@ -67,6 +68,11 @@ class GemmaArgs {
     var ask: String = ""
     var image: String = "" // base64 JPEG
     lateinit var onData: Channel
+}
+
+@InvokeArg
+class GemmaGetArgs {
+    var metered: Boolean = false // also on mobile data or a hotspot: you said so
 }
 
 @InvokeArg
@@ -234,6 +240,7 @@ class BrainPlugin(private val activity: Activity) : Plugin(activity) {
 
     @Command
     fun gemmaget(invoke: Invoke) {
+        val metered = invoke.parseArgs(GemmaGetArgs::class.java).metered
         val dir = activity.getExternalFilesDir(null) ?: return invoke.reject("This phone has no storage for it")
         downloads.remove(prefs.getLong(ID, -1))
         clearParts()
@@ -241,8 +248,8 @@ class BrainPlugin(private val activity: Activity) : Plugin(activity) {
         val r = DownloadManager.Request(Uri.parse(MODEL_URL))
             .setTitle("Gemma for Ultron")
             .setDestinationInExternalFilesDir(activity, null, "gemma.part")
-            .setAllowedOverMetered(false) // 2.5 GB: not on mobile data
-        prefs.edit().putLong(ID, downloads.enqueue(r)).remove(GPU_STRIKES).remove(FAILED).commit()
+            .setAllowedOverMetered(metered) // 2.5 GB: on mobile data only if you say so
+        prefs.edit().putLong(ID, downloads.enqueue(r)).putBoolean(METERED, metered).remove(GPU_STRIKES).remove(FAILED).commit()
         invoke.resolve()
     }
 
@@ -255,6 +262,7 @@ class BrainPlugin(private val activity: Activity) : Plugin(activity) {
         }.totalMem
         out.put("lowMemory", ram < 5_500_000_000) // phones sold as "6 GB" report a little less
         out.put("done", 0)
+        out.put("why", "")
         out.put("state", when {
             model.exists() -> "ready"
             checking -> "checking"
@@ -262,16 +270,21 @@ class BrainPlugin(private val activity: Activity) : Plugin(activity) {
                 fun num(column: String) = q.getLong(q.getColumnIndexOrThrow(column))
                 if (!q.moveToFirst()) return@use if (prefs.getBoolean(FAILED, false)) "failed" else "none"
                 out.put("done", num(DownloadManager.COLUMN_BYTES_DOWNLOADED_SO_FAR).toDouble() / SIZE)
-                when (num(DownloadManager.COLUMN_STATUS).toInt()) {
-                    DownloadManager.STATUS_SUCCESSFUL -> {
-                        val at = Uri.parse(q.getString(q.getColumnIndexOrThrow(DownloadManager.COLUMN_LOCAL_URI))).path!!
-                        check(File(at))
-                        "checking"
-                    }
-                    DownloadManager.STATUS_FAILED -> "failed"
-                    DownloadManager.STATUS_PAUSED -> "waiting"
-                    else -> "loading"
+                val status = num(DownloadManager.COLUMN_STATUS).toInt()
+                if (status == DownloadManager.STATUS_SUCCESSFUL) {
+                    val at = Uri.parse(q.getString(q.getColumnIndexOrThrow(DownloadManager.COLUMN_LOCAL_URI))).path!!
+                    check(File(at))
+                    return@use "checking"
                 }
+                val net = activity.getSystemService(Context.CONNECTIVITY_SERVICE) as ConnectivityManager
+                val quiet = System.currentTimeMillis() - num(DownloadManager.COLUMN_LAST_MODIFIED_TIMESTAMP)
+                val (state, why) = GemmaRules.now(
+                    status, num(DownloadManager.COLUMN_REASON).toInt(), quiet,
+                    online = net.activeNetwork != null,
+                    needsWifi = net.isActiveNetworkMetered && !prefs.getBoolean(METERED, false),
+                )
+                out.put("why", why)
+                state
             }
         })
         invoke.resolve(out)
@@ -458,6 +471,7 @@ class BrainPlugin(private val activity: Activity) : Plugin(activity) {
         const val SHA256 = "3bbd6af6e175fec302cf1a0ebbbf13a0dd15a446215e20abec980042d9f27415"
         const val ID = "download"
         const val FAILED = "failed"
+        const val METERED = "metered"
         const val GPU_STRIKES = "gpu_strikes"
         const val VAULT_ALIAS = "com.ultron.phone.vault"
         const val VAULT_IV = "iv"

@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { ArrowLeft, Check, KeyRound, Monitor, Smartphone, X } from 'lucide-react';
-import { cloudNames, copyPcKeys, errorText, forgetPaidPcKeys, FREE, gemmaDelete, gemmaGet, gemmaState, keyOwner, openKeyPage, pasteKey, pcKeys, tryKey, type GemmaState, type Paid, type Provider } from '../lib/brain';
+import { cloudNames, copyPcKeys, errorText, forgetPaidPcKeys, FREE, gemmaDelete, gemmaGet, gemmaState, keyOwner, openKeyPage, pasteKey, pcKeys, tryKey, type GemmaState, type GemmaWhy, type Paid, type Provider } from '../lib/brain';
 import type { PhoneLink } from '../lib/phone';
 
 export type SetupStep = 'start' | 'key' | 'gemma';
@@ -193,27 +193,43 @@ export function KeyStep({ link, onSave }: { link: PhoneLink; onSave: (l: PhoneLi
   );
 }
 
+const GEMMA_MB = 2482;
+/** What a download that doesn't move is waiting for, and what you can do. */
+const WAITS: Partial<Record<GemmaWhy, string>> = {
+  wifi: 'Waiting for Wi‑Fi. You are on mobile data or a hotspot.',
+  internet: 'Waiting for the internet. It goes on by itself.',
+  retry: 'The connection broke. Your phone tries again by itself.',
+  start: 'Starting…',
+  phone: 'Your phone hasn’t started the download yet. Check that battery saver is off, or cancel and try again.',
+  quiet: 'Nothing has arrived for a while. Check your internet.',
+};
+
 export function GemmaStep({ link, gemma, onSave, onDone }: { link: PhoneLink; gemma: GemmaState | null; onSave: (l: PhoneLink) => void; onDone?: () => void }) {
   const [note, setNote] = useState('');
   const s = gemma?.state ?? 'none';
   const pct = Math.min(100, Math.round((gemma?.done ?? 0) * 100));
-  const get = () => (setNote(''), void gemmaGet().catch((e) => setNote(errorText(e))));
+  const mb = Math.min(GEMMA_MB, Math.floor((gemma?.done ?? 0) * GEMMA_MB)); // moves long before 1% does
+  const why = gemma?.why ?? '';
+  const get = (metered = false) => (setNote(''), void gemmaGet(metered).catch((e) => setNote(errorText(e))));
   return (
     <>
       <p>Google’s free AI runs inside your phone. It answers and sees pictures without internet, and nothing you say leaves the phone. Cloud keys are smarter and easier on the battery.</p>
       {gemma?.lowMemory && s !== 'ready' && <p className="pu-warn">This phone has less than 6 GB of memory, so Gemma may be very slow or close by itself. A free key works better here.</p>}
       {(s === 'none' || s === 'failed') && (
         <>
-          {s === 'failed' && !note && <p role="status">The download didn’t finish. Try again.</p>}
-          <button className="jv-reset jv-go" onClick={get}>Download (2.5 GB, on Wi‑Fi)</button>
+          {s === 'failed' && !note && <p role="status">{why === 'space' ? 'Your phone is full. Clear 3 GB and try again.' : 'The download didn’t finish. Try again.'}</p>}
+          <button className="jv-reset jv-go" onClick={() => get()}>Download (2.5 GB, on Wi‑Fi)</button>
         </>
       )}
       {(s === 'loading' || s === 'waiting' || s === 'checking') && (
         <>
           <progress max={100} value={s === 'checking' ? 100 : pct} aria-label="Gemma download" />
           <p role="status">
-            {s === 'checking' ? 'Checking the download…' : s === 'waiting' ? `Waiting for Wi‑Fi (${pct}%)` : `${pct}%. You can leave Ultron, it goes on.`}
+            {s === 'checking' ? 'Checking the download…' : `${mb} of ${GEMMA_MB} MB. ${WAITS[why] ?? 'You can leave Ultron, it goes on.'}`}
           </p>
+          {s === 'waiting' && why === 'wifi' && (
+            <button className="jv-reset" onClick={() => get(true)}>{`Download without Wi‑Fi (2.5 GB${mb ? ', starts over' : ''})`}</button>
+          )}
         </>
       )}
       {s === 'ready' && (
