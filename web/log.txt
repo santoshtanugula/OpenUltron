@@ -1,0 +1,29 @@
+Mozilla/5.0 (Linux; Android 14; sdk_gphone64_x86_64 Build/UE1A.230829.050; wv) AppleWebKit/537.36 (KHTML, like Gecko) Version/4.0 Chrome/113.0.5672.136 Mobile Safari/537.36 | any: e=>{let t=[...e],n=new AbortController,r=e=>i(e.target),i=e=
+clicked
+clicked
+ /  / OpenRouter
+Free · Add a key / Open OpenRouter / Paste my key / Add / NVIDIA
+Free · Add a key / Google
+Free · Add a key / Claude
+Paid · Add a key / OpenAI
+Paid · Add a key
+clicked
+Your AI keys
+
+Free ones take turns when one is busy. A paid one is used only while you switch it on, and it then answers first.
+
+OpenRouter
+Free · Key added, on
+NVIDIA
+Free · Add a key
+Google
+Free · Add a key
+Claude
+Paid · Add a key
+OpenAI
+Paid · Add a key
+clicked
+typed
+Tap the core to talk
+
+This is the stand-in AI.
