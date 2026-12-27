@@ -5,7 +5,7 @@ jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: share, res: share8, ref: 81da749c9207cfb5ad19612693b5944a8502940b } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: share, res: share9, ref: b2a3fb4f515e3feb999327770bf88ca3462b41c8 } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
@@ -40,6 +40,6 @@ jobs:
         if: always()
         run: |
           mkdir -p out/${{ matrix.name }}; tail -150 build.log > out/${{ matrix.name }}/build.txt
-          cd out && git init -q && git checkout -q -b tmp/gemma-results-share8 && git add -A
+          cd out && git init -q && git checkout -q -b tmp/gemma-results-share9 && git add -A
           git -c user.name=ci -c user.email=ci@localhost commit -qm results
           git push -qf https://x-access-token:${{ github.token }}@github.com/${{ github.repository }} HEAD

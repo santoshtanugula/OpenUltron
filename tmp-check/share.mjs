@@ -41,9 +41,9 @@ try {
   let st = ''; for (let i = 0; i < 100; i++) { await wait(5); st = await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronbrain|gemmastatus').then((g) => g.state)`); if (st === 'ready' || st === 'failed') break; }
   log('gemma ' + st);
   share(`${ME} -t text/plain --es android.intent.extra.SUBJECT 'OpenUltron' --es android.intent.extra.TEXT '${LINK}'`); await wait(6);
-  await answer('1-link', 'Sum it up'); await answer('2-worth', 'Is it worth');
-  share(`${ME} -t text/plain --es android.intent.extra.TEXT 'https://www.bbc.com/hindi'`); await wait(6); await reads('hindi'); await answer('3-hindi', 'Sum it up');
-  await files('menu.jpg', '4-photo'); await answer('5-photo', 'Translate');
+  await answer('1-link', 'Sum it up');   share(`${ME} -t text/plain --es android.intent.extra.TEXT 'https://www.bbc.com/hindi'`); await wait(6); await reads('hindi'); await answer('3-hindi', 'Sum it up');
+  await files('menu.jpg', '4-photo'); await answer('5-photo', 'Translate'); await answer('6-read', 'Read the text');
+  share(`${ME} -t text/plain --es android.intent.extra.TEXT 'Hi! Are you free for dinner on Friday at 8? Ravi'`); await wait(6); await answer('7-reply', 'Write a reply');
 } catch (e) { log('STOPPED ' + e.stack); try { shot('99-stopped'); } catch {} }
 logcat();
 process.exit(0);
