@@ -1,0 +1,13 @@
+Starting: Intent { act=android.intent.action.SEND typ=text/plain cmp=com.ultron.phone/.MainActivity (has extras) }
+## 1-cold-link: Stepwell / en.wikipedia.org / Sum it up / Explain it / Is it worth reading? / Nothing is sent until you ask. || Tap the core to talk / Good afternoon, sir || img 0x0
+clicked
+## 2-no-ai-yet: Stepwell / en.wikipedia.org / Sum it up / Explain it / Is it worth reading? || Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || img 0x0 SETUP
+
+STOPPED Error: Command failed: adb shell pidof com.ultron.phone
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:916:11)
+    at execSync (node:child_process:988:15)
+    at adb (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/share.mjs:4:20)
+    at attach (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/share.mjs:11:15)
+    at file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/share.mjs:34:142
