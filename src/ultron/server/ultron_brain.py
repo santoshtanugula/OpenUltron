@@ -872,9 +872,10 @@ def _check_local(r: httpx.Response) -> None:
             raise _NoBrain(
                 f"My offline model ({LOCAL_MODEL}) can't answer: {why}"
             ) from exc
-        raise _NoLocalModel(
-            f"My offline model isn't installed. Run: ollama pull {LOCAL_MODEL}"
-        ) from exc
+        say = f"My offline model isn't installed. Run: ollama pull {LOCAL_MODEL}"
+        if _provider_label() == "OmniRoute":  # no AI was ever set up: the other way out
+            say += f" Or, to use an AI with a free key, close me and run {SETUP_HINT}."
+        raise _NoLocalModel(say) from exc
 
 
 def _local(messages: list[dict[str, Any]]) -> dict[str, Any]:

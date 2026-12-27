@@ -340,6 +340,19 @@ def test_another_local_error_is_not_called_a_missing_model(monkeypatch):
     assert not isinstance(failed.value, ultron_brain._NoLocalModel)
 
 
+def test_no_ai_at_all_offers_the_free_key_and_the_offline_model(monkeypatch):
+    """A new user saw only the pull command (#359, #381, #384)."""
+    missing = httpx.Response(404, request=httpx.Request("POST", "http://ollama.test"))
+    monkeypatch.delenv("ULTRON_PROVIDER", raising=False)
+    with pytest.raises(ultron_brain._NoLocalModel, match=PULL) as both:
+        ultron_brain._check_local(missing)
+    assert ultron_brain.SETUP_HINT in str(both.value)
+    monkeypatch.setenv("ULTRON_PROVIDER", "gemini")  # an AI is set up already
+    with pytest.raises(ultron_brain._NoLocalModel) as one:
+        ultron_brain._check_local(missing)
+    assert "--setup" not in str(one.value)
+
+
 def test_shut_down_and_sleep_are_offered_as_different_choices():
     """A small model put the PC to sleep when asked to turn it off."""
     tools = {t["function"]["name"]: t["function"] for t in assistant_tools.TOOLS}
