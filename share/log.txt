@@ -1,0 +1,22 @@
+started
+gemma ready
+Starting: Intent { act=android.intent.action.SEND typ=text/plain cmp=com.ultron.phone/.MainActivity (has extras) }
+clicked
+146 s
+## 1-link: OpenUltron / github.com / Sum it up / Explain it / Is it worth reading? || Tap the core to talk / This system is an open-source voice AI assistant for Windows and Android. It can control your devices and perform various tasks. It offers features like real-time interaction, reminders, and screen analysis. || img 0x0
+clicked
+138 s
+## 2-worth: OpenUltron / github.com / Sum it up / Explain it / Is it worth reading? || Tap the core to talk / This tool is for users who want a personal AI assistant on their Windows or Android devices. It is for anyone seeking a free, open-source tool for enhanced productivity and device control. || img 0x0
+Starting: Intent { act=android.intent.action.SEND typ=text/plain cmp=com.ultron.phone/.MainActivity (has extras) }
+page hindi: 651534 ब्रेकिंग न्यूज़ समाचार, ताजा खबर | News, latest news, breaking news - BBC News हिंदी
+clicked
+146 s
+## 3-hindi: bbc.com / bbc.com / Sum it up / Explain it / Is it worth reading? || Tap the core to talk / It is an open-source voice AI assistant for Windows and Android. It can control your devices and perform various tasks. It offers features like real-time interaction and reminders. || img 0x0
+tapped Download
+tapped menu.jpg
+tapped Share
+tapped Ultron
+## 4-photo: Photo / Photo / What is this? / Read the text / Translate || Tap the core to talk / It is an open-source voice AI assistant for Windows and Android. It can control your devices and perform various tasks. It offers features like real-time interaction and reminders. || img 1280x960
+clicked
+114 s
+## 5-photo: Photo / Photo / What is this? / Read the text / Translate || Tap the core to talk / The text is in Spanish. I can translate it for you now. || img 1280x960
