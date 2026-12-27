@@ -30,9 +30,7 @@ try {
   share(`${ME} -t text/plain --es android.intent.extra.SUBJECT 'Stepwell' --es android.intent.extra.TEXT '${LINK}'`); await wait(25); await attach();
   await look('1-cold-link');
   log(await click('Sum it up')); await wait(8); await look('2-no-ai-yet'); log(await ev(key));
-  log(await click('Later')); await wait(1); await look('3-setup-closed');
   // a made-up key, through the app's own setup page
-  log(await ev(`import('/').catch(() => 0) && 1`));
   adb('shell am force-stop com.ultron.phone'); await wait(2); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(15); await attach();
   await look('4-normal-start');
   await ev(FAKE);
