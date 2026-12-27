@@ -1,11 +1,11 @@
-name: tmp gemma emulator
-on: { push: { branches: [tmp/gemma-emulator] } }
+name: tmp brief emulator
+on: { push: { branches: [tmp/brief-emulator] } }
 permissions: { contents: write }
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: before, ref: c811e2b442637ece11216cea558d2bc16d8aca59 }, { name: after, ref: 35ea07a53aaad8c67879c736922837d9aa89c455 } ] } }
+    strategy: { matrix: { include: [ { name: brief, ref: f6f66a1058b2ed181172d26263918967ced81d6f } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
@@ -35,7 +35,7 @@ jobs:
           disk-size: 8192M
           script: |
             adb install -r $(find a -name '*.apk' | head -1)
-            timeout 400 node t/tmp-check/drive.mjs out/${{ matrix.name }}
+            timeout 400 node t/tmp-check/brief.mjs out/${{ matrix.name }}
       - name: keep results
         if: always()
         run: |
