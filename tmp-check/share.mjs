@@ -16,7 +16,7 @@ const attach = async () => {
   ws.onmessage = (m) => { const j = JSON.parse(m.data); open.get(j.id)?.(j); };
 };
 const ev = (expression) => new Promise((r) => { open.set(++id, (j) => r(j.result?.result?.value ?? JSON.stringify(j.result))); ws.send(JSON.stringify({ id, method: 'Runtime.evaluate', params: { expression, awaitPromise: true, returnByValue: true } })); });
-const click = (t) => ev(`(() => { const b = [...document.querySelectorAll('button')].find((b) => (b.innerText || b.ariaLabel || '').includes(${JSON.stringify(t)})); b?.click(); return b ? 'clicked' : 'missing: ${t}'; })()`);
+const click = (t) => ev(`(() => { const b = [...document.querySelectorAll('button')].find((b) => (b.innerText || b.ariaLabel || '').trim().startsWith(${JSON.stringify(t)})); b?.click(); return b ? 'clicked' : 'missing: ${t}'; })()`);
 const card = () => ev(`(document.querySelector('.ps')?.innerText ?? 'no card') + ' || ' + (document.querySelector('.ph-say')?.innerText ?? '') + ' || img ' + (document.querySelector('.ps img')?.naturalWidth ?? 0) + 'x' + (document.querySelector('.ps img')?.naturalHeight ?? 0) + (document.querySelector('.pu') ? ' SETUP' : '')`);
 const look = async (n) => { log(`## ${n}: ${(await card()).replace(/\n+/g, ' / ')}`); shot(n); };
 const share = (args) => log(adb(`shell "am start ${args}"`).trim().replace(/\n/g, ' | '));
@@ -35,6 +35,7 @@ try {
   share(`${ME} -t text/plain --es android.intent.extra.SUBJECT 'OpenUltron' --es android.intent.extra.TEXT '${LINK}'`); await wait(25); await attach();
   await look('1-cold-link');
   log(await click('Sum it up')); await wait(8); await look('2-no-ai-yet'); log(await ev(key));
+  log(await click('Link my PC')); await wait(3); shot('3-scanner'); share(`${ME} -t text/plain --es android.intent.extra.TEXT 'over the scanner'`); await wait(4); shot('3b-over-scanner');
   // a made-up key, through the app's own setup page
   adb('shell am force-stop com.ultron.phone'); await wait(2); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(15); await attach();
   await look('4-normal-start');
@@ -43,7 +44,7 @@ try {
   log(await click('AI key')); await wait(1); log(await click('OpenRouter')); await wait(1); if (await ev(`!document.querySelector('.pu input')`) === true) { log('again'); log(await click('OpenRouter')); await wait(1); } shot('5-key');
   log(await ev(`(async () => { const i = document.querySelector('.pu input, .jv-drawer input'); if (!i) return 'no input: ' + (document.querySelector('.pu')?.innerText ?? ''); Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(i, 'sk-or-made-up-key-for-a-test-0000000000'); i.dispatchEvent(new Event('input', { bubbles: true })); await new Promise((r) => setTimeout(r, 500)); const b = [...document.querySelectorAll('.pu button')].map((b) => b.innerText).join(' / '); return b; })()`));
   log(await click('Add')); await wait(4); shot('5b-key');
-  log(await click('Close setup')); await wait(1);
+  log(await click('Close setup')); await click('Back'); await wait(1); await click('Close setup'); await wait(1);
   adb('shell input keyevent HOME'); await wait(2);
   share(`${ME} -t text/plain --es android.intent.extra.SUBJECT 'OpenUltron' --es android.intent.extra.TEXT '${LINK}'`); await wait(4);
   await look('6-warm-link'); log(await click('Sum it up')); await wait(12); await look('7-link-answer'); await sent('link'); await reads('wikipedia');
