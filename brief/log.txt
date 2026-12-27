@@ -1,0 +1,66 @@
+Show the humanoid / Chat and activity / Settings / Start talking /  Ask about what you see /  Pilot: I use your phone for you /  Teach me a task / Plan my day / What’s in the news today? / Explain something new to me / Open the camera / Switch Pilot on / Talk / Close setup / Link my PC
+Already use Ultron there? Scan its code. Your AI keys and OmniRoute come along. / AI key
+Free from OpenRouter, NVIDIA or Google. Or your own Claude or OpenAI. / On this phone
+Google Gemma. No key, private, works offline. 2.5 GB. / Later
+missing: ULTRON
+Standalone
+
+Tap the core to talk
+
+Good afternoon, sir
+
+Message Ultron
+How should I think?
+
+Pick one. Each has a free way, and you can add the others later.
+
+Link my PC
+Already use Ultron there? Scan its code. Your AI keys and OmniRoute come along.
+AI key
+Free from OpenRouter, NVIDIA or Google. Or your own Claude or OpenAI.
+On this phone
+Google Gemma. No key, private, works offline. 2.5 GB.
+Later
+clicked
+> Morning brief for Pune
+sent
+1-brief: Speaking
+
+Good afternoon. It’s Sunday, 27 December. In Pune it’s 24 degrees and mainly clear. Today: drizzle, 19 to 31 degrees. In the news: Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle. Israeli military says it will strike Hezbollah in Bekaa after killing group's commander. Nor’easter could disrupt travel as millions head home after Christmas.
+> When I wake up, volume 40 and morning brief
+sent
+2-saved: Speaking
+
+Saved. “good morning” will do this: volume 40 and morning brief.
+missing: ULTRON
+Standalone
+
+Tap the core to talk
+
+Good afternoon, sir
+
+Message Ultron
+missing: ULTRON
+Standalone
+
+Tap the core to talk
+
+Good afternoon, sir
+
+Message Ultron
+> Good morning
+sent
+seconds: 5.012
+3-good-morning: Speaking
+
+Volume 40 percent. Good afternoon. It’s Sunday, 27 December. In Pune it’s 24 degrees and mainly clear. Today: drizzle, 19 to 31 degrees. In the news: Lawmakers warn Trump against military action in Cuba as U.S. flexes muscle. Israeli military says it will strike Hezbollah in Bekaa after killing group's commander. Netanyahu rallies thousands against Israel’s new government in Tel Aviv.
+[V] will control stream=3 (STREAM_MUSIC)
+[V] will get volume
+[V] Connecting to AudioService
+[V] volume is 6 in range [0..15]
+
+> Morning brief
+sent
+4-offline: Tap the core to talk
+
+Good afternoon. It’s Sunday, 27 December. I couldn’t reach the internet for the weather and the news.
