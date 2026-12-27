@@ -1,0 +1,45 @@
+Starting: Intent { act=android.intent.action.SEND typ=text/plain cmp=com.ultron.phone/.MainActivity (has extras) }
+## 1-cold-link: Stepwell / en.wikipedia.org / Sum it up / Explain it / Is it worth reading? / Nothing is sent until you ask. || Tap the core to talk / Good afternoon, sir || img 0x0
+clicked
+## 2-no-ai-yet: Stepwell / en.wikipedia.org / Sum it up / Explain it / Is it worth reading? || Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || img 0x0 SETUP
+
+clicked
+## 3-setup-closed: Stepwell / en.wikipedia.org / Sum it up / Explain it / Is it worth reading? || Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || img 0x0
+1
+## 4-normal-start: no card || Tap the core to talk / Good afternoon, sir || img 0x0
+missing: AI key
+missing: OpenRouter
+no input: 
+missing: Save
+missing: Close setup
+Starting: Intent { act=android.intent.action.SEND typ=text/plain cmp=com.ultron.phone/.MainActivity (has extras) }
+## 6-warm-link: Stepwell / en.wikipedia.org / Sum it up / Explain it / Is it worth reading? / Nothing is sent until you ask. || Tap the core to talk / Good afternoon, sir || img 0x0
+clicked
+## 7-link-answer: Stepwell / en.wikipedia.org / Sum it up / Explain it / Is it worth reading? || Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || img 0x0 SETUP
+sent 0: undefined
+Starting: Intent { act=android.intent.action.SEND typ=text/plain cmp=com.ultron.phone/.MainActivity (has extras) }
+clicked
+## 8-home-address: 192.168.1.1 / 192.168.1.1 / Sum it up / Explain it / Is it worth reading? || Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || img 0x0 SETUP
+sent 0: undefined
+Starting: Intent { act=android.intent.action.SEND typ=text/plain cmp=com.ultron.phone/.MainActivity (has extras) }
+## 9-text: Hi! Are you free for dinner on Friday at 8? Ravi / Text / Sum it up / Explain it / Translate / Write a reply || Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || img 0x0
+clicked
+sent 0: undefined
+menu 1000000018 bill 1000000019
+Starting: Intent { act=android.intent.action.SEND typ=image/jpeg flg=0x1 cmp=com.ultron.phone/.MainActivity (has extras) }
+## 10-photo: Hi! Are you free for dinner on Friday at 8? Ravi / Text / Sum it up / Explain it / Translate / Write a reply || Tap the core to talk / Good afternoon, sir / I couldn’t open that. Try sharing it again, or share a screenshot of it. || img 0x0 SETUP
+clicked
+sent 0: undefined
+Starting: Intent { act=android.intent.action.SEND typ=application/pdf flg=0x1 cmp=com.ultron.phone/.MainActivity (has extras) }
+## 11-pdf: Hi! Are you free for dinner on Friday at 8? Ravi / Text / Sum it up / Explain it / Translate / Write a reply || Tap the core to talk / Good afternoon, sir / I couldn’t open that. Try sharing it again, or share a screenshot of it. || img 0x0 SETUP
+missing: What must I do
+sent 0: undefined
+Starting: Intent { act=android.intent.action.SEND typ=image/jpeg cmp=com.ultron.phone/.MainActivity (has extras) }
+## 12-own-file-refused: Hi! Are you free for dinner on Friday at 8? Ravi / Text / Sum it up / Explain it / Translate / Write a reply || Tap the core to talk / Good afternoon, sir / I couldn’t open that. Try sharing it again, or share a screenshot of it. || img 0x0 SETUP
+clicked
+## 13-removed: no card || Tap the core to talk / Good afternoon, sir / I couldn’t open that. Try sharing it again, or share a screenshot of it. || img 0x0 SETUP
+started
+gemma ready
+Starting: Intent { act=android.intent.action.SEND typ=text/plain cmp=com.ultron.phone/.MainActivity (has extras) }
+clicked
+## 15-gemma: Stepwell / en.wikipedia.org / Sum it up / Explain it / Is it worth reading? || Tap the core to talk / I cannot open the link you provided. Please share the content directly. || img 0x0
