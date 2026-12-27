@@ -173,6 +173,25 @@ def test_mask_never_shows_a_short_secret():
     assert first_run.mask("fifteen-letters") == "********"
 
 
+def test_setup_says_when_another_key_on_the_pc_would_win(monkeypatch):
+    """The new key passed the check, was saved, and was never used (#309)."""
+    key = "nvapi-test-key-123456"
+
+    def said():
+        lines, ask = [], scripted("1", key, "", *OLLAMA_OK, "n", "")
+        first_run.run(ask=ask, secret=ask, say=lines.append)
+        return "\n".join(lines)
+
+    warning = "NVIDIA_API_KEY is also set as an environment variable"
+    monkeypatch.setenv("NVIDIA_API_KEY", "nvapi-an-older-key-000000")
+    text = said()
+    assert warning in text and "older-key" not in text
+    monkeypatch.setenv("NVIDIA_API_KEY", key)  # the same key: nothing to say
+    assert warning not in said()
+    monkeypatch.delenv("NVIDIA_API_KEY")
+    assert warning not in said()
+
+
 def test_mask_shows_at_most_the_last_4_characters_of_a_key():
     assert first_run.mask("nvapi-abcdefghijklmnop") == "...mnop"
 

@@ -39,6 +39,7 @@ from ultron.first_run import (
     key_refused,
     ollama_host,
     ollama_models,
+    other_key_wins,
 )
 from ultron.server.cloud_router import _int_env
 from ultron.server.ultron_safety import log_action, recent_actions, redact
@@ -1013,6 +1014,14 @@ def _why_no_brain(exc: Exception, headers: dict[str, str]) -> str:
             "cloud-keys.env and restart me."
         )
     if status and key_refused(exc.response):
+        name = os.environ.get("ULTRON_PROVIDER", "").strip().lower()
+        key_name = PROVIDERS[name][1] if name in PROVIDERS else ""
+        if key_name and other_key_wins(key_name):
+            return (
+                f"My AI provider {who} didn't accept the key, and it isn't the one in "
+                f"cloud-keys.env. If you just changed that file, restart me. If not, "
+                f"remove the environment variable {key_name} from this PC first."
+            )
         return (
             f"My AI provider {who} didn't accept the key. Check it in "
             "cloud-keys.env and restart me."

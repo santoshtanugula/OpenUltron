@@ -482,6 +482,17 @@ def _check_provider_keys() -> CheckResult:
             fix=f"{SETUP_HINT} (enter the service URL ending in /v1), or clear "
             "ULTRON_PROVIDER for local-only",
         )
+    from ultron import first_run
+
+    if first_run.other_key_wins(key_name):
+        return CheckResult(
+            "Cloud provider",
+            "warn",
+            f"{provider}: the environment variable {key_name} is used, not the "
+            "different key in cloud-keys.env",
+            fix=f"Remove {key_name} from this PC's environment variables, then start "
+            "Ultron again",
+        )
     model = os.environ.get("ULTRON_BRAIN_MODEL", "").strip() or default_model
     return CheckResult(
         "Cloud provider",

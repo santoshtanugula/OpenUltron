@@ -123,6 +123,14 @@ def read_keys(path: Path | None = None) -> dict[str, str]:
     return values
 
 
+def other_key_wins(name: str, saved: str | None = None) -> bool:
+    """Is *name* also an environment variable, with another value than the keys file
+    (or *saved*)? The environment wins, so a new key in the file is never used."""
+    saved = read_keys().get(name, "") if saved is None else saved
+    found = os.environ.get(name, "").strip()
+    return bool(found and saved.strip()) and found != saved.strip()
+
+
 def render(values: dict[str, str]) -> str:
     """The keys file: every known setting, empty ones included, so it can be edited
     by hand later. Settings this setup doesn't know about are kept at the end."""
@@ -446,6 +454,10 @@ def _ai(ask: Ask, secret: Ask, say: Say, v: dict[str, str]) -> Choice:
     v[key_name] = _ask_key(
         ask, secret, say, choice, base, key_name, v.get(key_name, ""), default_model
     )
+    if other_key_wins(key_name, v[key_name]):
+        say(f"  [!] {key_name} is also set as an environment variable on this PC, with")
+        say("      another key. Ultron would use that one. Remove the variable (on")
+        say('      Windows, search for "environment variables"), then restart Ultron.')
     model_q = "Model to use"
     if default_model:
         model_q += f" (empty = {default_model})"

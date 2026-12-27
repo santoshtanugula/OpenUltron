@@ -37,6 +37,17 @@ def test_a_provider_saved_only_in_the_key_file(monkeypatch):
     assert d._check_cloud_brain().message == "nvidia: NVIDIA_API_KEY is not set"
 
 
+def test_a_key_in_the_environment_that_hides_the_saved_one(monkeypatch):
+    monkeypatch.setenv("ULTRON_PROVIDER", "nvidia")
+    monkeypatch.setenv("NVIDIA_API_KEY", "an-older-key")
+    monkeypatch.setattr("ultron.first_run.read_keys", lambda: {"NVIDIA_API_KEY": "new"})
+    got = d._check_provider_keys()
+    assert got.status == "warn" and "older" not in got.message
+    assert "NVIDIA_API_KEY" in got.fix
+    monkeypatch.setenv("NVIDIA_API_KEY", "new")
+    assert d._check_provider_keys().status == "ok"
+
+
 def test_omniroute_up_and_down(monkeypatch):
     monkeypatch.delenv("ULTRON_PROVIDER", raising=False)
     monkeypatch.delenv("OMNIROUTE_URL", raising=False)

@@ -371,3 +371,18 @@ def test_the_message_says_why_the_provider_failed(monkeypatch, exc, why):
     monkeypatch.setenv("ULTRON_PROVIDER", "nvidia")  # (#342)
     said = ultron_brain._why_no_brain(exc, {"Authorization": "Bearer k"})
     assert "can't reach my AI brain (nvidia)" in said and why in said
+
+
+def test_a_refused_key_that_is_not_the_saved_one_says_so(cloud, monkeypatch, tmp_path):
+    """Changing cloud-keys.env helped nobody whose PC had an older key set (#309)."""
+    monkeypatch.setenv("OPENJARVIS_HOME", str(tmp_path))
+    monkeypatch.setenv("ULTRON_PROVIDER", "nvidia")
+    monkeypatch.setenv("NVIDIA_API_KEY", "nvapi-an-older-key")
+    keys = tmp_path / "cloud-keys.env"
+    keys.write_text("NVIDIA_API_KEY=nvapi-a-new-key\n", encoding="utf-8")
+    cloud([401])
+    said = _ask()
+    assert "environment variable NVIDIA_API_KEY" in said and "nvapi" not in said
+    keys.write_text("NVIDIA_API_KEY=nvapi-an-older-key\n", encoding="utf-8")
+    cloud([401])
+    assert "Check it in cloud-keys.env" in _ask()
