@@ -1,0 +1,43 @@
+android 14
+clicked
+clicked
+1-mobile-data: {"done":0,"lowMemory":true,"state":"waiting","why":"wifi"} :: 0 of 2482 MB. Waiting for Wi‑Fi. You are on mobile data or a hotspot.
+2-mobile-data-later: {"done":0,"lowMemory":true,"state":"waiting","why":"wifi"} :: 0 of 2482 MB. Waiting for Wi‑Fi. You are on mobile data or a hotspot.
+clicked
+3-without-wifi: {"done":0.589004491720748,"lowMemory":true,"state":"loading","why":""} :: 1461 of 2482 MB. You can leave Ultron, it goes on.
+4-without-wifi-later: {"done":0,"lowMemory":true,"state":"checking","why":""} :: Checking the download…
+5-no-internet: {"done":0,"lowMemory":true,"state":"ready","why":""} :: 
+missing: ULTRON
+Standalone
+
+Tap the core to talk
+
+Good afternoon, sir
+
+Message Ultron
+Gemma on this phone
+
+Google’s free AI runs inside your phone. It answers and sees pictures without internet, and nothing you say leaves the phone. Cloud keys are smarter and easier on the battery.
+
+Always use Gemma first
+Off: Gemma steps in when there is no internet or no key.
+Done
+Remove it (frees 2.5 GB)
+6-cancelled: {"done":0,"lowMemory":true,"state":"ready","why":""} :: 
+missing: ULTRON
+Standalone
+
+Tap the core to talk
+
+Good afternoon, sir
+
+Message Ultron
+Gemma on this phone
+
+Google’s free AI runs inside your phone. It answers and sees pictures without internet, and nothing you say leaves the phone. Cloud keys are smarter and easier on the battery.
+
+Always use Gemma first
+Off: Gemma steps in when there is no internet or no key.
+Done
+Remove it (frees 2.5 GB)
+7-wifi: {"done":0,"lowMemory":true,"state":"ready","why":""} :: 
