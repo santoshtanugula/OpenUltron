@@ -1,11 +1,11 @@
-name: tmp brief emulator
-on: { push: { branches: [tmp/brief-emulator] } }
+name: tmp share emulator
+on: { push: { branches: [tmp/share-emulator] } }
 permissions: { contents: write }
 jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    strategy: { matrix: { include: [ { name: brief, ref: f6f66a1058b2ed181172d26263918967ced81d6f } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: brief, ref: f6f66a1058b2ed181172d26263918967ced81d6f }, { name: share, ref: 9ca2b93f9415d3937b2cbb868d7bbfc58184da5d } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
@@ -31,11 +31,11 @@ jobs:
           api-level: 34
           target: google_apis
           arch: x86_64
-          ram-size: 4096M
-          disk-size: 8192M
+          ram-size: 7168M
+          disk-size: 12288M
           script: |
             adb install -r $(find a -name '*.apk' | head -1)
-            timeout 400 node t/tmp-check/brief.mjs out/${{ matrix.name }}
+            timeout 900 node t/tmp-check/${{ matrix.name }}.mjs out/${{ matrix.name }}
       - name: keep results
         if: always()
         run: |

@@ -28,7 +28,7 @@ adb('shell am force-stop com.ultron.phone'); await wait(2); adb('shell am start 
 const p2 = adb('shell pidof com.ultron.phone').trim(); adb(`forward tcp:9222 localabstract:webview_devtools_remote_${p2}`);
 const w2 = new WebSocket((await (await fetch('http://127.0.0.1:9222/json')).json())[0].webSocketDebuggerUrl); await new Promise((r) => (w2.onopen = r)); w2.onmessage = ws.onmessage; ws.send = (x) => w2.send(x);
 log(await click('Skip')); log(await click('Later'));
-await say('Good morning'); await wait(10); await look('3-good-morning');
+await say('Good morning'); { const t = Date.now(); for (let i = 0; i < 45; i++) { await wait(1); const w = await words(); if (!/^Thinking/.test(w)) break; } log('seconds: ' + (Date.now() - t) / 1000); } await look('3-good-morning');
 log(adb('shell cmd media_session volume --stream 3 --get'));
 await wait(25); adb('shell svc wifi disable'); adb('shell svc data disable'); await wait(5);
 await say('Morning brief'); await wait(15); await look('4-offline');
