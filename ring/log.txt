@@ -1,0 +1,78 @@
+clicked
+## 1-first "Ring me in 40 seconds to call the bank" => Thinking / Ring me in 40 seconds to call the bank || chips -
+tapped Allow
+says: Speaking / I’ll ring you at 4:46 PM to call the bank. || no call
+alarms: Alarm{19404e0 type 0 origWhen 1798476403588 whenElapsed 207271 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 16:46:43.588 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{19404e0 type 0 origWhen 1798476403588 whenElapsed 207271 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 16:46:43.588 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+## 2-cancel "cancel all my calls" => Speaking / OK, I won’t ring you at 4:46 PM. || chips -
+alarms: 
+## 3-set "ring me at 7 am every weekday" => Tap the core to talk / I’ll ring you at 7:00 AM every weekday. || chips -
+## 4-set "ring me at 9 pm to call mom" => Tap the core to talk / I’ll ring you at 9:00 PM to call mom. || chips -
+## 5-list "what are my calls" => Speaking / I’ll ring you at 9:00 PM to call mom, and at 7:00 AM every weekday. || chips -
+## 6-cancel "cancel all my calls" => Tap the core to talk / OK, I won’t ring you any more. || chips -
+alarms: 
+## 7-in-use "Call me in 25 seconds" => Tap the core to talk / I’ll ring you at 4:47 PM. || chips -
+rings
+front: topResumedActivity=ActivityRecord{101672202 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}
+notes: 
+sound: 
+## 10-in-use "Call me in 25 seconds to check the oven" => Thinking / Call me in 25 seconds to check the oven || chips -
+not responding: Ultron isn't responding
+rings
+not responding: Ultron isn't responding
+says: Speaking / Hello, sir. It’s 4:49 PM. You asked me to ring you to check the oven. || On a call / 0:02 / Hang up
+front: topResumedActivity=ActivityRecord{59242861 u0 com.ultron.phone/.MainActivity t8}
+not responding: System UI isn't responding
+clicked
+says: Tap the core to talk / Hello, sir. It’s 4:49 PM. You asked me to ring you to check the oven. || no call
+## 20-closed "ring me in 60 seconds to take the pills" => Speaking / I’ll ring you at 4:50 PM to take the pills. || chips -
+not responding: System UI isn't responding
+app went away
+12-28 16:47:41.054   678  5496 I am_anr  : [0,4590,com.ultron.phone,682114630,Input dispatching timed out (3ff5ca5 com.ultron.phone/com.ultron.phone.MainActivity is not responding. Waited 5000ms for FocusEvent(hasFocus=true)).]
+12-28 16:49:32.065   678  1545 I am_kill : [0,4590,com.ultron.phone,700,kill background,327496]
+app is closed
+screen Asleep
+rings
+screen Awake
+starts: 12-28 16:49:06.709   678  3457 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10216 (realCallingUid=10185) (BAL_ALLOW_NON_APP_VISIBLE_ ## 12-28 16:50:21.835   678  1461 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10216 (realCallingUid=10185) (BAL_ALLOW_NON_APP_VISIBLE_ ## 12-28 16:50:22.609   678   701 I ActivityTaskManager: Displayed com.ultron.phone/.RingActivity for user 0: +775ms
+channel: NotificationChannel{mId='ring', mName=Ultron rings you, mDescription=, mImportance=4, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/ringtone, mLights=false, mLightColor=0, mVibrationPattern=[0, 900, 900], mVibrationEffect=Composed{segments=[Step{amplitude=0.0, frequencyHz=0.0, duration=0}, Step{amplitude=-1.0, frequencyHz=0.0, duration=900}, Step{amplitude=0.0, frequencyHz=0.0, duration=900}], repeat=-1}, mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=true, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null,
+not responding: System UI isn't responding
+front: topResumedActivity=ActivityRecord{164329430 u0 com.ultron.phone/.RingActivity t11}
+sound:   AudioPlaybackConfiguration piid:263 deviceIds:[2] type:android.media.MediaPlayer u/pid:10185/1111 state:started attr:AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:297 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}
+tapped Answer
+front: topResumedActivity=ActivityRecord{59242861 u0 com.ultron.phone/.MainActivity t8}
+says: Listening / Hello, sir. It’s 4:50 PM. You asked me to ring you to take the pills. || On a call / 0:20 / Hang up
+not responding: System UI isn't responding
+clicked
+says: Tap the core to talk / Hello, sir. It’s 4:50 PM. You asked me to ring you to take the pills. || no call
+## 30-lock "ring me in 60 seconds to call the bank" => Speaking / I’ll ring you at 4:52 PM to call the bank. || chips -
+not responding: System UI isn't responding
+app went away
+12-28 16:47:41.054   678  5496 I am_anr  : [0,4590,com.ultron.phone,682114630,Input dispatching timed out (3ff5ca5 com.ultron.phone/com.ultron.phone.MainActivity is not responding. Waited 5000ms for FocusEvent(hasFocus=true)).]
+12-28 16:49:32.065   678  1545 I am_kill : [0,4590,com.ultron.phone,700,kill background,327496]
+12-28 16:51:17.444   678  3773 I am_kill : [0,6227,com.ultron.phone,700,kill background,326048]
+screen Asleep
+rings
+screen Awake
+starts: 12-28 16:50:21.835   678  1461 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10216 (realCallingUid=10185) (BAL_ALLOW_NON_APP_VISIBLE_ ## 12-28 16:50:22.609   678   701 I ActivityTaskManager: Displayed com.ultron.phone/.RingActivity for user 0: +775ms ## 12-28 16:52:07.649   678  2454 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10216 (realCallingUid=10185) (BAL_ALLOW_NON_APP_VISIBLE_ ## 12-28 16:52:08.546   678   701 I ActivityTaskManager: Displayed com.ultron.phone/.RingActivity for user 0: +899ms
+not responding: System UI isn't responding
+front: topResumedActivity=ActivityRecord{41191759 u0 com.ultron.phone/.RingActivity t12}
+sound:   AudioPlaybackConfiguration piid:367 deviceIds:[2] type:android.media.MediaPlayer u/pid:10185/1111 state:started attr:AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:425 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}
+tapped Answer
+not responding: System UI isn't responding
+front: topResumedActivity=ActivityRecord{41191759 u0 com.ultron.phone/.RingActivity t12}
+front: topResumedActivity=ActivityRecord{59242861 u0 com.ultron.phone/.MainActivity t8}
+says: Listening / Hello, sir. It’s 4:52 PM. You asked me to ring you to call the bank. || On a call / 0:18 / Hang up
+sound: 
+not responding: System UI isn't responding
+says: Listening / Hello, sir. It’s 4:52 PM. You asked me to ring you to call the bank. || On a call / 1:23 / Hang up
+after two quiet minutes
+says: Tap the core to talk / Hello, sir. It’s 4:52 PM. You asked me to ring you to call the bank. || no call
+not responding: System UI isn't responding
+## 40-lock "ring me in 40 seconds" => Tap the core to talk / I’ll ring you at 4:56 PM. || chips -
+not responding: System UI isn't responding
+screen Asleep
+rings
+tapped Decline
+front: 
+notes: 
+sound: 
