@@ -1,0 +1,208 @@
+clicked
+## 1-first "Ring me in 40 seconds to call the bank" => Thinking / Ring me in 40 seconds to call the bank || chips -
+tapped Allow
+says: Speaking / I’ll ring you at 4:13 PM to call the bank. || no call
+alarms: Alarm{aea5b2d type 0 origWhen 1798474423519 whenElapsed 203203 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 16:13:43.519 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{aea5b2d type 0 origWhen 1798474423519 whenElapsed 203203 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 16:13:43.519 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+## 2-cancel "cancel all my calls" => Thinking / cancel all my calls || chips -
+alarms: 
+## 3-set "ring me at 7 am every weekday" => Speaking / I’ll ring you at 7:00 AM every weekday. || chips -
+## 4-set "ring me at 9 pm to call mom" => Speaking / I’ll ring you at 9:00 PM to call mom. || chips -
+## 5-list "what are my calls" => Speaking / I’ll ring you at 9:00 PM to call mom, and at 7:00 AM every weekday. || chips -
+## 6-cancel "cancel all my calls" => Speaking / OK, I won’t ring you any more. || chips -
+alarms: 
+## 7-in-use "Call me in 25 seconds" => Speaking / I’ll ring you at 4:14 PM. || chips -
+rings
+front: topResumedActivity=ActivityRecord{a0af1f0 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}
+notes: 72 android.title=String (Missed call from Ultron) android.text=String (Tap to talk.)flags=0x10 color=0x00000000 category=missed_call vis=PRIVATE))
+sound: 
+## 10-in-use "Call me in 25 seconds to check the oven" => Thinking / Call me in 25 seconds to check the oven || chips -
+rings
+says: Speaking / Hello, sir. It’s 4:16 PM. You asked me to ring you to check the oven. || On a call / 0:06 / Hang up
+front: topResumedActivity=ActivityRecord{a263faa u0 com.ultron.phone/.MainActivity t8}
+clicked
+says: Tap the core to talk / Hello, sir. It’s 4:16 PM. You asked me to ring you to check the oven. || no call
+## 20-closed "ring me in 60 seconds to take the pills" => Speaking / I’ll ring you at 4:17 PM to take the pills. || chips -
+app went away
+--------- beginning of crash
+12-28 16:13:20.191   418  2791 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 2791 (binder:418_5), pid 418 (audioserver)
+12-28 16:13:20.642  6275  6275 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-28 16:13:20.642  6275  6275 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-28 16:13:20.642  6275  6275 F DEBUG   : Revision: '0'
+12-28 16:13:20.642  6275  6275 F DEBUG   : ABI: 'x86_64'
+12-28 16:13:20.642  6275  6275 F DEBUG   : Timestamp: 2026-12-28 16:13:20.397125058+0000
+12-28 16:13:20.642  6275  6275 F DEBUG   : Process uptime: 0s
+12-28 16:13:20.642  6275  6275 F DEBUG   : Cmdline: /vendor/bin/hw/android.hardware.audio.service
+12-28 16:13:20.642  6275  6275 F DEBUG   : pid: 366, tid: 366, name: binder:366_2  >>> /vendor/bin/hw/android.hardware.audio.service <<<
+12-28 16:13:20.642  6275  6275 F DEBUG   : uid: 1041
+12-28 16:13:20.642  6275  6275 F DEBUG   : signal 35 (<debuggerd signal>), code -1 (SI_QUEUE from pid 418, uid 1041), fault addr --------
+12-28 16:13:20.642  6275  6275 F DEBUG   :     rax fffffffffffffffc  rbx 0000770fdf430bd0  rcx 00007710f2ce6517  rdx 00007ffcbf9548f0
+12-28 16:13:20.642  6275  6275 F DEBUG   :     r8  0000770eef436190  r9  0000770fdf430bd0  r10 fffffffffffff031  r11 0000000000000206
+12-28 16:13:20.642  6275  6275 F DEBUG   :     r12 00007ffcbf9548f0  r13 0000000000000000  r14 0000000080407202  r15 0000000000000000
+12-28 16:13:20.642  6275  6275 F DEBUG   :     rdi 0000000000000004  rsi 00000000c0306201
+12-28 16:13:20.642  6275  6275 F DEBUG   :     rbp 0000000000000001  rsp 00007ffcbf9547a8  rip 00007710f2ce6517
+12-28 16:13:20.642  6275  6275 F DEBUG   : 5 total frames
+12-28 16:13:20.642  6275  6275 F DEBUG   : backtrace:
+12-28 16:13:20.642  6275  6275 F DEBUG   :       #00 pc 00000000000b8517  /apex/com.android.runtime/lib64/bionic/libc.so (__ioctl+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.642  6275  6275 F DEBUG   :       #01 pc 000000000006b428  /apex/com.android.runtime/lib64/bionic/libc.so (ioctl+216) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.643  6275  6275 F DEBUG   :       #02 pc 0000000000066beb  /apex/com.android.vndk.v34/lib64/libhidlbase.so (android::hardware::IPCThreadState::joinThreadPool(bool)+251) (BuildId: aa8acd2f4ae55dd02acdf74c6dfb62f6)
+12-28 16:13:20.643  6275  6275 F DEBUG   :       #03 pc 0000000000003d24  /vendor/bin/hw/android.hardware.audio.service (main+6324) (BuildId: 5d1c8f92a3e3e85fb60b5812b67c89d2)
+12-28 16:13:20.643  6275  6275 F DEBUG   :       #04 pc 00000000000529ef  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+95) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-28 16:13:20.885  6274  6274 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-28 16:13:20.885  6274  6274 F DEBUG   : Revision: '0'
+12-28 16:13:20.885  6274  6274 F DEBUG   : ABI: 'x86_64'
+12-28 16:13:20.885  6274  6274 F DEBUG   : Timestamp: 2026-12-28 16:13:20.660903944+0000
+12-28 16:13:20.885  6274  6274 F DEBUG   : Process uptime: 0s
+12-28 16:13:20.885  6274  6274 F DEBUG   : Cmdline: /system/bin/audioserver
+12-28 16:13:20.885  6274  6274 F DEBUG   : pid: 418, tid: 2791, name: binder:418_5  >>> /system/bin/audioserver <<<
+12-28 16:13:20.885  6274  6274 F DEBUG   : uid: 1041
+12-28 16:13:20.885  6274  6274 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-28 16:13:20.885  6274  6274 F DEBUG   : Abort message: 'TimeCheck timeout for IAudioFlinger::createTrack scheduled 16:13:12.813 on thread 2791
+12-28 16:13:20.885  6274  6274 F DEBUG   : Timeout ms 5000.000000 elapsed steady ms 5033.234863 elapsed system ms 5033.237793
+12-28 16:13:20.885  6274  6274 F DEBUG   : HAL pids [ 366 ]
+12-28 16:13:20.885  6274  6274 F DEBUG   : now 16:13:20.184
+12-28 16:13:20.885  6274  6274 F DEBUG   : secondChanceCount 1
+12-28 16:13:20.885  6274  6274 F DEBUG   : analysis [  ]
+12-28 16:13:20.885  6274  6274 F DEBUG   : timeout [ { IAudioFlinger::createTrack scheduled 16:13:12.813 deadline :15.813 tid 2791 } ]
+12-28 16:13:20.885  6274  6274 F DEBUG   : pending [  ]
+12-28 16:13:20.885  6274  6274 F DEBUG   : retired [ { IAudioPolicyService::setA11yServicesUids scheduled 16:13:10.650 deadline :13.650 tid 2791 } { IAudioPolicyService::setA11yServicesUids scheduled 16:13:10.675 deadline :13.675 tid 2791 } { IAudioPolicyService::setA11yServicesUids scheduled 16:13:11.717 deadline :14.717 tid 2791 } { StreamOutHalHidl::getLatency scheduled 16:13:12.833 deadline  tid 2791 } ]
+12-28 16:13:20.885  6274  6274 F DEBUG   : timeout(2791) callstack [
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #00 pc 0000000000048150  /system/lib64/audioflinger-aidl-cpp.so (android::media::BnAudioTrack::BnAudioTrack()) (BuildId: e7ce2efc4d5410f8277458fa3717bf94)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #01 pc 0000000000121b92  /system/lib64/libaudioflinger.so (android::AudioFlinger::TrackHandle::TrackHandle(android::sp<android::AudioFlinger::PlaybackThread::Track> const&)+34) (BuildId: aaf0f98df428410ae0fa33fbf62e166f)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #02 pc 000000000004a27c  /system/lib64/libaudioflinger.so (android::AudioFlinger::createTrack(android::media::CreateTrackRequest const&, android::media::CreateTrackResponse&)+6348) (BuildId: aaf0f98df428410ae0fa33fbf62e166f)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #03 pc 00000000000c164e  /system/lib64/libaudioclient.so (android::AudioFlingerServerAdapter::createTrack(android::media::CreateTrackRequest const&, android::media::CreateTrackResponse*)+78) (BuildId: fb58c945492a20e9ef91efdf72274f94)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #04 pc 0000000000036f58  /system/lib64/audioflinger-aidl-cpp.so (android::media::BnAudioFlingerService::onTransact(unsigned int, android::Parcel const&, android::Parcel*, unsigned int)+920) (BuildId: e7ce2efc4d5410f8277458fa3717bf94)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #05 pc 000000000005ac2b  /system/lib64/libaudioflinger.so (android::AudioFlinger::onTransactWrapper(android::AudioFlingerServerAdapter::Delegate::TransactionCode, android::Parcel const&, unsigned int, std::__1::function<int ()> const&)+971) (BuildId: aaf0f98df428410ae0fa33fbf62e166f)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #06 pc 00000000000c65d7  /system/lib64/libaudioclient.so (non-virtual thunk to android::AudioFlingerServerAdapter::onTransact(unsigned int, android::Parcel const&, android::Parcel*, unsigned int)+167) (BuildId: fb58c945492a20e9ef91efdf72274f94)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #07 pc 0000000000067180  /system/lib64/libbinder.so (android::BBinder::transact(unsigned int, android::Parcel const&, android::Parcel*, unsigned int)+208) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #08 pc 0000000000065b95  /system/lib64/libbinder.so (android::IPCThreadState::executeCommand(int)+693) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #09 pc 00000000000893e7  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+615) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #10 pc 0000000000089177  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #11 pc 00000000000105b2  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+210) (BuildId: c777bd164e6d4a5c070cb5e2d9bb92e0)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #12 pc 00000000000cd06a  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+58) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #13 pc 0000000000062d88  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+56) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   : ]'
+12-28 16:13:20.885  6274  6274 F DEBUG   :     rax fffffffffffffffc  rbx 000071f897262130  rcx 000071fb2df28517  rdx 000071f89237bbe0
+12-28 16:13:20.885  6274  6274 F DEBUG   :     r8  76d6000000080007  r9  0000000000000007  r10 0000000000000053  r11 0000000000000206
+12-28 16:13:20.885  6274  6274 F DEBUG   :     r12 0000000000000000  r13 0000000000000000  r14 000071f897262250  r15 000071f8972621d8
+12-28 16:13:20.885  6274  6274 F DEBUG   :     rdi 0000000000000006  rsi 00000000c0306201
+12-28 16:13:20.885  6274  6274 F DEBUG   :     rbp 0000000000000000  rsp 000071f89237bad8  rip 000071fb2df28517
+12-28 16:13:20.885  6274  6274 F DEBUG   : 7 total frames
+12-28 16:13:20.885  6274  6274 F DEBUG   : backtrace:
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #00 pc 00000000000b8517  /apex/com.android.runtime/lib64/bionic/libc.so (__ioctl+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #01 pc 000000000006b428  /apex/com.android.runtime/lib64/bionic/libc.so (ioctl+216) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #02 pc 00000000000892eb  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+363) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #03 pc 0000000000089177  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #04 pc 00000000000105b2  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+210) (BuildId: c777bd164e6d4a5c070cb5e2d9bb92e0)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #05 pc 00000000000cd06a  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+58) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #06 pc 0000000000062d88  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+56) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:16:50.614   547  1859 I am_kill : [0,5794,com.ultron.phone,700,kill background]
+app is closed
+screen Asleep
+rings
+screen Awake
+starts: 12-28 16:16:29.111   547  2679 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10192 (realCallingUid=10168) (BAL_ALLOW_PENDING_INTENT) result co ## 12-28 16:17:44.642   547  2690 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10192 (realCallingUid=10168) (BAL_ALLOW_PENDING_INTENT) result co ## 12-28 16:17:45.362   547   567 I ActivityTaskManager: Displayed com.ultron.phone/.RingActivity for user 0: +729ms
+channel: NotificationChannel{mId='ring', mName=Ultron rings you, mDescription=, mImportance=4, mBypassDnd=false, mLockscreenVisibility=-1000, mSound=content://settings/system/ringtone, mLights=false, mLightColor=0, mVibration=[0, 900, 900], mUserLockedFields=0, mUserVisibleTaskShown=false, mVibrationEnabled=true, mShowBadge=true, mDeleted=false, mDeletedTimeMs=-1, mGroup='null', mAudioAttributes=AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null, mBlockableSystem=false, mAllowBubbles=-1, mImportanceLockedDefaultApp=false, mOriginalImp=4, mParent=null, mConversationId=null, mDemoted=false, mImportantConvo=false}
+front: topResumedActivity=ActivityRecord{34dc56a u0 com.ultron.phone/.RingActivity t11}
+sound:   AudioPlaybackConfiguration piid:1543 deviceId:2 type:android.media.MediaPlayer u/pid:10168/920 state:started attr:AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:1545 mutedState:none  F
+tapped Answer
+front: topResumedActivity=ActivityRecord{a263faa u0 com.ultron.phone/.MainActivity t8}
+says: Listening / Hello, sir. It’s 4:17 PM. You asked me to ring you to take the pills. || On a call / 0:20 / Hang up
+clicked
+says: Tap the core to talk / Hello, sir. It’s 4:17 PM. You asked me to ring you to take the pills. || no call
+## 30-lock "ring me in 60 seconds to call the bank" => Speaking / I’ll ring you at 4:19 PM to call the bank. || chips -
+app went away
+--------- beginning of crash
+12-28 16:13:20.191   418  2791 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 2791 (binder:418_5), pid 418 (audioserver)
+12-28 16:13:20.642  6275  6275 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-28 16:13:20.642  6275  6275 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-28 16:13:20.642  6275  6275 F DEBUG   : Revision: '0'
+12-28 16:13:20.642  6275  6275 F DEBUG   : ABI: 'x86_64'
+12-28 16:13:20.642  6275  6275 F DEBUG   : Timestamp: 2026-12-28 16:13:20.397125058+0000
+12-28 16:13:20.642  6275  6275 F DEBUG   : Process uptime: 0s
+12-28 16:13:20.642  6275  6275 F DEBUG   : Cmdline: /vendor/bin/hw/android.hardware.audio.service
+12-28 16:13:20.642  6275  6275 F DEBUG   : pid: 366, tid: 366, name: binder:366_2  >>> /vendor/bin/hw/android.hardware.audio.service <<<
+12-28 16:13:20.642  6275  6275 F DEBUG   : uid: 1041
+12-28 16:13:20.642  6275  6275 F DEBUG   : signal 35 (<debuggerd signal>), code -1 (SI_QUEUE from pid 418, uid 1041), fault addr --------
+12-28 16:13:20.642  6275  6275 F DEBUG   :     rax fffffffffffffffc  rbx 0000770fdf430bd0  rcx 00007710f2ce6517  rdx 00007ffcbf9548f0
+12-28 16:13:20.642  6275  6275 F DEBUG   :     r8  0000770eef436190  r9  0000770fdf430bd0  r10 fffffffffffff031  r11 0000000000000206
+12-28 16:13:20.642  6275  6275 F DEBUG   :     r12 00007ffcbf9548f0  r13 0000000000000000  r14 0000000080407202  r15 0000000000000000
+12-28 16:13:20.642  6275  6275 F DEBUG   :     rdi 0000000000000004  rsi 00000000c0306201
+12-28 16:13:20.642  6275  6275 F DEBUG   :     rbp 0000000000000001  rsp 00007ffcbf9547a8  rip 00007710f2ce6517
+12-28 16:13:20.642  6275  6275 F DEBUG   : 5 total frames
+12-28 16:13:20.642  6275  6275 F DEBUG   : backtrace:
+12-28 16:13:20.642  6275  6275 F DEBUG   :       #00 pc 00000000000b8517  /apex/com.android.runtime/lib64/bionic/libc.so (__ioctl+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.642  6275  6275 F DEBUG   :       #01 pc 000000000006b428  /apex/com.android.runtime/lib64/bionic/libc.so (ioctl+216) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.643  6275  6275 F DEBUG   :       #02 pc 0000000000066beb  /apex/com.android.vndk.v34/lib64/libhidlbase.so (android::hardware::IPCThreadState::joinThreadPool(bool)+251) (BuildId: aa8acd2f4ae55dd02acdf74c6dfb62f6)
+12-28 16:13:20.643  6275  6275 F DEBUG   :       #03 pc 0000000000003d24  /vendor/bin/hw/android.hardware.audio.service (main+6324) (BuildId: 5d1c8f92a3e3e85fb60b5812b67c89d2)
+12-28 16:13:20.643  6275  6275 F DEBUG   :       #04 pc 00000000000529ef  /apex/com.android.runtime/lib64/bionic/libc.so (__libc_init+95) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-28 16:13:20.885  6274  6274 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-28 16:13:20.885  6274  6274 F DEBUG   : Revision: '0'
+12-28 16:13:20.885  6274  6274 F DEBUG   : ABI: 'x86_64'
+12-28 16:13:20.885  6274  6274 F DEBUG   : Timestamp: 2026-12-28 16:13:20.660903944+0000
+12-28 16:13:20.885  6274  6274 F DEBUG   : Process uptime: 0s
+12-28 16:13:20.885  6274  6274 F DEBUG   : Cmdline: /system/bin/audioserver
+12-28 16:13:20.885  6274  6274 F DEBUG   : pid: 418, tid: 2791, name: binder:418_5  >>> /system/bin/audioserver <<<
+12-28 16:13:20.885  6274  6274 F DEBUG   : uid: 1041
+12-28 16:13:20.885  6274  6274 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-28 16:13:20.885  6274  6274 F DEBUG   : Abort message: 'TimeCheck timeout for IAudioFlinger::createTrack scheduled 16:13:12.813 on thread 2791
+12-28 16:13:20.885  6274  6274 F DEBUG   : Timeout ms 5000.000000 elapsed steady ms 5033.234863 elapsed system ms 5033.237793
+12-28 16:13:20.885  6274  6274 F DEBUG   : HAL pids [ 366 ]
+12-28 16:13:20.885  6274  6274 F DEBUG   : now 16:13:20.184
+12-28 16:13:20.885  6274  6274 F DEBUG   : secondChanceCount 1
+12-28 16:13:20.885  6274  6274 F DEBUG   : analysis [  ]
+12-28 16:13:20.885  6274  6274 F DEBUG   : timeout [ { IAudioFlinger::createTrack scheduled 16:13:12.813 deadline :15.813 tid 2791 } ]
+12-28 16:13:20.885  6274  6274 F DEBUG   : pending [  ]
+12-28 16:13:20.885  6274  6274 F DEBUG   : retired [ { IAudioPolicyService::setA11yServicesUids scheduled 16:13:10.650 deadline :13.650 tid 2791 } { IAudioPolicyService::setA11yServicesUids scheduled 16:13:10.675 deadline :13.675 tid 2791 } { IAudioPolicyService::setA11yServicesUids scheduled 16:13:11.717 deadline :14.717 tid 2791 } { StreamOutHalHidl::getLatency scheduled 16:13:12.833 deadline  tid 2791 } ]
+12-28 16:13:20.885  6274  6274 F DEBUG   : timeout(2791) callstack [
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #00 pc 0000000000048150  /system/lib64/audioflinger-aidl-cpp.so (android::media::BnAudioTrack::BnAudioTrack()) (BuildId: e7ce2efc4d5410f8277458fa3717bf94)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #01 pc 0000000000121b92  /system/lib64/libaudioflinger.so (android::AudioFlinger::TrackHandle::TrackHandle(android::sp<android::AudioFlinger::PlaybackThread::Track> const&)+34) (BuildId: aaf0f98df428410ae0fa33fbf62e166f)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #02 pc 000000000004a27c  /system/lib64/libaudioflinger.so (android::AudioFlinger::createTrack(android::media::CreateTrackRequest const&, android::media::CreateTrackResponse&)+6348) (BuildId: aaf0f98df428410ae0fa33fbf62e166f)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #03 pc 00000000000c164e  /system/lib64/libaudioclient.so (android::AudioFlingerServerAdapter::createTrack(android::media::CreateTrackRequest const&, android::media::CreateTrackResponse*)+78) (BuildId: fb58c945492a20e9ef91efdf72274f94)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #04 pc 0000000000036f58  /system/lib64/audioflinger-aidl-cpp.so (android::media::BnAudioFlingerService::onTransact(unsigned int, android::Parcel const&, android::Parcel*, unsigned int)+920) (BuildId: e7ce2efc4d5410f8277458fa3717bf94)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #05 pc 000000000005ac2b  /system/lib64/libaudioflinger.so (android::AudioFlinger::onTransactWrapper(android::AudioFlingerServerAdapter::Delegate::TransactionCode, android::Parcel const&, unsigned int, std::__1::function<int ()> const&)+971) (BuildId: aaf0f98df428410ae0fa33fbf62e166f)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #06 pc 00000000000c65d7  /system/lib64/libaudioclient.so (non-virtual thunk to android::AudioFlingerServerAdapter::onTransact(unsigned int, android::Parcel const&, android::Parcel*, unsigned int)+167) (BuildId: fb58c945492a20e9ef91efdf72274f94)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #07 pc 0000000000067180  /system/lib64/libbinder.so (android::BBinder::transact(unsigned int, android::Parcel const&, android::Parcel*, unsigned int)+208) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #08 pc 0000000000065b95  /system/lib64/libbinder.so (android::IPCThreadState::executeCommand(int)+693) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #09 pc 00000000000893e7  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+615) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #10 pc 0000000000089177  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #11 pc 00000000000105b2  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+210) (BuildId: c777bd164e6d4a5c070cb5e2d9bb92e0)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #12 pc 00000000000cd06a  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+58) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   :   #13 pc 0000000000062d88  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+56) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   : ]'
+12-28 16:13:20.885  6274  6274 F DEBUG   :     rax fffffffffffffffc  rbx 000071f897262130  rcx 000071fb2df28517  rdx 000071f89237bbe0
+12-28 16:13:20.885  6274  6274 F DEBUG   :     r8  76d6000000080007  r9  0000000000000007  r10 0000000000000053  r11 0000000000000206
+12-28 16:13:20.885  6274  6274 F DEBUG   :     r12 0000000000000000  r13 0000000000000000  r14 000071f897262250  r15 000071f8972621d8
+12-28 16:13:20.885  6274  6274 F DEBUG   :     rdi 0000000000000006  rsi 00000000c0306201
+12-28 16:13:20.885  6274  6274 F DEBUG   :     rbp 0000000000000000  rsp 000071f89237bad8  rip 000071fb2df28517
+12-28 16:13:20.885  6274  6274 F DEBUG   : 7 total frames
+12-28 16:13:20.885  6274  6274 F DEBUG   : backtrace:
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #00 pc 00000000000b8517  /apex/com.android.runtime/lib64/bionic/libc.so (__ioctl+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #01 pc 000000000006b428  /apex/com.android.runtime/lib64/bionic/libc.so (ioctl+216) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #02 pc 00000000000892eb  /system/lib64/libbinder.so (android::IPCThreadState::joinThreadPool(bool)+363) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #03 pc 0000000000089177  /system/lib64/libbinder.so (android::PoolThread::threadLoop()+23) (BuildId: 404ed6308cc41e47e1246a91ff68e31e)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #04 pc 00000000000105b2  /system/lib64/libutils.so (android::Thread::_threadLoop(void*)+210) (BuildId: c777bd164e6d4a5c070cb5e2d9bb92e0)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #05 pc 00000000000cd06a  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+58) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:13:20.885  6274  6274 F DEBUG   :       #06 pc 0000000000062d88  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+56) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 16:16:50.614   547  1859 I am_kill : [0,5794,com.ultron.phone,700,kill background]
+12-28 16:18:29.005   547  1332 I am_kill : [0,7280,com.ultron.phone,700,kill background]
+screen Asleep
+rings
+screen Awake
+starts: 12-28 16:17:44.642   547  2690 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10192 (realCallingUid=10168) (BAL_ALLOW_PENDING_INTENT) result co ## 12-28 16:17:45.362   547   567 I ActivityTaskManager: Displayed com.ultron.phone/.RingActivity for user 0: +729ms ## 12-28 16:19:23.371   547  1935 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10192 (realCallingUid=10168) (BAL_ALLOW_PENDING_INTENT) result co ## 12-28 16:19:24.015   547   567 I ActivityTaskManager: Displayed com.ultron.phone/.RingActivity for user 0: +635ms
+front: topResumedActivity=ActivityRecord{d215146 u0 com.ultron.phone/.RingActivity t12}
+sound:   AudioPlaybackConfiguration piid:1639 deviceId:2 type:android.media.MediaPlayer u/pid:10168/920 state:started attr:AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:1649 mutedState:none  F
+tapped Answer
+front: topResumedActivity=ActivityRecord{d215146 u0 com.ultron.phone/.RingActivity t12}
+front: topResumedActivity=ActivityRecord{a263faa u0 com.ultron.phone/.MainActivity t8}
+says: Listening / Hello, sir. It’s 4:19 PM. You asked me to ring you to call the bank. || On a call / 0:18 / Hang up
+sound: 
+says: Listening / Hello, sir. It’s 4:19 PM. You asked me to ring you to call the bank. || On a call / 0:30 / Hang up
+## 40-lock "ring me in 40 seconds" => Speaking / I’ll ring you at 4:21 PM. || chips -
+screen Asleep
+rings
+tapped Decline
+front: 
+notes: 72 android.title=String (Missed call from Ultron) android.text=String (Tap to talk.)flags=0x10 color=0x00000000 category=missed_call vis=PRIVATE))
+sound: 
