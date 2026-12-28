@@ -1,0 +1,55 @@
+Text is at 40,348,280,396
+Big words is at 40,300,280,400
+big words: big true x1
+path [[160,372],[160,350]]
+big words: big true x1
+clicked
+missing: Later
+## 1-teach "Let me teach you to make the words bigger" => Thinking / Let me teach you to make the words bigger || chips -
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead.
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on
+Done: bar not listed, tapping where it always is
+Done at bar 12,40,308,135
+big words: big true x2
+{"lessons":[{"given":false,"name":"make the words bigger","steps":["Open Reader","Tap \"Text\"","Switch \"Big words\" on"],"types":[]}]}
+clicked
+clicked
+## 5-send: Send “make the words bigger” / They see these steps, and nothing else from your phone. / Open Reader / Tap "Text" / Switch "Big words" on / Choose who gets it
+clicked
+on the share sheet: M5TPTcxOVSjJSFUozy9KKVZIykxPTy2Syy9IzZNPzs_VS61IzC3ISdXLAVLyUBCUmpgCVJOck5mcjakoJLWihCiFTpnpEEuBKg0RygE
+no Chat with Mom on screen: Sharing text / “make the words bigger”: a task for Ultron on Android. You see every step before it does anything.&#10;https://codewithnitish01.github.io/OpenUltron/task.html#M5TPTcxOVSjJSFUozy9KKVZIykxPTy2Syy9IzZNPzs_VS61IzC3ISdXLAVLyUBCUmpgCVJOck5mcjakoJLWihCiFTpnpEEuBKg0RygE / Copy / No recommended people to share with / Nearby Share / Chrome / Drive / Copy to clipboard / Drive / Messages
+message: 
+app went away
+12-28 19:18:27.543   544  1814 I am_kill : [0,6154,com.ultron.phone,100,stop com.ultron.phone due to from pid 6757]
+big words: big true x2
+tapped No thanks
+page says: Someone sent you a task for Ultron / make the words bigger / Open Reader / Tap "Text" / Switch "Big words" on / Is a caller telling you to open this? Don't: hang up. Open it only if you know who sent it. / Open in Ultron / I don't have Ultron yet / Ultron shows you every step again before you keep it, and does nothing until you ask. New to Ultron? Install it, then tap the link again.
+missing: Later
+## 9-got: Someone sent you a task / You’ll say / and Ultron will do this: / Open Reader / Tap "Text" / Switch "Big words" on / Nothing runs now. Is a caller telling you to do this? Don’t: hang up. Keep it only if you know who sent it. / No thanks / Keep it
+clicked
+## 10-kept: Tap the core to talk / Good evening, sir / Kept. Say “make the words bigger” whenever you want it. || ULTRON / Standalone / Tap the core to talk / Good evening, sir / Kept. Say “make the words bigger” whenever you want it. / Message Ultron
+## 11-do "make the words bigger" => Tap the core to talk / Done: make the words bigger. || chips -
+bar: 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on > Learned "make the words bigger" > 1 of 3: Open Reader > 2 of 3: Tap "Text" > 3 of 3: Switch "Big words" on > Done: make the words bigger.
+Yes: bar not listed, tapping where it always is
+Yes at bar 12,40,308,135
+bar: 1 of 3: Open Reader > 2 of 3: Tap "Text" > 3 of 3: Switch "Big words" on > Done: make the words bigger.
+big words: big true x3
+## 14-back: Tap the core to talk / Done: make the words bigger. || ULTRON / Standalone / Tap the core to talk / Done: make the words bigger. / Message Ultron
+## 15-again "make the words bigger" => Tap the core to talk / I can't find "Big words", so I stopped at step 3 of 3. If the app has changed, teach me again. || chips -
+bar: 2 of 3: Tap "Text" > 3 of 3: Switch "Big words" on > I can't find "Big words", so I stopped at step 3 of 3. If the app has changed, teach me again.
+## 16-no "make the words bigger" => Tap the core to talk / Done: make the words bigger. || chips -
+bar: 2 of 3: Tap "Text" > 3 of 3: Switch "Big words" on > Done: make the words bigger.
+big words: big true x4
+## 17-scam: Ultron won’t take this task / This task changes how your phone is protected (“Accessibility”). Scammers ask for that, so it can't be kept. / OK
+clicked
+## 18-remote: Ultron won’t take this task / This task opens an app that lets someone else control your phone. Scammers ask for that, so it can't be kept. / OK
+clicked
+## 19-damaged: Ultron won’t take this task / This link is damaged. Ask for it again. / OK
+clicked
+## 20-nameless: Ultron won’t take this task / This link is damaged. Ask for it again. / OK
+clicked
+## 21-own: Someone sent you a task / You’ll say / and Ultron will do this: / Open com.example.none / Type your own words / Not on this phone: com.example.none (com.example.none). Install it first, from Google Play. / Nothing runs now. Is a caller telling you to do this? Don’t: hang up. Keep it only if you know who sent it. / No thanks / Keep it
+clicked
+{"lessons":[{"given":true,"name":"make the words bigger","steps":["Open Reader","Tap \"Text\"","Switch \"Big words\" on"],"types":[]}]}
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on > Learned "make the words bigger" > 1 of 3: Open Reader > 2 of 3: Tap "Text" > 3 of 3: Switch "Big words" on > Done: make the words bigger. > 1 of 3: Open Reader > 2 of 3: Tap "Text" > 3 of 3: Switch "Big words" on > I can't find "Big words", so I stopped at step 3 of 3. If the app has changed, teach me again. > 1 of 3: Open Reader > 2 of 3: Tap "Text" > 3 of 3: Switch "Big words" on > Done: make the words bigger.
