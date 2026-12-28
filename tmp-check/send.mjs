@@ -57,7 +57,7 @@ const link = async (data) => { adb(`shell "am start -a android.intent.action.VIE
 try {
   adb('logcat -G 16M'); adb('logcat -c'); adb('shell "echo \'chrome --disable-fre --no-default-browser-check --no-first-run\' > /data/local/tmp/chrome-command-line"'); adb('shell am set-debug-app --persistent com.android.chrome'); await wait(60);
   // where the buttons are, before Pilot is on
-  adb('shell am start -f 0x10008000 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.example.lamp'); await wait(6); 
+  adb('shell am start -f 0x10008000 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n com.example.lamp/.Main'); await wait(6); 
   const [W, H] = adb('shell wm size').match(/(\d+)x(\d+)/).slice(1).map(Number); const path = []; // what a finger does, to do it again while Pilot watches
   const flick = async () => { adb(`shell input swipe ${W / 2} ${Math.round(H * 0.7)} ${W / 2} ${Math.round(H * 0.45)} 1200`); await wait(3); };
   const go = async (t) => { for (let i = 0; i < 9; i++) { const p = await at(t); if (p && p[1] > H * 0.2 && p[1] < H * 0.85) { path.push(p); adb(`shell input tap ${p.join(' ')}`); await wait(5); return; } path.push('flick'); await flick(); } throw new Error('no ' + t); };
@@ -65,7 +65,7 @@ try {
   adb('shell input keyevent 3'); bold();
   await pilot(true); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); await wait(2);
   // teach it
-  log(await click('Later')); teaching = true; await say('1-teach', 'Let me teach you to make the words bigger', 5); bars(); adb('shell am start -f 0x10008000 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.example.lamp'); for (let i = 0; i < 40; i++) { await wait(3); if (/Go ahead\./.test(adb('logcat -d -s UltronPilot:D'))) break; } await wait(3); shot('2-ready'); bars();
+  log(await click('Later')); teaching = true; await say('1-teach', 'Let me teach you to make the words bigger', 5); bars(); adb('shell am start -f 0x10008000 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER -n com.example.lamp/.Main'); for (let i = 0; i < 40; i++) { await wait(3); if (/Go ahead\./.test(adb('logcat -d -s UltronPilot:D'))) break; } await wait(3); shot('2-ready'); bars();
   for (const p of path) { if (p === 'flick') await flick(); else { adb(`shell input tap ${p.join(' ')}`); await wait(6); } } shot('3-steps'); bars(); await bar('Done'); await wait(6); teaching = false; await again(); bold();
   log(String(await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronpilot|lessons').then(JSON.stringify)`)));
   // send it
