@@ -1,0 +1,21 @@
+Row: 0 display_name=Ravi Kumar, data1=(650) 555-0102, data2=2 | Row: 1 display_name=Ravi Kumar, data1=+1 650 555 0102, data2=2 | Row: 2 display_name=Ravi Kumar, data1=555-0101, data2=1 | Row: 3 display_name=Ravi Shah, data1=5550103, data2=2 | Row: 4 display_name=Mom, data1=5550104, data2=2
+clicked
+## 1-first "Call Mom" => Thinking / Call Mom || chips -
+tapped Don’t allow
+## 1-again "Call Mom" => Thinking / Call Mom || chips -
+tapped Allow
+Speaking
+
+Shall I call Mom?
+clicked
+calls: CallsManager: mCalls: mCallAudioManager: All calls: Active dialing, or connecting calls: Ringing calls: Holding calls: Foreground call: null CallAudioModeStateMachine: History: 2026-12-28T05:39:36.676854 - Enter UNFOCUSED Pending Msg: Looper (CallAudioModeStateMachi
+## 3-which "call Ravi" => Tap the core to talk / Which one: Ravi Kumar, or Ravi Shah? Say it again with the full name. || chips -
+## 4-kumar "Call Ravi Kumar" => Tap the core to talk / Shall I call Ravi Kumar, mobile? || chips Call / Don’t call
+## 5-home "call Ravi Kumar at home" => Tap the core to talk / Shall I call Ravi Kumar, home? || chips Call / Don’t call
+## 6-none "call Meera" => Tap the core to talk / I find no Meera in your contacts. || chips -
+## 7-mom "Call Mom" => Tap the core to talk / Shall I call Mom? || chips Call / Don’t call
+clicked
+tapped Don’t allow
+front: topResumedActivity=ActivityRecord{c447dac u0 com.google.android.dialer/com.android.dialer.main.impl.MainActivity t9}
+calls: CallsManager: mCalls: mCallAudioManager: All calls: Active dialing, or connecting calls: Ringing calls: Holding calls: Foreground call: null CallAudioModeStateMachine: History: 2026-12-28T05:39:36.676854 - Enter UNFOCUSED Pending Msg: Looper (CallAudioModeStateMachi
+app went away
