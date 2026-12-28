@@ -78,7 +78,8 @@ it('says what Android still needs', async () => {
 
 it('speaks first when you pick up', async () => {
   expect(await pickUp('', 'sir', new Date(2026, 11, 28, 7, 0))).toBe('Good morning, sir. It’s 7:00 AM. It’s Monday, 28 December. In Pune it’s 21 degrees and clear. What’s first today?');
-  expect(await pickUp('to call my bank', '', NOW)).toBe('Hello. It’s 5:00 PM. You asked me to ring you to call your bank.');
+  expect(await pickUp('to call my bank', '', NOW)).toBe('Hello. It’s 5:00 PM, time to call your bank.');
+  expect(await pickUp('about my keys', '', NOW)).toBe('Hello. It’s 5:00 PM. You asked me to ring you about your keys.');
   expect(await pickUp('', 'sir', NOW)).toMatch(/What do you need\?$/);
 });
 

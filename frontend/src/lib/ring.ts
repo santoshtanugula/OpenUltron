@@ -105,6 +105,7 @@ export const answeredRing = (): Promise<string | null> => invoke<{ about?: strin
 export async function pickUp(about: string, callMe: string, now = new Date()): Promise<string> {
   const h = now.getHours();
   const hello = `${h >= 4 && h < 12 ? 'Good morning' : 'Hello'}${callMe ? `, ${callMe}` : ''}. It’s ${clock(now)}.`;
+  if (/^to /i.test(about)) return `${hello.slice(0, -1)}, time ${yours(about)}.`; // short: a small phone shows two lines
   if (about) return `${hello} You asked me to ring you ${yours(about)}.`;
   if (h < 4 || h >= 12) return `${hello} You asked me to ring. What do you need?`;
   return `${hello} ${(await brief('')).replace(/^Good \w+\. /, '')} What’s first today?`;
