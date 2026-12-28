@@ -1,0 +1,33 @@
+clicked
+## 1-first "Read my notifications" => Speaking / Allow Ultron on the page I opened, then ask me again. Android calls it notification access. I read them only when you ask, and no AI sees them. || chips -
+tapped Allow notification access
+tapped Allow
+listeners: com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationListenerService:com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener:com.ultron.phone/com.ultron.phone.NoticeService
+## 3-all "Read my notifications" => Speaking / 4 notifications. Shell: City Power, Your bill for December is ready. Chat: a code. I don't read those aloud. Chat: Meera says, Lunch tomorrow? Chat: Ravi Kumar says, Are you coming? I am at the gate. || chips -
+raw {"items":[{"app":"Shell","canReply":false,"chat":false,"code":false,"key":"0|com.android.shell|2020|bill|2000","text":"Your bill for December is ready","who":"City Power"},{"app":"Chat","canReply":true,"chat":true,"code":true,"key":"0|com.example.chat|3|null|10193","text":"","who":"VM-SIGNIN"},{"app":"Chat","canReply":true,"chat":true,"code":false,"key":"0|com.example.chat|2|null|10193","text":"Lunch tomorrow?","who":"Meera"},{"app":"Chat","canReply":true,"chat":true,"code":false,"key":"0|com.example.chat|1|null|10193","text":"Are you coming? I am at the gate","who":"Ravi Kumar"}],"state":"ready"}
+## 4-ravi "Any messages from Ravi?" => Speaking / One message. Chat: Ravi Kumar says, Are you coming? I am at the gate. || chips -
+## 5-app "read my Chat messages" => Speaking / 3 messages. Chat: a code. I don't read those aloud. Chat: Meera says, Lunch tomorrow? Chat: Ravi Kumar says, Are you coming? I am at the gate. || chips -
+## 6-reply "Reply to Ravi that I'm on my way" => Tap the core to talk / To Ravi Kumar on Chat: “I'm on my way” Shall I send it? || chips Send it / Don’t send
+chat app got: 
+clicked
+chat app got: 
+## 8-again "Reply to Ravi that I'm on my way" => Tap the core to talk / To Ravi Kumar on Chat: “I'm on my way” Shall I send it? || chips Send it / Don’t send
+clicked
+Tap the core to talk
+
+Sent to Ravi Kumar.
+chat app got: 12-28 06:07:44.228  5518  5518 I CHATGOT : to Ravi Kumar: I'm on my way
+## 10-gone "Reply to Ravi: hello again" => Tap the core to talk / I can only answer a message that is still in your notifications, and I see none from Ravi. || chips -
+## 11-meera "Reply to Meera: yes, 1 pm" => Tap the core to talk / To Meera on Chat: “yes, 1 pm” Shall I send it? || chips Send it / Don’t send
+## 12-other "volume 40" => Tap the core to talk / Volume 40 percent. || chips -
+## 13-yes "yes" => Tap the core to talk / Volume 40 percent. / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+chat app got: 12-28 06:07:44.228  5518  5518 I CHATGOT : to Ravi Kumar: I'm on my way
+## 14-typed "Reply to Meera: yes, 1 pm" => Tap the core to talk / To Meera on Chat: “yes, 1 pm” Shall I send it? || chips Send it / Don’t send
+## 15-yes "Yes" => Tap the core to talk / Sent to Meera. || chips -
+chat app got: 12-28 06:07:44.228  5518  5518 I CHATGOT : to Ravi Kumar: I'm on my way | 12-28 06:08:39.784  5518  5518 I CHATGOT : to Meera: yes, 1 pm
+app went away
+12-28 06:06:30.526   518  6403 I am_anr  : [0,5693,com.ultron.phone,682114630,Input dispatching timed out (69d3054 com.ultron.phone/com.ultron.phone.MainActivity (server) is not responding. Waited 5007ms for FocusEvent(hasFocus=true))]
+12-28 06:08:48.145   518  2313 I am_kill : [0,5693,com.ultron.phone,0,stop com.ultron.phone due to from pid 6786]
+missing: Later
+missing: Later
+## 16-restart "What did I miss?" => Speaking / 2 notifications. Shell: City Power, Your bill for December is ready. Chat: a code. I don't read those aloud. || chips -
