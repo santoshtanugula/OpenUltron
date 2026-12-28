@@ -20,6 +20,9 @@ pause. The first words are spoken sooner.
 
 **Fixed:** short questions ("what time is it?") were ignored with the local ears.
 
+**Fixed:** on phones with an older Android System WebView (before 116), every AI key failed
+with "AbortSignal.any is not a function".
+
 **Fixed:** quitting the desktop app left its server running, so the next launch attached
 to the old one.
 
