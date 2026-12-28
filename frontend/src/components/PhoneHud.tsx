@@ -312,6 +312,7 @@ const CSS = `
 @keyframes ph-up{from{opacity:0;transform:translateY(14px)}}
 .ph-note{margin:14px 0 0;padding:10px 16px;border-radius:16px;background:var(--glass);font-size:14px;line-height:1.45;color:var(--text)}
 .ph-call{flex:none;display:flex;align-items:center;gap:12px;margin:0 14px 12px;padding:6px 6px 6px 22px;border-radius:32px;background:var(--glass);border:1px solid var(--edge);font-size:16px}
+.ph:has(.ph-call) .ph-core{width:min(100vw,33dvh)} /* room for what it says */
 .ph-call span{color:var(--muted)}.ph-call time{font-variant-numeric:tabular-nums}
 .ph-call button{display:inline-flex;align-items:center;gap:9px;height:52px;margin-left:auto;padding:0 22px;border:0;border-radius:26px;background:#c62d22;color:#fff;font:500 16px "Geist Variable",sans-serif}
 .ph-ideas{flex:none;display:flex;gap:8px;overflow-x:auto;padding:0 16px 14px;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding:16px}
