@@ -38,7 +38,7 @@ try {
   adb('install -r t/tmp-check/chat/o/chat.apk'); adb('shell pm grant com.example.chat android.permission.POST_NOTIFICATIONS');
   await msg(1, 'Ravi Kumar', 'Are you coming? I am at the gate'); await msg(2, 'Meera', 'Lunch tomorrow?'); await msg(3, 'VM-SIGNIN', 'Your login code is 482913');
   adb(`shell "cmd notification post -t 'City Power' bill 'Your bill for December is ready'"`);
-  adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach();
+  adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); await wait(2);
   await say('1-first', 'Read my notifications', 6);
   await tap('Allow notification access'); await wait(2); shot('2-allow'); await tap('Allow'); await wait(2); shot('2-allowed');
   log('listeners: ' + adb('shell settings get secure enabled_notification_listeners').trim());
@@ -51,7 +51,7 @@ try {
   await say('10-gone', 'Reply to Ravi: hello again');
   await say('11-meera', 'Reply to Meera: yes, 1 pm'); await say('12-other', 'volume 40'); await say('13-yes', 'yes'); got();
   await say('14-typed', 'Reply to Meera: yes, 1 pm'); await say('15-yes', 'Yes'); got();
-  adb('shell am force-stop com.ultron.phone'); await back(); await wait(20); await attach(); await say('16-restart', 'What did I miss?', 7);
+  adb('shell am force-stop com.ultron.phone'); await back(); await wait(20); await attach(); log(await click('Later')); await wait(2); await say('16-restart', 'What did I miss?', 7);
 } catch (e) { log('STOPPED ' + e.stack); try { shot('99-stopped'); } catch {} }
 logcat();
 process.exit(0);

@@ -36,8 +36,8 @@ const got = () => log('chat app got: ' + adb('logcat -d -s CHATGOT:I').split('\n
 try {
   adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm size 1080x2340'); adb('shell wm density 420'); await wait(5);
   const app = async (a, sec) => { adb(`shell am start ${a}`); await wait(sec); };
-  await app('-a android.intent.action.SHOW_ALARMS', 100); await app('-a android.settings.SETTINGS', 20);
-  await app('-n com.ultron.phone/.MainActivity', 25); await attach();
+  await app('-a android.intent.action.SHOW_ALARMS', 100); await app('-a android.settings.SETTINGS', 70);
+  await app('-n com.ultron.phone/.MainActivity', 25); await attach(); log(await click('Later')); await wait(2);
   await say('1-first', 'How long was I on Clock today?', 6);
   await tap('Ultron'); shot('2-page'); await tap('Permit usage access'); shot('2-allowed');
   log('appop: ' + adb('shell appops get com.ultron.phone GET_USAGE_STATS').trim());
