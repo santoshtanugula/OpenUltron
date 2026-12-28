@@ -112,10 +112,11 @@ class Rings(private val context: Context) {
         val decline = PendingIntent.getBroadcast(context, 3, Intent(context, RingReceiver::class.java).setAction(DECLINE), FLAGS)
         val gone = PendingIntent.getBroadcast(context, 4, Intent(context, RingReceiver::class.java).setAction(MISSED).putExtra("about", r.about), FLAGS)
         val ultron = Person.Builder().setName("Ultron").setImportant(true).build()
+        // An alarm and not a call: Android 16 plays only those on the alarm's volume.
         val n = NotificationCompat.Builder(context, CALL).setSmallIcon(R.drawable.ic_ring).setContentTitle("Ultron").setContentText("is calling you")
             .setStyle(NotificationCompat.CallStyle.forIncomingCall(ultron, decline, screen(r, true)))
             .setFullScreenIntent(screen(r, false), true).setContentIntent(screen(r, false))
-            .setCategory(NotificationCompat.CATEGORY_CALL).setPriority(NotificationCompat.PRIORITY_MAX).setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
+            .setCategory(NotificationCompat.CATEGORY_ALARM).setPriority(NotificationCompat.PRIORITY_MAX).setVisibility(NotificationCompat.VISIBILITY_PUBLIC)
             .setOngoing(true).setSound(RINGTONE, AudioManager.STREAM_ALARM).build()
         n.flags = n.flags or Notification.FLAG_INSISTENT // until you answer
         notes.cancel(MISSED_ID)
@@ -156,6 +157,8 @@ class Rings(private val context: Context) {
         private const val FLAGS = PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE
         private val RINGTONE get() = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_RINGTONE)
         @Volatile var ringing = false
+        // Kept here and not in an intent: Android may still be starting the app when you pick up.
+        @Volatile var answered: String? = null
     }
 }
 

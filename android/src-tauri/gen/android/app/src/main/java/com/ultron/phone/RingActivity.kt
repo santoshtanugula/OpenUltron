@@ -70,7 +70,8 @@ class RingActivity : Activity() {
     }
 
     private fun talk() {
-        startActivity(Intent(this, MainActivity::class.java).setAction(ANSWERED).putExtra("about", about).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP))
+        Rings.answered = about
+        startActivity(Intent(this, MainActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_SINGLE_TOP))
         finish()
     }
 
@@ -78,6 +79,4 @@ class RingActivity : Activity() {
         unregisterReceiver(over)
         super.onDestroy()
     }
-
-    companion object { const val ANSWERED = "com.ultron.phone.RING_ANSWERED" }
 }

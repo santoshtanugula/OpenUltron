@@ -38,19 +38,12 @@ class DropArgs {
 @TauriPlugin(permissions = [Permission(strings = [Manifest.permission.POST_NOTIFICATIONS], alias = "notes")])
 class RingPlugin(private val activity: Activity) : Plugin(activity) {
     private val rings = Rings(activity)
-    // Not when the app is opened again from the recent apps: Android repeats the old intent then.
-    @Volatile private var picked: Intent? = activity.intent?.takeIf { it.action == RingActivity.ANSWERED && it.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY == 0 }
-
-    override fun onNewIntent(intent: Intent) {
-        if (intent.action == RingActivity.ANSWERED) picked = intent
-    }
 
     @Command
     fun answered(invoke: Invoke) {
-        val i = picked
-        picked = null
-        if (i != null) activity.intent = Intent(activity, activity.javaClass)
-        invoke.resolve(JSObject().apply { if (i != null) put("about", i.getStringExtra("about") ?: "") })
+        val about = Rings.answered
+        Rings.answered = null
+        invoke.resolve(JSObject().apply { if (about != null) put("about", about) })
     }
 
     @Command
