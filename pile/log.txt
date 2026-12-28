@@ -1,0 +1,96 @@
+ok
+missing: Later
+## 1-not-allowed "Handle my messages" => Speaking / Allow Ultron on the page I opened, then say it again. Android calls it notification access. || chips -
+## 2-none "Handle my messages" => Tap the core to talk / No messages wait for an answer. || chips -
+## 3-start "Handle my messages" => Tap the core to talk / No messages wait for an answer. || chips -
+## 3-start: Your messages / 5 / 5 chats wait for you / I write a reply to each. Right sends it, left skips it. If only you know the answer, I ask. / To write them, OpenRouter reads these messages. Never your codes or bank apps. Nothing is sent without your swipe. / Write my replies || text -
+clicked
+## 4-writing: Your messages / P / Priya / Chat / Bhai kal movie ka plan hai kya, raat ka show? / Writing a reply / SEND / SKIP / 1 of 5 || text -
+AI 27.6s: <chat>
+Priya: Bhai kal movie ka plan hai kya, raat ka show?
+</chat> -> ```json
+{
+  "kind": "choose",
+  "options": [
+    {
+      "label": "Haan",
+      "text": "Haan, main aa sakta hoon."
+    },
+    {
+      "label": "Nahi",
+      "text": "Sorry, main nahi aa paunga."
+    }
+  ]
+}
+```
+AI 2.2s: <chat>
+Dev: Ok thanks
+</chat> -> {
+"kind": "none"
+}
+## 5-first: Your messages / P / Priya / Chat / Bhai kal movie ka plan hai kya, raat ka show? / Haan / Nahi / Only you know that. Pick one. / SEND / SKIP / 1 of 4 || text -
+chat app got: 
+a swipe without an answer sent nothing: undefined
+pick: Haan
+told: no question
+## 6-card-0: Your messages / P / Priya / Chat / Bhai kal movie ka plan hai kya, raat ka show? / Haan / Nahi / SEND / SKIP / 1 of 4 || text Haan, main aa sakta hoon.
+AI 4.5s: <chat>
+Meera: What time will you reach the station?
+</chat> -> ```json
+{
+  "kind": "ask",
+  "question": "What time will you reach the station?"
+}
+```
+## 7-undo: Your messages / M / Meera / Chat / What time will you reach the station? / What time will you reach the station? / SEND / SKIP / Sending to Priya / Undo / 2 of 4 || text -
+undo: clicked
+AI 4.7s: <chat>
+Ravi Kumar: Are we still on for Sunday? Bring the kids!
+</chat> -> ```json
+{
+  "kind": "reply",
+  "text": "Yes, we are still on for Sunday! Looking forward to it 😊"
+}
+```
+chat app got: 
+AI 5.2s: <chat>
+Asha: We got the house!!
+</chat> -> ```json
+{
+  "kind": "reply",
+  "text": "That's wonderful news! Congratulations to you both! 🎉"
+}
+```
+chat app got: 
+a swipe without an answer sent nothing: undefined
+pick: no choice
+told: told
+AI 1.4s: <chat>
+Meera: What time will you reach the station?
+</chat>
+My note: around 6 in the evening -> Haan, around 6 in the evening
+## 6-card-1: Your messages / M / Meera / Chat / What time will you reach the station? / SEND / SKIP / 2 of 4 || text Haan, around 6 in the evening
+pick: no choice
+told: no question
+## 6-card-2: Your messages / A / Asha / Chat / We got the house!! / SEND / SKIP / Sending to Ravi Kumar / Undo / 4 of 4 || text That's wonderful news! Congratulations to you both! 🎉
+## 8-end: Your messages / All caught up / 3 sent, 1 skipped / No answer needed / Dev Ok thanks / Forget how I write / Done || text -
+## 9-after: Your messages / All caught up / 3 sent, 1 skipped / No answer needed / Dev Ok thanks / Forget how I write / Done || text -
+chat app got: 12-28 15:00:09.382  6429  6429 I CHATGOT : to Priya: Haan, main aa sakta hoon. | 12-28 15:00:16.614  6429  6429 I CHATGOT : to Meera: Haan, around 6 in the evening | 12-28 15:00:20.551  6429  6429 I CHATGOT : to Ravi Kumar: Yes, we are still on for Sunday! Looking forward to it 😊
+clicked
+## 11-again "answer my messages" => Tap the core to talk / No messages wait for an answer. || chips -
+AI 4.0s: <chat>
+Asha: Good night!
+</chat> -> ```json
+{
+  "kind": "reply",
+  "text": "Good night! Sleep well 😊"
+}
+```
+AI 2.3s: <chat>
+Dev: Ok thanks
+</chat> -> {
+"kind": "none"
+}
+pick: no choice
+chat app got: 12-28 15:00:09.382  6429  6429 I CHATGOT : to Priya: Haan, main aa sakta hoon. | 12-28 15:00:16.614  6429  6429 I CHATGOT : to Meera: Haan, around 6 in the evening | 12-28 15:00:20.551  6429  6429 I CHATGOT : to Ravi Kumar: Yes, we are still on for Sunday! Looking forward to it 😊 | 12-28 15:00:59.199  6429  6429 I CHATGOT : to Asha: Good night! Sleep well 😊
+## 12-left: Your messages / All caught up / 1 sent / No answer needed / Dev Ok thanks / Forget how I write / Done || text -
