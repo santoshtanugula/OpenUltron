@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: true
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: interp, res: interp4, q: quality, ref: 5406363efa410f4e65ac50ac6718ed41613fbdc8 }, { name: send, res: send5, ref: c128a7516baad071af5cc3aca9e8a53c8f4379a9 }, { name: pile, res: pile4, q: quality-pile, ref: 171d5c29cfc05ea77ce7883d9a2401118283d03b } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: ring, res: ring3, api: 34, ref: 220977e66460bfff0e46cf69027127de340b9c1a }, { name: ring, res: ring3b, api: 36, ref: 220977e66460bfff0e46cf69027127de340b9c1a }, { name: send, res: send6, api: 34, ref: c128a7516baad071af5cc3aca9e8a53c8f4379a9 } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
@@ -38,7 +38,7 @@ jobs:
       - run: echo 'KERNEL=="kvm", GROUP="kvm", MODE="0666", OPTIONS+="static_node=kvm"' | sudo tee /etc/udev/rules.d/99-kvm.rules && sudo udevadm control --reload-rules && sudo udevadm trigger --name-match=kvm
       - uses: reactivecircus/android-emulator-runner@v2
         with:
-          api-level: 34
+          api-level: ${{ matrix.api }}
           target: google_apis
           arch: x86_64
           cores: 4

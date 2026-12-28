@@ -5,7 +5,8 @@ const adb = (c) => execSync(`adb ${c}`, { encoding: 'utf8', timeout: 60000 });
 const logcat = () => { try { writeFileSync(`${out}/logcat.txt`, execSync(`adb logcat -d -v time`, { maxBuffer: 2e8, timeout: 60000 }).toString().split('\n').filter((l) => /CHATGOT|SpeechReco|RecognitionS|ultron|AndroidRuntime|DEBUG|libc |lowmemory|lmkd|ActivityManager|ActivityTaskManager|chromium/i.test(l)).join('\n')); } catch (e) { log('logcat ' + e.message); } };
 const wait = (s) => new Promise((r) => setTimeout(r, s * 1000));
 const log = (x) => { console.log(x); appendFileSync(`${out}/log.txt`, x + '\n'); };
-const calm = () => { try { if (!/Application Not Responding/.test(adb('shell dumpsys window windows'))) return; adb('shell uiautomator dump /sdcard/u.xml'); const x = adb('shell cat /sdcard/u.xml'); const b = x.match(/text="Wait"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)?.slice(1).map(Number); log('not responding: ' + x.match(/text="([^"]*isn[^"]*)"/)?.[1]); if (b) { adb(`shell input tap ${(b[0] + b[2]) >> 1} ${(b[1] + b[3]) >> 1}`); execSync('sleep 2'); } } catch {} };
+let teaching = false;
+const calm = () => { if (teaching) return; try { if (!/Application Not Responding/.test(adb('shell dumpsys window windows'))) return; adb('shell uiautomator dump /sdcard/u.xml'); const x = adb('shell cat /sdcard/u.xml'); const b = x.match(/text="Wait"[^>]*bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)?.slice(1).map(Number); log('not responding: ' + x.match(/text="([^"]*isn[^"]*)"/)?.[1]); if (b) { adb(`shell input tap ${(b[0] + b[2]) >> 1} ${(b[1] + b[3]) >> 1}`); execSync('sleep 2'); } } catch {} };
 const shot = (n) => { calm(); writeFileSync(`${out}/${n}.png`, execSync('adb exec-out screencap -p', { maxBuffer: 5e7 })); };
 
 let ws, id = 0; const open = new Map();
@@ -60,21 +61,22 @@ try {
   const flick = async () => { adb(`shell input swipe ${W / 2} ${Math.round(H * 0.7)} ${W / 2} ${Math.round(H * 0.45)} 1200`); await wait(3); };
   const go = async (t) => { for (let i = 0; i < 9; i++) { const p = await at(t); if (p && p[1] > H * 0.2 && p[1] < H * 0.85) { path.push(p); adb(`shell input tap ${p.join(' ')}`); await wait(5); return; } path.push('flick'); await flick(); } throw new Error('no ' + t); };
   await go('Display'); shot('0-display'); await go('Display size and text'); await go('Bold text'); shot('0-settings'); bold(); log('path ' + JSON.stringify(path)); adb('shell settings put secure font_weight_adjustment 0'); await wait(3);
-  adb('shell am force-stop com.android.settings'); adb('shell input keyevent 3'); bold();
+  adb('shell input keyevent 3'); bold();
   await pilot(true); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); await wait(2);
   // teach it
-  log(await click('Later')); await say('1-teach', 'Let me teach you to make the words bold', 5); bars(); adb('shell am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.android.settings'); await wait(9); shot('2-ready'); bars();
-  for (const p of path) { if (p === 'flick') await flick(); else { adb(`shell input tap ${p.join(' ')}`); await wait(6); } } shot('3-steps'); bars(); await bar('Done'); await wait(6); await again(); bold();
+  log(await click('Later')); teaching = true; await say('1-teach', 'Let me teach you to make the words bold', 5); bars(); adb('shell am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.android.settings'); for (let i = 0; i < 40; i++) { await wait(3); if (/Go ahead\./.test(adb('logcat -d -s UltronPilot:D'))) break; } await wait(3); shot('2-ready'); bars();
+  for (const p of path) { if (p === 'flick') await flick(); else { adb(`shell input tap ${p.join(' ')}`); await wait(6); } } shot('3-steps'); bars(); await bar('Done'); await wait(6); teaching = false; await again(); bold();
   log(String(await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronpilot|lessons').then(JSON.stringify)`)));
   // send it
   log(await click('Pilot')); await wait(2); await ev(`document.querySelector('.ph-lessons summary')?.click()`); await wait(1); await ev(`document.querySelector('.ph-pilot')?.scrollTo(0, 9999)`); await wait(2); shot('4-list'); log(await click('Send')); await wait(2); await sheet('5-send'); log(await click('Choose')); await wait(5); shot('6-share'); await tap('Chat with Mom'); await wait(4); shot('7-chat');
-  const text = Buffer.from(adb('logcat -d -s CHATGOT:I').match(/shared (\S+)/g)?.at(-1)?.slice(7) ?? '', 'base64').toString(); log('message: ' + text); const data = text.split('#')[1];
+  const text = Buffer.from(adb('logcat -d -s CHATGOT:I').match(/shared (\S+)/g)?.at(-1)?.slice(7) ?? '', 'base64').toString(); log('message: ' + text); const data = text.split('#')[1]; if (!data) throw new Error('nothing to send');
   // the other phone: nothing taught, words not bold, Ultron closed
-  await pilot(true); await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronpilot|unlearn', { name: 'make the words bold' })`); adb('shell settings put secure font_weight_adjustment 0'); adb('shell am force-stop com.android.settings'); adb('shell am force-stop com.ultron.phone'); await wait(3); bold();
+  await pilot(true); await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronpilot|unlearn', { name: 'make the words bold' })`); adb('shell settings put secure font_weight_adjustment 0'); adb('shell am force-stop com.ultron.phone'); await wait(3); bold();
   adb(`shell "am start -a android.intent.action.VIEW -d 'http://10.0.2.2:8000/task.html#${data}' com.android.chrome"`); await wait(15); shot('8-page'); await tap('No thanks'); await wait(3); shot('8-page'); await tap('Open in Ultron'); await wait(25); ws = null; await attach(); log(await click('Later')); await sheet('9-got'); log(await click('Keep it')); await wait(2); await sheet('10-kept');
-  await pilot(true); await wait(3); await say('11-do', 'make the words bold', 14); bars(8); shot('12-asks'); await bar('Yes'); await wait(6); shot('13-done'); bars(4); bold(); await wait(6); await again(); await sheet('14-back');
+  await pilot(true); await wait(3); teaching = true; await say('11-do', 'make the words bold', 14); bars(8); shot('12-asks'); await bar('Yes'); await wait(6); shot('13-done'); bars(4); bold(); await wait(6); await again(); await sheet('14-back');
   // again: already bold. And no to the question
   await say('15-again', 'make the words bold', 16); bars(3); adb('shell settings put secure font_weight_adjustment 0'); await wait(4); await again(); await say('16-no', 'make the words bold', 45); bars(3); bold();
+  teaching = false;
   // links a scammer would send, with Ultron open
   const S = 'com.android.settings';
   await link(pack('Fix your phone', [['open', S], ['click', S, 'Accessibility']])); await sheet('17-scam'); log(await click('OK'));
