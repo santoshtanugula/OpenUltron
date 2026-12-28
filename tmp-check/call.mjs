@@ -24,6 +24,7 @@ const share = (args) => log(adb(`shell "am start ${args}"`).trim().replace(/\n/g
 const ME = '-n com.ultron.phone/.MainActivity -a android.intent.action.SEND';
 const reads = async (n) => log(`page ${n}: ` + await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronshare|page').then((r) => r.page.length + ' ' + (r.page.match(/<title[^>]*>([^<]*)/) ?? [])[1], String)`));
 const tap = async (t, long) => { for (let i = 0; ; i++) { try { adb('shell uiautomator dump /sdcard/u.xml'); break; } catch (e) { if (i > 5) throw e; await wait(3); } } const x = adb('shell cat /sdcard/u.xml'); const m = [...x.matchAll(/<node [^>]*>/g)].map((m) => m[0]).find((n) => n.includes(`text="${t}"`) || n.includes(`content-desc="${t}"`)); const b = m?.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)?.slice(1).map(Number); if (!b) { log(`no ${t} on screen: ` + [...x.matchAll(/(?:text|content-desc)="([^"]+)"/g)].map((m) => m[1]).join(' / ').slice(0, 400)); return; } const c = `${(b[0] + b[2]) >> 1} ${(b[1] + b[3]) >> 1}`; adb(long ? `shell input swipe ${c} ${c} 900` : `shell input tap ${c}`); log('tapped ' + t); await wait(2); };
+const press = async (t) => { for (let i = 0; i < 12; i++) { try { adb('shell uiautomator dump /sdcard/u.xml'); if (adb('shell cat /sdcard/u.xml').includes(`text="${t}"`)) break; } catch {} await wait(3); } await tap(t); await wait(4); };
 const small = () => { adb('shell wm size reset'); adb('shell wm density reset'); };
 
 const say = async (n, t, s = 5) => {
@@ -34,7 +35,7 @@ const msg = async (id, who, text) => { adb(`shell "am start -n com.example.chat/
 const back = async () => { adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(3); };
 const got = () => log('chat app got: ' + adb('logcat -d -s CHATGOT:I').split('\n').filter((l) => l.includes('to ')).join(' | '));
 try {
-  adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm size 1080x2340'); adb('shell wm density 420'); await wait(5);
+  adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm size 720x1560'); adb('shell wm density 280'); adb('shell settings put global hide_error_dialogs 1'); await wait(75);
   let raw = 0;
   const contact = (who, nums) => { adb('shell content insert --uri content://com.android.contacts/raw_contacts --bind account_type:n: --bind account_name:n:'); raw++;
     adb(`shell "content insert --uri content://com.android.contacts/data --bind raw_contact_id:i:${raw} --bind mimetype:s:vnd.android.cursor.item/name --bind data1:s:'${who}'"`);
@@ -45,12 +46,12 @@ try {
   const front = () => log('front: ' + (adb('shell dumpsys activity activities').match(/topResumedActivity=.*/)?.[0] ?? ''));
   const home = async () => { adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(4); };
   await home(); await wait(22); await attach(); log(await click('Later')); await wait(2);
-  await say('1-first', 'Call Mom', 5); await tap('Don’t allow'); await wait(3); await say('1-again', 'Call Mom', 5); await tap('Allow'); await wait(4); log(String(await ev(`document.querySelector('.ph-say')?.innerText`))); shot('2-mom');
+  await say('1-first', 'Call Mom', 5); await press('Don’t allow'); await wait(3); await say('1-again', 'Call Mom', 5); await press('Allow'); await wait(4); log(String(await ev(`document.querySelector('.ph-say')?.innerText`))); shot('2-mom');
   log(await click('Don')); await wait(3); calls();
   await say('3-which', 'call Ravi'); await say('4-kumar', 'Call Ravi Kumar'); await say('5-home', 'call Ravi Kumar at home'); await say('6-none', 'call Meera');
-  await say('7-mom', 'Call Mom'); log(await click('Call')); await wait(4); shot('8-allow'); await tap('Don’t allow'); await wait(5); shot('9-dialer'); front(); calls();
-  await home(); await say('10-mom', 'Call Mom'); await say('11-yes', 'yes', 4); await tap('Allow'); await wait(6); shot('12-calling'); front(); calls();
-  adb('shell input keyevent 6'); await wait(3); await home(); await say('13-text', "Text Mom that I'm late, are you home?"); await wait(4); shot('14-text'); front();
+  await say('7-mom', 'Call Mom'); log(await click('Call')); await wait(4); await wait(4); shot('8-allow'); await press('Don’t allow'); await wait(5); shot('9-dialer'); front(); calls();
+  await home(); await say('10-mom', 'Call Mom'); await say('11-yes', 'yes', 4); await press('Allow'); await wait(12); shot('12-calling'); front(); calls();
+  adb('shell input keyevent 6'); await wait(3); await home(); await say('13-text', "Text Mom that I'm late, are you home?"); await wait(8); shot('14-text'); front();
 } catch (e) { log('STOPPED ' + e.stack); try { shot('99-stopped'); } catch {} }
 logcat();
 process.exit(0);
