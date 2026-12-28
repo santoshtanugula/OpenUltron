@@ -305,6 +305,7 @@ export function UltronPage() {
   const [call, setCall] = useState(0); // Ultron rang and you picked up: since when, 0 without a call
   const callRef = useRef(call);
   callRef.current = call;
+  const callTalkRef = useRef(0); // when you last said something on it
   const hangUpRef = useRef<() => void>(() => undefined);
   // Pilot mode: Ultron drives the PC; the server owns it, so this only mirrors and switches it.
   const [pilot, setPilot] = useState('');
@@ -923,7 +924,9 @@ export function UltronPage() {
       void listenOnce(settingsRef.current.lang).then(
         (said) => {
           if (!phoneEarsRef.current || phaseRef.current !== 'listening') return;
-          if (!said) return resumeRef.current();
+          // Nobody has spoken for two minutes: don't leave the microphone on.
+          if (!said) return callRef.current && Date.now() - Math.max(callTalkRef.current, spokeAtRef.current) > 120_000 ? hangUpRef.current() : resumeRef.current();
+          callTalkRef.current = Date.now();
           // The phone's recognizer gives no audio to check: refused while a yes is pending (#81).
           void checkNoAudio().then((v) => {
             if (v.owner) return heardRef.current(said);
@@ -1417,7 +1420,7 @@ export function UltronPage() {
         resume();
       };
       // Whisper hallucinates short filler on near-silence; ignore it.
-      if (said.length < 2 || /^(thank you\.?|you\.?|bye\.?|\.+)$/i.test(said)) return ignore('sounded like noise');
+      if (!(callRef.current && hangsUp(said)) && (said.length < 2 || /^(thank you\.?|you\.?|bye\.?|\.+)$/i.test(said))) return ignore('sounded like noise');
       if (settingsRef.current.wakeWord) {
         // ponytail: fuzzy list of how speech-to-text tends to mishear "Ultron".
         const WAKE = /\b(ultron|ultrons|ultran|altron|alltron|all tron|ul tron|ultra on)\b/i;
@@ -1562,6 +1565,7 @@ export function UltronPage() {
       if (spoke) break;
       await new Promise((r) => setTimeout(r, 1000));
     }
+    callTalkRef.current = Date.now();
     if (runId === runIdRef.current) resume();
   };
   const hangUp = () => {

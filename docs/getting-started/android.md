@@ -210,7 +210,7 @@ A routine can open one app, as its last step. Ask "What are my routines?" to hea
 
 1. Say "Ring me at 7:30 am every weekday." The first time, Android asks to allow notifications: tap **Allow**.
 2. At 7:30 your phone rings, even when it is locked or silent. Tap **Answer** and unlock it.
-3. Ultron tells you the day, the weather and the news. Then talk to it, and say "Bye" or tap **Hang up** when you're done.
+3. Ultron tells you the day, the weather and the news. Then talk to it, and say "Bye" or tap **Hang up** when you're done. After two quiet minutes it hangs up by itself.
 
 You can give a reason: "Call me at 5 pm to call the bank." **Ring again in 10 minutes** is for five more minutes in bed. To stop, say "Stop ringing me."
 
