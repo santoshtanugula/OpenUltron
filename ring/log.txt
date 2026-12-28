@@ -1,0 +1,33 @@
+clicked
+## 1-first "Ring me in 40 seconds to call the bank" => Thinking / Ring me in 40 seconds to call the bank || chips -
+tapped Allow
+says: Speaking / I’ll ring you at 3:42 PM to call the bank. || no call
+alarms: Alarm{6f7b332 type 0 origWhen 1798472570605 whenElapsed 190684 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 15:42:50.605 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{6f7b332 type 0 origWhen 1798472570605 whenElapsed 190684 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 15:42:50.605 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+## 2-cancel "cancel all my calls" => Thinking / cancel all my calls || chips -
+not responding: Ultron isn't responding
+alarms: 
+## 3-set "ring me at 7 am every weekday" => Speaking / I’ll ring you at 7:00 AM every weekday. || chips -
+not responding: Ultron isn't responding
+## 4-set "ring me at 9 pm to call mom" => Speaking / I’ll ring you at 9:00 PM to call mom. || chips -
+not responding: Ultron isn't responding
+## 5-list "what are my calls" => Speaking / I’ll ring you at 9:00 PM to call mom, and at 7:00 AM every weekday. || chips -
+not responding: Ultron isn't responding
+## 6-cancel "cancel all my calls" => Tap the core to talk / OK, I won’t ring you any more. || chips -
+not responding: Ultron isn't responding
+alarms: 
+## 7-in-use "Call me in 25 seconds" => Speaking / I’ll ring you at 3:43 PM. || chips -
+not responding: Ultron isn't responding
+rings
+not responding: Ultron isn't responding
+front: topResumedActivity=ActivityRecord{39eb9f2 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}
+not responding: Ultron isn't responding
+notes: 72 android.title=String (Missed call from Ultron) android.text=String (Tap to talk.)flags=0x10 color=0x00000000 category=missed_call vis=PRIVATE))
+sound: 
+## 10-in-use "Call me in 25 seconds to check the oven" => Thinking / Call me in 25 seconds to check the oven || chips -
+not responding: Ultron isn't responding
+rings
+not responding: Ultron isn't responding
+says: Tap the core to talk / I’ll ring you at 3:46 PM to check the oven. || no call
+front: topResumedActivity=ActivityRecord{39eb9f2 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}
+not responding: Ultron isn't responding
+script stopped
