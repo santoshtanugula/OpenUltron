@@ -1,0 +1,23 @@
+Text is at 40,348,280,396
+Big words is at 40,300,280,400
+big words: big true x1
+path [[160,372],[160,350]]
+big words: big true x1
+clicked
+missing: Later
+## 1-teach "Let me teach you to make the words bigger" => Thinking / Let me teach you to make the words bigger || chips -
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead.
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on
+Done: no bar
+big words: big true x2
+{"lessons":[]}
+missing: Pilot
+missing: Send
+## 5-send: Thinking / Let me teach you to make the words bigger || ULTRON / Standalone / Thinking / Let me teach you to make the words bigger / Message Ultron
+missing: Choose
+no Chat with Mom on screen: Text / Big words / Once upon a time
+message: 
+STOPPED Error: nothing to send
+    at file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:73:203
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on > Pilot was switched off.
