@@ -2660,7 +2660,7 @@ export function UltronPage() {
         </div>
       )}
       <UpdateSheet s={updates} />
-      {given && !setup && (
+      {given && (
         <HandedTask
           key={JSON.stringify(given)}
           task={given}
