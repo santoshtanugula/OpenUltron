@@ -45,8 +45,8 @@ const bold = () => log('big words: ' + (adb('logcat -d -s LAMP:I').match(/big (t
 const fresh = () => adb('shell pm clear com.example.lamp');
 const bars = (n = 6) => log('bar: ' + adb('logcat -d -s UltronPilot:D').split('\n').filter((l) => l.includes('BAR')).slice(-n).map((l) => l.split('BAR ')[1]).join(' > '));
 const bar = async (n, side = 'right') => { // the bar's last button; uiautomator would switch Pilot off
-  const w = adb('shell dumpsys window windows').split('Window #').find((x) => /ty=ACCESSIBILITY_OVERLAY/.test(x) && /com\.ultron\.phone/.test(x)); const f = w?.match(/ frame=\[(-?\d+),(-?\d+)\]\[(-?\d+),(-?\d+)\]/)?.slice(1).map(Number);
-  if (!f) return log(n + ': no bar'); const d = Number(adb('shell wm density').match(/(\d+)\s*$/)[1]) / 160; const y = n === 'Done' ? f[3] - 30 * d : (f[1] + f[3]) / 2;
+  const w = adb('shell dumpsys window windows').split('Window #').find((x) => /ty=ACCESSIBILITY_OVERLAY/.test(x) && /com\.ultron\.phone/.test(x)); let f = w?.match(/ frame=\[(-?\d+),(-?\d+)\]\[(-?\d+),(-?\d+)\]/)?.slice(1).map(Number);
+  if (!f) { log(n + ': bar not listed, tapping where it always is'); f = [12, 40, 308, 135]; } const d = Number(adb('shell wm density').match(/(\d+)\s*$/)[1]) / 160; const y = n === 'Done' ? f[3] - 30 * d : (f[1] + f[3]) / 2;
   log(`${n} at bar ${f}`); adb(`shell input tap ${Math.round(f[2] - 36 * d)} ${Math.round(y)}`); };
 const at = async (t) => { adb('shell uiautomator dump /sdcard/u.xml'); const x = adb('shell cat /sdcard/u.xml'); const m = [...x.matchAll(/<node [^>]*>/g)].map((m) => m[0]).find((n) => [t, t + ' &amp; touch'].some((x) => n.includes(`text="${x}"`))); const b = m?.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)?.slice(1).map(Number); log(`${t} is at ${b}`); return b && [(b[0] + b[2]) >> 1, (b[1] + b[3]) >> 1]; };
 const pilot = async (on) => { adb(`shell settings put secure enabled_accessibility_services ${on ? 'com.ultron.phone/com.ultron.phone.PilotService' : '""'}`); adb(`shell settings put secure accessibility_enabled ${on ? 1 : 0}`); await wait(3); };
@@ -69,7 +69,7 @@ try {
   for (const p of path) { if (p === 'flick') await flick(); else { adb(`shell input tap ${p.join(' ')}`); await wait(6); } } shot('3-steps'); bars(); await bar('Done'); await wait(6); teaching = false; await again(); bold();
   log(String(await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronpilot|lessons').then(JSON.stringify)`)));
   // send it
-  log(await click('Pilot')); await wait(2); await ev(`document.querySelector('.ph-lessons summary')?.click()`); await wait(1); await ev(`document.querySelector('.ph-pilot')?.scrollTo(0, 9999)`); await wait(2); shot('4-list'); log(await click('Send')); await wait(2); await sheet('5-send'); log(await click('Choose')); await wait(5); shot('6-share'); await tap('Chat with Mom'); await wait(4); shot('7-chat');
+  log(await click('Switch Pilot')); await wait(2); await ev(`document.querySelector('.ph-lessons summary')?.click()`); await wait(1); await ev(`document.querySelector('.ph-pilot')?.scrollTo(0, 9999)`); await wait(2); shot('4-list'); log(await click('Send')); await wait(2); await sheet('5-send'); log(await click('Choose')); await wait(5); shot('6-share'); await tap('Chat with Mom'); await wait(4); shot('7-chat');
   const text = Buffer.from(adb('logcat -d -s CHATGOT:I').match(/shared (\S+)/g)?.at(-1)?.slice(7) ?? '', 'base64').toString(); log('message: ' + text); const data = text.split('#')[1]; if (!data) throw new Error('nothing to send');
   // the other phone: nothing taught, words not bold, Ultron closed
   await pilot(true); await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronpilot|unlearn', { name: 'make the words bigger' })`); fresh(); adb('shell am force-stop com.ultron.phone'); await wait(3); bold();
