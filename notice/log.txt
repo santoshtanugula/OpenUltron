@@ -1,0 +1,5 @@
+clicked
+## 1-first "Read my notifications" => Speaking / Allow Ultron on the page I opened, then ask me again. Android calls it notification access. I read them only when you ask, and no AI sees them. || chips -
+tapped Allow notification access
+tapped Allow
+listeners: com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationListenerService:com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener:com.ultron.phone/com.ultron.phone.NoticeService
