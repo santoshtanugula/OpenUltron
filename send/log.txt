@@ -1,0 +1,13 @@
+Text is at undefined
+Text is at undefined
+Text is at undefined
+Text is at undefined
+Text is at undefined
+Text is at undefined
+Text is at undefined
+Text is at undefined
+Text is at undefined
+STOPPED Error: no Text
+    at go (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:63:249)
+    at async file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:64:3
+bar: 
