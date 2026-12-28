@@ -1,0 +1,549 @@
+12-28 16:09:46.558 D/SystemServerTimingAsync(  672): ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.wm.ActivityTaskManagerService$Lifecycle
+12-28 16:09:46.558 V/SystemServerTimingAsync(  672): ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.wm.ActivityTaskManagerService$Lifecycle took to complete: 0ms
+12-28 16:09:46.558 D/SystemServerTimingAsync(  672): ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.am.ActivityManagerService$Lifecycle
+12-28 16:09:46.558 V/SystemServerTimingAsync(  672): ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.am.ActivityManagerService$Lifecycle took to complete: 0ms
+12-28 16:09:46.560 D/SystemServerTimingAsync(  672): ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.speech.SpeechRecognitionManagerService
+12-28 16:09:46.560 V/SystemServerTimingAsync(  672): ssm.onCompletedEventUser-0_{|Unlocked|}_com.android.server.speech.SpeechRecognitionManagerService took to complete: 0ms
+12-28 16:09:46.577 W/Dck     ( 1868): Disable DCK module - Android debug build without fullaccess [CONTEXT service_id=289 ]
+12-28 16:09:46.588 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:46.589 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:46.599 I/Blockstore( 1868): [DataStoreImpl] Clearing Blockstore Data for package com.ultron.phone [CONTEXT service_id=258 ]
+12-28 16:09:46.609 I/FontLog ( 1490): Package com.ultron.phone has no metadata [CONTEXT service_id=132 ]
+12-28 16:09:46.784 I/ActivityManager(  672): Force stopping com.android.chrome appid=10161 user=-1: set debug app
+12-28 16:09:46.867 V/WindowManagerShell( 1102): Transition requested (#8): android.os.BinderProxy@bdc9a33 TransitionRequestInfo { type = CHANGE, triggerTask = null, pipChange = null, remoteTransition = null, displayChange = DisplayChange { displayId = 0, startAbsBounds = Rect(0, 0 - 320, 640), endAbsBounds = Rect(0, 0 - 320, 640), startRotation = -1, endRotation = -1, physicalDisplayChanged = false }, flags = 0, debugId = 8 }
+12-28 16:09:46.870 I/ActivityTaskManager(  672): Config changes=1c00 {1.0 310mcc260mnc [en_US] ldltr sw427dp w427dp h853dp 120dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 320, 640) mAppBounds=Rect(0, 0 - 320, 640) mMaxBounds=Rect(0, 0 - 320, 640) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.2 s.37 fontWeightAdjustment=0}
+12-28 16:09:46.876 V/ActivityTaskManager(  672): Sending to IME proc com.google.android.inputmethod.latin new config {1.0 310mcc260mnc [en_US] ldltr sw427dp w427dp h853dp 120dpi nrml long port finger qwerty/v/v -nav/h winConfig={ mBounds=Rect(0, 0 - 320, 640) mAppBounds=Rect(0, 0 - 320, 640) mMaxBounds=Rect(0, 0 - 320, 640) mDisplayRotation=ROTATION_0 mWindowingMode=fullscreen mActivityType=undefined mAlwaysOnTop=undefined mRotation=ROTATION_0} as.2 s.80 fontWeightAdjustment=0}
+12-28 16:09:46.996 W/Dck     ( 1868): Disable DCK module - Android debug build without fullaccess [CONTEXT service_id=289 ]
+12-28 16:09:47.237 W/system_server(  672): Long monitor contention with owner binder:672_1F (2937) at void com.android.server.wm.WindowManagerService.setForcedDisplayDensityForUser(int, int, int)(WindowManagerService.java:6211) waiters=3 in void com.android.server.wm.ActivityTaskManagerService$LocalService.onProcessRemoved(java.lang.String, int) for 330ms
+12-28 16:09:47.240 W/system_server(  672): Long monitor contention with owner binder:672_1F (2937) at void com.android.server.wm.WindowManagerService.setForcedDisplayDensityForUser(int, int, int)(WindowManagerService.java:6211) waiters=4 in void com.android.server.wm.ActivityTaskManagerService$LocalService.setAccessibilityServiceUids(android.util.IntArray) for 329ms
+12-28 16:09:47.244 W/system_server(  672): Long monitor contention with owner ActivityManager (704) at com.android.server.am.ProcessRecord com.android.server.am.ProcessList.removeProcessNameLocked(java.lang.String, int, com.android.server.am.ProcessRecord)(ProcessList.java:3506) waiters=0 in int com.android.server.am.ActivityManagerService.getUidState(int) for 219ms
+12-28 16:09:47.245 W/ActivityManager(  672): Slow operation: 338ms so far, now at startProcess: done creating new process record
+12-28 16:09:47.245 W/ActivityManager(  672): Slow operation: 338ms so far, now at startProcess: stepping in to startProcess
+12-28 16:09:47.247 W/ActivityManager(  672): Slow operation: 339ms so far, now at startProcess: done starting proc!
+12-28 16:09:47.272 I/ActivityManager(  672): Start proc 3528:com.android.chrome/u0a161 for broadcast {com.android.chrome/com.google.android.apps.chrome.rlz.RevenueStatsConfigurationUpdateReceiver}
+12-28 16:09:47.273 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:09:47.327 E/.android.chrome( 3528): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:09:47.507 I/AppsFilter(  672): interaction: PackageSetting{e604872 com.ultron.phone/10216} -> PackageSetting{f3dc4c3 com.google.android.settings.intelligence/10136} BLOCKED
+12-28 16:09:47.508 I/AppsFilter(  672): interaction: PackageSetting{e604872 com.ultron.phone/10216} -> PackageSetting{1126140 com.google.android.settings.intelligence/10136} BLOCKED
+12-28 16:09:47.546 E/ActivityManager(  672): Unable to freeze binder for 3450: -11
+12-28 16:09:47.547 I/ActivityManager(  672): Killing 3450:com.google.android.settings.intelligence/u0a136 (adj 0): change com.google.android.settings.intelligence
+12-28 16:09:47.552 W/ActivityManager(  672): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 1000ms for connection
+12-28 16:09:47.576 W/ActivityManager(  672): finishReceiver: no app for android.os.BinderProxy@202ce6e
+12-28 16:09:47.588 D/ActivityManager(  672): freezing 2664 com.google.android.photopicker
+12-28 16:09:47.614 V/ActivityManager(  672): Got obituary of 3450:com.google.android.settings.intelligence
+12-28 16:09:47.788 W/ActivityManager(  672): pid 1490 com.google.android.gms.persistent sent binder code 3 with flags 0 to frozen apps and got error -32
+12-28 16:09:47.882 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:47.883 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:47.934 I/ActivityManager(  672): Start proc 3567:com.google.android.settings.intelligence/u0a136 for broadcast {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.batterywidget.impl.BatteryWidgetBootBroadcastReceiver}
+12-28 16:09:47.934 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:09:48.000 E/gs.intelligence( 3567): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:09:48.436 I/Launcher.IconCache( 1394): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity}
+12-28 16:09:48.459 D/ActivityManager(  672): freezing 2742 com.android.carrierdefaultapp
+12-28 16:09:48.504 V/WindowManager(  672): Sent Transition (#8) createdAt=12-28 16:09:46.861 via request=TransitionRequestInfo { type = CHANGE, triggerTask = null, pipChange = null, remoteTransition = null, displayChange = DisplayChange { displayId = 0, startAbsBounds = Rect(0, 0 - 320, 640), endAbsBounds = Rect(0, 0 - 320, 640), startRotation = -1, endRotation = -1, physicalDisplayChanged = false }, flags = 0, debugId = 8 }
+12-28 16:09:48.504 D/ActivityTaskManager(  672): Remove task fragment: deleteTaskFragment
+12-28 16:09:48.521 V/WindowManagerShell( 1102): Transition requested (#9): android.os.BinderProxy@8095cc9 TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@2b7efce, appThread = null, debugName = TaskFragmentComponent }, displayChange = null, flags = 0, debugId = 9 }
+12-28 16:09:48.521 V/WindowManagerShell( 1102): RemoteTransition directly requested for (#9) android.os.BinderProxy@8095cc9: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@2b7efce, appThread = null, debugName = TaskFragmentComponent }
+12-28 16:09:48.555 V/WindowManager(  672): Sent Transition (#9) createdAt=12-28 16:09:47.630 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@b517cb0, appThread = null, debugName = TaskFragmentComponent }, displayChange = null, flags = 0, debugId = 9 }
+12-28 16:09:48.575 I/ActivityManager(  672): Start proc 3590:com.google.android.packageinstaller/u0a104 for broadcast {com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver}
+12-28 16:09:48.575 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:09:48.583 V/WindowManagerShell( 1102): Transition requested (#10): android.os.BinderProxy@88e5de8 TransitionRequestInfo { type = CHANGE, triggerTask = null, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@eaadc01, appThread = null, debugName = TaskFragmentComponent }, displayChange = null, flags = 0, debugId = 10 }
+12-28 16:09:48.583 V/WindowManagerShell( 1102): RemoteTransition directly requested for (#10) android.os.BinderProxy@88e5de8: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@eaadc01, appThread = null, debugName = TaskFragmentComponent }
+12-28 16:09:48.651 V/WindowManager(  672): Sent Transition (#10) createdAt=12-28 16:09:47.742 via request=TransitionRequestInfo { type = CHANGE, triggerTask = null, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@4edff6a, appThread = null, debugName = TaskFragmentComponent }, displayChange = null, flags = 0, debugId = 10 }
+12-28 16:09:48.659 E/ackageinstaller( 3590): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:09:48.667 V/WindowManagerShell( 1102): Transition requested (#11): android.os.BinderProxy@6a0af29 TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a7f42ae, appThread = null, debugName = TaskFragmentComponent }, displayChange = null, flags = 0, debugId = 11 }
+12-28 16:09:48.667 V/WindowManagerShell( 1102): RemoteTransition directly requested for (#11) android.os.BinderProxy@6a0af29: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a7f42ae, appThread = null, debugName = TaskFragmentComponent }
+12-28 16:09:48.668 D/AlphabeticIndexCompat( 1394): computeSectionName: cs: Ultron sectionName: U
+12-28 16:09:48.675 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:48.675 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:48.681 V/WindowManager(  672): Sent Transition (#11) createdAt=12-28 16:09:48.639 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipChange = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a339cf8, appThread = null, debugName = TaskFragmentComponent }, displayChange = null, flags = 0, debugId = 11 }
+12-28 16:09:48.811 D/HealthManager( 1102): register healthDebugReceiver
+12-28 16:09:48.870 W/ActivityManager(  672): pid 3567 com.google.android.settings.intelligence sent binder code 6 with flags 2 to frozen apps and got error -74
+12-28 16:09:48.872 D/ActivityManager(  672): Too many transaction errors, throttling freezer binder callback.
+12-28 16:09:48.913 D/HealthManager( 1102): unregister healthDebugReceiver
+12-28 16:09:48.918 I/ActivityManager(  672): Finished processing BOOT_COMPLETED for u0
+12-28 16:09:48.986 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:09:48.986 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:09:48.987 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:09:48.987 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:09:48.987 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:09:48.991 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:09:48.991 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:09:48.991 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:09:48.991 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:09:48.992 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:09:48.992 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:09:48.992 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:09:48.993 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:09:48.993 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:09:48.993 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:09:49.221 I/ActivityManager(  672): Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10141; uidState: BTOP; uidBFSL: [BFSL]; intent: Intent { xflg=0x4 cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<946e826 android.intent.action.BOOT_COMPLETED/u0,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; allowWiu:58; targetSdkVersion:35; callerTargetSdkVersion:35; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-28 16:09:49.290 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:09:49.302 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:09:49.496 I/AppsFilter(  672): interaction: PackageSetting{e604872 com.ultron.phone/10216} -> PackageSetting{9c082bb com.google.android.rkpdapp/10198} BLOCKED
+12-28 16:09:49.497 I/AppsFilter(  672): interaction: PackageSetting{e604872 com.ultron.phone/10216} -> PackageSetting{66ed3d8 com.google.android.settings.intelligence/10136} BLOCKED
+12-28 16:09:49.927 V/SettingsSearchProvider( 1402): com.android.settings.development.WirelessDebuggingFragment$2@2f9b135 tried to add an empty non-indexable key
+12-28 16:09:50.032 D/PrefCtrlListHelper( 1402): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 16:09:50.085 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:09:50.085 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:09:50.086 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:09:50.086 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:09:50.086 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:09:50.243 D/ActivityManager(  672): freezing 2481 com.android.cellbroadcastreceiver
+12-28 16:09:50.399 D/PrefCtrlListHelper( 1402): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 16:09:50.596 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:50.596 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:50.605 D/PrefCtrlListHelper( 1402): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 16:09:50.685 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:09:50.685 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:09:50.687 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:09:50.687 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:09:50.687 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:09:51.507 I/ActivityManager(  672): Start proc 3693:com.google.android.accessibility.switchaccess/u0a167 for content provider {com.google.android.accessibility.switchaccess/com.google.android.accessibility.switchaccess.systemsettings.search.SwitchAccessSearchIndexablesProvider}
+12-28 16:09:51.508 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:09:51.575 W/ActivityManager(  672): Slow operation: 85ms so far, now at startProcess: returned from zygote!
+12-28 16:09:51.628 W/ActivityManager(  672): Slow operation: 138ms so far, now at startProcess: done updating battery stats
+12-28 16:09:51.628 W/ActivityManager(  672): Slow operation: 138ms so far, now at startProcess: building log message
+12-28 16:09:51.628 I/ActivityManager(  672): Start proc 3697:com.google.android.apps.messaging/u0a144 for content provider {com.google.android.apps.messaging/com.google.android.apps.messaging.settings.search.MessagesSearchIndexablesProvider}
+12-28 16:09:51.628 W/ActivityManager(  672): Slow operation: 138ms so far, now at startProcess: starting to update pids map
+12-28 16:09:51.628 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:09:51.628 W/ActivityManager(  672): Slow operation: 138ms so far, now at startProcess: done updating pids map
+12-28 16:09:51.628 W/ActivityManager(  672): Slow operation: 129ms so far, now at startProcess: asking zygote to start proc
+12-28 16:09:51.658 W/ActivityManager(  672): Slow operation: 159ms so far, now at startProcess: returned from zygote!
+12-28 16:09:51.677 W/ActivityManager(  672): Slow operation: 178ms so far, now at startProcess: done updating battery stats
+12-28 16:09:51.677 W/ActivityManager(  672): Slow operation: 178ms so far, now at startProcess: building log message
+12-28 16:09:51.677 I/ActivityManager(  672): Start proc 3715:com.google.android.apps.safetyhub/u0a134 for content provider {com.google.android.apps.safetyhub/com.google.android.apps.safetyhub.platformsettings.search.EmergencySearchIndexablesProvider}
+12-28 16:09:51.677 W/ActivityManager(  672): Slow operation: 178ms so far, now at startProcess: starting to update pids map
+12-28 16:09:51.677 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:09:51.677 W/ActivityManager(  672): Slow operation: 178ms so far, now at startProcess: done updating pids map
+12-28 16:09:51.677 W/ActivityManager(  672): Slow operation: 153ms so far, now at startProcess: asking zygote to start proc
+12-28 16:09:51.692 W/ActivityManager(  672): Slow operation: 168ms so far, now at startProcess: returned from zygote!
+12-28 16:09:51.714 E/nect.controller( 3720): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:09:51.716 W/ActivityManager(  672): Slow operation: 191ms so far, now at startProcess: done updating battery stats
+12-28 16:09:51.716 W/ActivityManager(  672): Slow operation: 191ms so far, now at startProcess: building log message
+12-28 16:09:51.716 I/ActivityManager(  672): Start proc 3720:com.google.android.healthconnect.controller/u0a207 for content provider {com.google.android.healthconnect.controller/com.android.healthconnect.controller.searchindexables.HealthConnectSearchIndexablesProvider}
+12-28 16:09:51.716 W/ActivityManager(  672): Slow operation: 191ms so far, now at startProcess: starting to update pids map
+12-28 16:09:51.716 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:09:51.716 W/ActivityManager(  672): Slow operation: 192ms so far, now at startProcess: done updating pids map
+12-28 16:09:51.716 W/ActivityManager(  672): Slow operation: 178ms so far, now at startProcess: asking zygote to start proc
+12-28 16:09:51.736 W/ActivityManager(  672): Slow operation: 198ms so far, now at startProcess: returned from zygote!
+12-28 16:09:51.736 W/ActivityManager(  672): Slow operation: 198ms so far, now at startProcess: done updating battery stats
+12-28 16:09:51.736 W/ActivityManager(  672): Slow operation: 198ms so far, now at startProcess: building log message
+12-28 16:09:51.736 I/ActivityManager(  672): Start proc 3732:com.google.android.marvin.talkback/u0a163 for content provider {com.google.android.marvin.talkback/com.google.android.accessibility.talkback.preference.search.TalkBackSearchIndexablesProvider}
+12-28 16:09:51.736 W/ActivityManager(  672): Slow operation: 198ms so far, now at startProcess: starting to update pids map
+12-28 16:09:51.737 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:09:51.737 W/ActivityManager(  672): Slow operation: 198ms so far, now at startProcess: done updating pids map
+12-28 16:09:51.795 E/marvin.talkback( 3732): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:09:51.856 E/ty.switchaccess( 3693): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:09:51.869 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:51.870 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:51.959 E/.apps.safetyhub( 3715): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:09:52.035 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:52.035 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:52.154 W/PersonalSafety( 2357): Debug page in internal setting true, true, false  [CONTEXT service_id=310 ]
+12-28 16:09:52.487 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:52.490 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:52.580 W/ActivityManager(  672): Background start not allowed: service Intent { xflg=0x4 cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=3697 uid=10144 pkg=com.google.android.apps.messaging startFg?=false
+12-28 16:09:52.584 W/ActivityManager(  672): Background start not allowed: service Intent { xflg=0x4 cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=3697 uid=10144 pkg=com.google.android.apps.messaging startFg?=false
+12-28 16:09:52.591 D/WifiHealthMonitor(  672): OS build version: sdk_gphone64_x86_64-userdebug 16 BE2A.250530.026.F3 13894323 dev-keys Wifi stack version: 360519000 Wifi driver version: 1.0 Wifi firmware version: 1.0
+12-28 16:09:52.673 W/ActivityManager(  672): Background start not allowed: service Intent { xflg=0x4 cmp=com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService } to com.google.android.apps.messaging/.shared.datamodel.action.execution.ActionExecutorImpl$EmptyService from pid=3697 uid=10144 pkg=com.google.android.apps.messaging startFg?=false
+12-28 16:09:52.710 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:52.710 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:52.760 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:52.761 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:09:52.942 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:09:52.942 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:09:53.037 W/PersonalSafety( 2357): Debug page in internal setting true, true, false  [CONTEXT service_id=310 ]
+12-28 16:09:53.563 W/libc    ( 1868): Access denied finding property "ro.hardware.chipname"
+12-28 16:09:53.948 I/ActivityManager(  672): Background started FGS: Allowed [callingPackage: com.google.android.apps.messaging; callingUid: 10144; uidState: TRNB; uidBFSL: n/a; intent: Intent { xflg=0x4 cmp=com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_FGS_PERMISSION; tempAllowListReason:<null>; allowWiu:-1; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-28 16:09:53.999 W/ActivityManager(  672): Foreground service started from background can not have location/camera/microphone access: service com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService
+12-28 16:09:54.089 W/IndexDataConverter( 3567): Skipping index for null-key item IndexData.Builder {title: Wireless debugging,package: com.android.settings}
+12-28 16:09:54.504 I/PeopleInitIntentOp( 1868): Not initializing debuggability [CONTEXT service_id=5 ]
+12-28 16:09:54.662 I/GmsDebugLogger( 1868): [53] +mlkit.barcode.ui:0
+12-28 16:09:54.699 I/ActivityManager(  672): Start proc 3946:com.google.android.apps.messaging:rcs/u0a144 for service {com.google.android.apps.messaging/com.google.android.ims.service.JibeService}
+12-28 16:09:54.699 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:09:54.744 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:09:54.744 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:09:55.443 I/GmsDebugLogger( 1868): [53] +tflite_dynamite:-1
+12-28 16:09:55.709 W/ActivityManager(  672): Unable to start service Intent { act=grpc.io.action.BIND xflg=0x4 cmp=com.google.android.apps.stargate/.endpointservice.GrpcEndpointService } U=0: not found
+12-28 16:09:55.740 W/ActivityManager(  672): Unbind failed: could not find connection for android.os.BinderProxy@2666cea
+12-28 16:09:56.196 W/AllowlistedPackageIdentifiers( 3567): Is debuggable: false
+12-28 16:09:56.271 W/ActivityManager(  672): Foreground service started from background can not have location/camera/microphone access: service com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService
+12-28 16:09:56.271 I/ActivityManager(  672): Background started FGS: Allowed [callingPackage: com.google.android.apps.messaging; callingUid: 10144; uidState: FGS ; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.messaging/com.google.apps.tiktok.concurrent.InternalForegroundService }; code:PROC_STATE_FGS; tempAllowListReason:<null>; allowWiu:-1; targetSdkVersion:36; callerTargetSdkVersion:36; startForegroundCount:1; bindFromPackage:null: isBindService:false] (Called on SHORT_SERVICE)
+12-28 16:09:56.833 W/ActivityManager(  672): Unable to start service Intent { act=grpc.io.action.BIND xflg=0x4 cmp=com.google.android.apps.stargate/.endpointservice.GrpcEndpointService } U=0: not found
+12-28 16:09:56.833 W/ActivityManager(  672): Unbind failed: could not find connection for android.os.BinderProxy@a048bde
+12-28 16:09:57.951 D/ActivityManager(  672): freezing 2816 com.android.externalstorage
+12-28 16:09:58.348 I/ActivityManager(  672): Start proc 4036:com.google.android.adservices.api/u0a193 for service {com.google.android.adservices.api/com.android.adservices.common.AdServicesCommonService}
+12-28 16:09:58.350 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:09:58.379 E/.adservices.api( 4036): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:09:58.513 W/ActivityManager(  672): Unable to start service Intent { act=grpc.io.action.BIND xflg=0x4 cmp=com.google.android.apps.stargate/.endpointservice.GrpcEndpointService } U=0: not found
+12-28 16:09:58.513 W/ActivityManager(  672): Unbind failed: could not find connection for android.os.BinderProxy@6e5ac00
+12-28 16:09:58.573 I/ModuleSetMgr( 1868): Download of container feature permissions_debug is disabled.
+12-28 16:09:58.573 I/ModuleSetMgr( 1868): Download of container feature semanticlocation_debug is disabled.
+12-28 16:09:58.574 I/ModuleSetMgr( 1868): Download of container feature tensorgps_debug is disabled.
+12-28 16:09:58.616 I/GmsDebugLogger( 1868): [78] 
+12-28 16:09:58.618 I/GmsDebugLogger( 1868): [52] 
+12-28 16:09:58.623 I/GmsDebugLogger( 1868): [83] 1 []
+12-28 16:09:58.642 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:09:58.652 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:09:58.677 I/GmsDebugLogger( 1868): [52] 
+12-28 16:09:58.692 I/GmsDebugLogger( 1868): [83] 1 [mlkit.barcode.ui]
+12-28 16:09:58.696 I/GmsDebugLogger( 1868): [52] 
+12-28 16:09:58.698 I/GmsDebugLogger( 1868): [83] 1 [tflite_dynamite]
+12-28 16:09:58.735 D/HealthManager( 1102): register healthDebugReceiver
+12-28 16:09:58.738 D/HealthManager( 1102): unregister healthDebugReceiver
+12-28 16:09:58.742 I/ModuleSetMgr( 1868): Download of container feature permissions_debug is disabled.
+12-28 16:09:58.742 I/ModuleSetMgr( 1868): Download of container feature semanticlocation_debug is disabled.
+12-28 16:09:58.742 I/ModuleSetMgr( 1868): Download of container feature tensorgps_debug is disabled.
+12-28 16:09:59.598 W/binder_debug(    0): 8 callbacks suppressed
+12-28 16:09:59.358 W/ActivityManager(  672): pid 1868 com.google.android.gms sent binder code 1 with flags 2 to frozen apps and got error -2147483646
+12-28 16:09:59.508 W/Dck     ( 1868): Disable DCK module - Android debug build without fullaccess [CONTEXT service_id=289 ]
+12-28 16:09:59.666 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:09:59.666 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:10:00.427 W/ActivityManager(  672): Receiver with filter android.content.IntentFilter@f93b80b already registered for pid 3946, callerPackage is com.google.android.apps.messaging
+12-28 16:10:00.441 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:10:00.441 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:10:00.449 W/ActivityManager(  672): Receiver with filter android.content.IntentFilter@a1265e2 already registered for pid 3946, callerPackage is com.google.android.apps.messaging
+12-28 16:10:00.497 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:10:00.497 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:10:00.520 W/libc    ( 1868): Access denied finding property "ro.hardware.chipname"
+12-28 16:10:00.595 I/PeopleInitIntentOp( 1868): Not initializing debuggability [CONTEXT service_id=5 ]
+12-28 16:10:00.658 I/GmsDebugLogger( 1868): [52] 
+12-28 16:10:00.662 I/GmsDebugLogger( 1868): [83] 1 [mlkit.barcode.ui]
+12-28 16:10:00.693 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:10:00.693 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:10:01.078 W/ActivityManager(  672): Unable to start service Intent { act=grpc.io.action.BIND xflg=0x4 cmp=com.google.android.apps.stargate/.endpointservice.GrpcEndpointService } U=0: not found
+12-28 16:10:01.078 W/ActivityManager(  672): Unbind failed: could not find connection for android.os.BinderProxy@67826e4
+12-28 16:10:01.791 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:10:01.792 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:10:02.503 I/ContentCaptureHelper( 1753): Setting logging level to DEBUG
+12-28 16:10:02.533 D/ActivityManager(  672): sync unfroze 2664 com.google.android.photopicker for 3
+12-28 16:10:03.439 D/ActivityManager(  672): freezing 1319 com.android.bluetooth
+12-28 16:10:03.793 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:10:03.793 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:10:04.981 W/ActivityManager(  672): Unable to start service Intent { act=grpc.io.action.BIND xflg=0x4 cmp=com.google.android.apps.stargate/.endpointservice.GrpcEndpointService } U=0: not found
+12-28 16:10:04.982 W/ActivityManager(  672): Unbind failed: could not find connection for android.os.BinderProxy@b904fbb
+12-28 16:10:06.496 I/init    (    0): processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:47)
+12-28 16:10:06.499 I/init    (    0): processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-28 16:10:06.501 I/init    (    0): starting service 'exec 22 (/system/bin/lmkd --reinit)'...
+12-28 16:10:06.529 I/init    (    0): ... started service 'exec 22 (/system/bin/lmkd --reinit)' has pid 4212
+12-28 16:10:06.299 I/lowmemorykiller(  223): lmkd data connection established
+12-28 16:10:06.446 I/lowmemorykiller(  223): Wakeup counter is reset from 0 to 0
+12-28 16:10:06.446 I/lowmemorykiller(  223): Using psi monitors for memory pressure detection
+12-28 16:10:06.446 I/lowmemorykiller(  223): Properties reinitilized
+12-28 16:10:06.449 I/lowmemorykiller( 4212): lmkd updated properties successfully
+12-28 16:10:06.453 I/lowmemorykiller(  223): lmkd data connection dropped
+12-28 16:10:06.453 I/lowmemorykiller(  223): closing lmkd data connection
+12-28 16:10:06.698 I/init    (    0): Service 'exec 22 (/system/bin/lmkd --reinit)' (pid 4212) exited with status 0 oneshot service took 0.189000 seconds in background
+12-28 16:10:06.717 I/init    (    0): Sending signal 9 to service 'exec 22 (/system/bin/lmkd --reinit)' (pid 4212) process group...
+12-28 16:10:10.756 I/AppsFilter(  672): interaction: PackageSetting{e604872 com.ultron.phone/10216} -> PackageSetting{b473f60 com.google.android.photopicker/10214} BLOCKED
+12-28 16:10:11.946 W/system_server(  672): Long monitor contention with owner ActivityManager (704) at void com.android.server.am.BroadcastQueueImpl.updateRunningList()(BroadcastQueueImpl.java:450) waiters=2 in void com.android.server.am.ActivityManagerService.unbindFinished(android.os.IBinder, android.content.Intent) for 371ms
+12-28 16:10:11.975 W/system_server(  672): Long monitor contention with owner ActivityManager (704) at void com.android.server.am.BroadcastQueueImpl.updateRunningList()(BroadcastQueueImpl.java:450) waiters=3 in int com.android.server.am.ActivityManagerService$LocalService.broadcastIntent(android.content.Intent, android.content.IIntentReceiver, java.lang.String[], boolean, int, int[], java.util.function.BiFunction, android.os.Bundle) for 559ms
+12-28 16:10:12.142 D/ActivityManager(  672): freezing 3006 com.google.android.documentsui
+12-28 16:10:12.150 W/ActivityManager(  672): Unable to start service Intent { act=grpc.io.action.BIND xflg=0x4 cmp=com.google.android.apps.stargate/.endpointservice.GrpcEndpointService } U=0: not found
+12-28 16:10:12.151 W/ActivityManager(  672): Unbind failed: could not find connection for android.os.BinderProxy@521dea3
+12-28 16:10:12.170 D/ActivityManager(  672): freezing 2340 com.android.imsserviceentitlement
+12-28 16:10:12.231 I/cn_CronetUrlRequestContext( 3697): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@3fb1170
+12-28 16:10:12.251 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:10:12.252 D/AlphabeticalAppsList( 1394): addAppsWithSections: adding sectionName: U with appInfoTitle: Ultron
+12-28 16:10:12.579 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:10:12.599 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:10:13.060 W/system_server(  672): Long monitor contention with owner binder:672_17 (2176) at void com.android.server.am.OomAdjusterModernImpl.performUpdateOomAdjPendingTargetsLocked(int)(OomAdjusterModernImpl.java:923) waiters=0 in int com.android.server.am.ActivityManagerService.getUidState(int) for 136ms
+12-28 16:10:13.072 W/system_server(  672): Long monitor contention with owner binder:672_17 (2176) at android.content.ComponentName com.android.server.am.ActivityManagerService.startService(android.app.IApplicationThread, android.content.Intent, java.lang.String, boolean, java.lang.String, java.lang.String, int, boolean, int, java.lang.String, java.lang.String)(ActivityManagerService.java:13756) waiters=0 in int com.android.server.am.ActivityManagerService.bindServiceInstance(android.app.IApplicationThread, android.os.IBinder, android.content.Intent, java.lang.String, android.app.IServiceConnection, long, java.lang.String, boolean, int, java.lang.String, android.app.IApplicationThread, java.lang.String, int) for 157ms
+12-28 16:10:13.275 D/ActivityManager(  672): freezing 3133 com.google.android.onetimeinitializer
+12-28 16:10:13.275 D/ActivityManager(  672): freezing 2538 com.android.managedprovisioning
+12-28 16:10:13.276 D/ActivityManager(  672): freezing 2848 com.android.providers.calendar
+12-28 16:10:13.276 D/ActivityManager(  672): freezing 3158 com.android.camera2
+12-28 16:10:13.281 D/ActivityManager(  672): freezing 3206 com.android.devicediagnostics
+12-28 16:10:13.384 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:10:13.384 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:10:13.484 D/ActivityManager(  672): freezing 3251 com.android.dynsystem:dynsystem
+12-28 16:10:13.485 D/ActivityManager(  672): freezing 3236 com.android.dynsystem
+12-28 16:10:13.485 D/ActivityManager(  672): freezing 1830 com.android.keychain
+12-28 16:10:13.485 D/ActivityManager(  672): freezing 2117 com.android.localtransport
+12-28 16:10:13.591 D/ActivityManager(  672): freezing 2994 com.google.android.rkpdapp
+12-28 16:10:13.746 D/ActivityManager(  672): freezing 3278 com.android.shell
+12-28 16:10:13.815 I/cn_CronetUrlRequestContext( 3697): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@a65ace1
+12-28 16:10:14.116 I/cn_CronetUrlRequestContext( 1868): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@150a0fe
+12-28 16:10:14.185 D/ActivityManager(  672): freezing 3320 com.google.android.federatedcompute
+12-28 16:10:14.477 D/ActivityManager(  672): freezing 3528 com.android.chrome
+12-28 16:10:14.525 D/ActivityManager(  672): freezing 2542 com.google.android.dialer
+12-28 16:10:15.447 D/ActivityManager(  672): freezing 3404 com.google.android.ondevicepersonalization.services
+12-28 16:10:15.825 D/ActivityManager(  672): freezing 2189 com.google.android.partnersetup
+12-28 16:10:15.826 D/ActivityManager(  672): freezing 3429 com.google.android.projection.gearhead:car
+12-28 16:10:18.363 D/ActivityManager(  672): freezing 2377 com.google.android.tts
+12-28 16:10:18.974 D/ActivityManager(  672): freezing 3590 com.google.android.packageinstaller
+12-28 16:10:19.341 I/ModuleSetMgr( 1868): Download of container feature permissions_debug is disabled.
+12-28 16:10:19.341 I/ModuleSetMgr( 1868): Download of container feature semanticlocation_debug is disabled.
+12-28 16:10:19.341 I/ModuleSetMgr( 1868): Download of container feature tensorgps_debug is disabled.
+12-28 16:10:20.122 D/ActivityManager(  672): freezing 2664 com.google.android.photopicker
+12-28 16:10:21.034 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:10:21.035 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:10:21.568 W/Dck     ( 1868): Disable DCK module - Android debug build without fullaccess [CONTEXT service_id=289 ]
+12-28 16:10:21.649 I/GmsDebugLogger( 1868): [53] +vision.ocr:-1
+12-28 16:10:21.686 I/GmsDebugLogger( 1868): [101] +mlkit.ocr.common:1
+12-28 16:10:21.725 I/GmsDebugLogger( 1868): [101] +appsearch_impl:1+wasmlibs:1
+12-28 16:10:21.815 I/GmsDebugLogger( 1868): [73] 1801
+12-28 16:10:21.817 I/GmsDebugLogger( 1868): [30] [MlkitOcrCommon.optional:252635100800],[VisionOcr.optional:252635100000],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 16:10:22.229 I/GmsDebugLogger( 1868): [46] container:2526359260800
+12-28 16:10:22.235 I/GmsDebugLogger( 1868): [83] 1 [vision.ocr]
+12-28 16:10:23.001 W/ActivityManager(  672): Unable to start service Intent { act=grpc.io.action.BIND xflg=0x4 cmp=com.google.android.apps.stargate/.endpointservice.GrpcEndpointService } U=0: not found
+12-28 16:10:23.002 W/ActivityManager(  672): Unbind failed: could not find connection for android.os.BinderProxy@1b08008
+12-28 16:10:24.382 D/ActivityManager(  672): freezing 2229 com.google.android.apps.wallpaper
+12-28 16:10:27.517 D/ActivityManager(  672): freezing 3109 com.android.traceur
+12-28 16:10:28.518 D/ActivityManager(  672): freezing 3732 com.google.android.marvin.talkback
+12-28 16:10:28.519 D/ActivityManager(  672): freezing 3693 com.google.android.accessibility.switchaccess
+12-28 16:10:28.562 D/ActivityManager(  672): freezing 3720 com.google.android.healthconnect.controller
+12-28 16:10:28.563 D/ActivityManager(  672): freezing 2418 com.google.android.cellbroadcastreceiver
+12-28 16:10:29.522 D/ActivityManager(  672): freezing 3715 com.google.android.apps.safetyhub
+12-28 16:10:32.269 I/GmsDebugLogger( 1868): [73] 1801
+12-28 16:10:32.270 I/GmsDebugLogger( 1868): [30] [MlkitOcrCommon.optional:252635100800],[VisionOcr.optional:252635100000],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 16:10:32.272 I/GmsDebugLogger( 1868): [83] 1 [vision.ocr]
+12-28 16:10:33.750 D/ActivityManager(  672): freezing 1881 android.process.media
+12-28 16:10:35.895 I/ActivityManager(  672): Start proc 4439:com.google.android.googlequicksearchbox:googleapp/u0a147 for service {com.google.android.googlequicksearchbox/com.google.frameworks.client.data.android.server.tiktok.GoogleappProcessEndpointService}
+12-28 16:10:35.895 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:10:35.922 E/chbox:googleapp( 4439): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:10:36.028 D/nativeloader( 4439): Load /system/lib64/libwebviewchromium_plat_support.so using class loader ns clns-12 (caller=/data/app/~~0QGmVauG9lwjQQEMZf8K7A==/com.google.android.webview-4jkFDSCXDK7zGtTX3AbZrA==/WebViewGoogle.apk): ok
+12-28 16:10:36.030 I/chromium( 4439): [1228/161036.029708:INFO:variations_seed_loader.cc(67)] Failed to open file for reading.: No such file or directory (2)
+12-28 16:10:36.030 I/chromium( 4439): [1228/161036.030402:INFO:variations_seed_loader.cc(67)] Failed to open file for reading.: No such file or directory (2)
+12-28 16:10:36.040 I/ActivityManager(  672): Start proc 4475:com.google.android.webview:webview_service/u0a166 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-28 16:10:36.040 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:10:36.055 E/ocessService0:0( 4477): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:10:36.058 I/ActivityManager(  672): Start proc 4477:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.google.android.googlequicksearchbox/org.chromium.content.app.SandboxedProcessService0:0}
+12-28 16:10:36.058 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:10:36.063 E/webview_service( 4475): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:10:36.081 I/cr_WebViewApkApp( 4477): version=133.0.6943.137 (694313738) minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-28 16:10:36.109 E/chromium( 4439): [ERROR:simple_version_upgrade.cc(151)] Failed to write a new fake index.
+12-28 16:10:36.135 I/ActivityManager(  672): Start proc 4534:com.google.android.webview:webview_apk/u0a166 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-28 16:10:36.135 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:10:36.153 E/iew:webview_apk( 4534): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:10:36.156 W/chromium( 4477): [WARNING:runtime_features.cc(560)] Fenced frames cannot be enabled in this configuration. Use --enable-features=FencedFrames instead.
+12-28 16:10:36.156 W/chromium( 4477): [WARNING:runtime_features.cc(585)] Topics cannot be enabled in this configuration. Use --enable-features=BrowsingTopics in addition.
+12-28 16:10:36.156 W/chromium( 4477): [WARNING:runtime_features.cc(606)] SharedStorage cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI in addition.
+12-28 16:10:36.217 W/libc    ( 4439): Access denied finding property "vendor.mesa.log"
+12-28 16:10:36.217 W/libc    ( 4439): Access denied finding property "vendor.mesa.log.file"
+12-28 16:10:36.256 W/libc    ( 4439): Access denied finding property "vendor.mesa.vk.trace.per.submit"
+12-28 16:10:36.256 W/libc    ( 4439): Access denied finding property "vendor.mesa.gallium.print.optio"
+12-28 16:10:36.256 W/libc    ( 4439): Access denied finding property "vendor.mesa.vk.trace.frame"
+12-28 16:10:36.261 W/libc    ( 4439): Access denied finding property "vendor.mesa.vk.wsi.headless.swa"
+12-28 16:10:36.293 W/chromium( 4439): [WARNING:viz_main_impl.cc(85)] VizNullHypothesis is disabled (not a warning)
+12-28 16:10:36.310 W/cr_AWNetworkFetcherTask( 4534): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.aab-stable-694313738:58)
+12-28 16:10:36.317 W/chromium( 4439): [1228/161036.317762:WARNING:components/cronet/url_request_context_config.cc:769] Unrecognized Cronet experimental option "enable_telemetry" with params "true
+12-28 16:10:36.317 W/chromium( 4439): 
+12-28 16:10:36.430 E/chromium( 4534): [1228/161036.429523:ERROR:aw_component_update_service.cc(285)] No directory found for component llkgjffcdpffmhiakmfcdcblohccpfmo
+12-28 16:10:36.569 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:10:36.569 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:10:39.493 W/ActivityManager(  672): Unable to start service Intent { act=grpc.io.action.BIND xflg=0x4 cmp=com.google.android.apps.stargate/.endpointservice.GrpcEndpointService } U=0: not found
+12-28 16:10:39.494 W/ActivityManager(  672): Unbind failed: could not find connection for android.os.BinderProxy@ad94a41
+12-28 16:10:43.672 D/ActivityManager(  672): sync unfroze 2229 com.google.android.apps.wallpaper for 3
+12-28 16:10:45.570 D/ActivityManager(  672): sync unfroze 2542 com.google.android.dialer for 6
+12-28 16:10:46.444 D/ActivityManager(  672): freezing 4534 com.google.android.webview:webview_apk
+12-28 16:10:46.445 D/ActivityManager(  672): freezing 4475 com.google.android.webview:webview_service
+12-28 16:10:46.752 D/ActivityManager(  672): freezing 2357 com.google.android.gms.ui
+12-28 16:10:47.294 W/ActivityTaskManager(  672): callingPackage for (uid=2000, pid=4631) has no WPC
+12-28 16:10:47.306 I/ActivityTaskManager(  672): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 xflg=0x4 pkg=com.android.settings cmp=com.android.settings/.Settings} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-28 16:10:47.306 V/WindowManagerShell( 1102): Transition requested (#12): android.os.BinderProxy@6973e1 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 effectiveUid=1000 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 pkg=com.android.settings cmp=com.android.settings/.Settings } baseActivity=ComponentInfo{com.android.settings/com.android.settings.homepage.SettingsHomepageActivity} topActivity=ComponentInfo{com.android.settings/com.android.settings.homepage.SettingsHomepageActivity} origActivity=ComponentInfo{com.android.settings/com.android.settings.Settings} realActivity=ComponentInfo{com.android.settings/com.android.settings.homepage.SettingsHomepageActivity} numActivities=1 lastActiveTime=121091 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@f3b1506} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{533f7c7 com.android.settings.Settings} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(76, 160 - 245, 480) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 320, 640) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 12 }
+12-28 16:10:47.364 V/WindowManager(  672): Sent Transition (#12) createdAt=12-28 16:10:47.299 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 effectiveUid=1000 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 pkg=com.android.settings cmp=com.android.settings/.Settings } baseActivity=ComponentInfo{com.android.settings/com.android.settings.homepage.SettingsHomepageActivity} topActivity=ComponentInfo{com.android.settings/com.android.settings.homepage.SettingsHomepageActivity} origActivity=ComponentInfo{com.android.settings/com.android.settings.Settings} realActivity=ComponentInfo{com.android.settings/com.android.settings.homepage.SettingsHomepageActivity} numActivities=1 lastActiveTime=121091 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9f3244e Task{41e81d9 #8 type=standard A=1000:com.android.settings.root}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 0 - 0, 0) topActivityInfo=ActivityInfo{3ea696f com.android.settings.Settings} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isTopActivityNoDisplay=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false isActivityStackTransparent=false lastNonFullscreenBounds=Rect(76, 160 - 245, 480) capturedLink=null capturedLinkTimestamp=0 requestedVisibleTypes=-9 topActivityRequestOpenInBrowserEducationTimestamp=0 appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false eligibleForLetterboxEducation= false isLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false eligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 topActivityAppBounds=Rect(0, 0 - 320, 640) isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false hasMinAspectRatioOverride=false topActivityLetterboxBounds=null cameraCompatTaskInfo=CameraCompatTaskInfo { freeformCameraCompatMode=inactive}} topActivityMainWindowFrame=null}, pipChange = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 12 }
+12-28 16:10:47.367 V/WindowManagerShell( 1102):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null taskFragmentToken=android.os.BinderProxy@9cda54 windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@e46bdfd, appThread = android.app.IApplicationThread$Stub$Proxy@b02af2, debugName = overlayBackTransition }}
+12-28 16:10:47.367 V/WindowManagerShell( 1102):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@1443543, appThread = android.app.IApplicationThread$Stub$Proxy@71747c0, debugName = LauncherToDream }}
+12-28 16:10:47.367 V/WindowManagerShell( 1102):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null windowingMode=undefined},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null windowingMode=undefined},{NOT atype=undefined independent=true modes=[] flags=NONE mustBeTask=true order=ANY topActivity=null launchCookie=null customAnim=true windowingMode=undefined}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@b463cf9, appThread = android.app.IApplicationThread$Stub$Proxy@512043e, debugName = QuickstepLaunchHome }}
+12-28 16:10:47.691 I/ActivityTaskManager(  672): Displayed com.android.settings/.Settings for user 0: +375ms
+12-28 16:10:47.691 I/ActivityTaskManager(  672): Fully drawn com.android.settings/.Settings: +375ms
+12-28 16:10:49.234 I/ActivityManager(  672): Start proc 4648:com.google.android.ext.services/u0a192 for service {com.google.android.ext.services/android.ext.services.storage.CacheQuotaServiceImpl}
+12-28 16:10:49.234 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:10:49.267 E/id.ext.services( 4648): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:10:51.219 D/ActivityManager(  672): freezing 3292 com.google.android.configupdater
+12-28 16:10:51.764 D/ActivityManager(  672): freezing 2600 com.google.android.gms.unstable
+12-28 16:10:53.463 D/AndroidRuntime( 4665): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 16:10:53.465 I/AndroidRuntime( 4665): Using default boot image
+12-28 16:10:53.466 I/AndroidRuntime( 4665): Leaving lock profiling enabled
+12-28 16:10:53.571 D/nativeloader( 4665): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 16:10:53.608 D/AndroidRuntime( 4665): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 16:10:53.694 D/ActivityManager(  672): freezing 2229 com.google.android.apps.wallpaper
+12-28 16:10:54.478 D/ActivityManager(  672): freezing 3697 com.google.android.apps.messaging
+12-28 16:10:54.671 D/AndroidRuntime( 4665): Shutting down VM
+12-28 16:10:55.641 D/ActivityManager(  672): freezing 2542 com.google.android.dialer
+12-28 16:10:58.238 I/ActivityManager(  672): Process com.google.android.googlequicksearchbox:search (pid 1753) has died: cch+5 CEM 
+12-28 16:10:58.240 W/ActivityManager(  672): pid 1692 com.google.android.googlequicksearchbox:interactor sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 16:10:58.240 W/ActivityManager(  672): pid 4439 com.google.android.googlequicksearchbox:googleapp sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 16:10:58.240 D/ActivityManager(  672): Too many transaction errors, throttling freezer binder callback.
+12-28 16:10:58.257 W/ActivityManager(  672): pid 672 system sent binder code 1 with flags 1 to frozen apps and got error -32
+12-28 16:10:58.257 D/ActivityManager(  672): Too many transaction errors, throttling freezer binder callback.
+12-28 16:10:59.327 D/ActivityManager(  672): freezing 4648 com.google.android.ext.services
+12-28 16:10:59.705 W/ActivityManager(  672): Unable to start service Intent { act=com.google.android.play.core.splitinstall.BIND_SPLIT_INSTALL_SERVICE xflg=0x4 pkg=com.android.vending } U=0: not found
+12-28 16:10:59.723 I/GmsDebugLogger( 1868): [73] 1801
+12-28 16:10:59.724 I/GmsDebugLogger( 1868): [30] [MlkitOcrCommon.optional:252635100800],[Wasmlibs.optional:252635100800],[MlkitBarcodeUi.optional:252635100800],[VisionBarcode.optional:252635100800],[VisionOcr.optional:252635100000],[Appsearch.optional:252635100800],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 16:10:59.818 D/AndroidRuntime( 4708): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 16:10:59.822 I/AndroidRuntime( 4708): Using default boot image
+12-28 16:10:59.822 I/AndroidRuntime( 4708): Leaving lock profiling enabled
+12-28 16:10:59.904 D/nativeloader( 4708): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 16:10:59.929 D/AndroidRuntime( 4708): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 16:11:00.969 D/AndroidRuntime( 4708): Shutting down VM
+12-28 16:11:04.406 D/HealthManager( 1102): register healthDebugReceiver
+12-28 16:11:04.408 I/AppsFilter(  672): interaction: PackageSetting{e604872 com.ultron.phone/10216} -> PackageSetting{9cd9a69 com.google.android.settings.intelligence/10136} BLOCKED
+12-28 16:11:04.415 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.415 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.415 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.415 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.415 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.415 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.415 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.415 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.415 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.415 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.415 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:11:04.415 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:11:04.417 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.417 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.417 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:11:04.421 E/ActivityManager(  672): Unable to freeze binder for 3567: -11
+12-28 16:11:04.422 I/ActivityManager(  672): Killing 3567:com.google.android.settings.intelligence/u0a136 (adj 100): change com.google.android.settings.intelligence
+12-28 16:11:04.424 W/ActivityManager(  672): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 1000ms for connection
+12-28 16:11:04.424 W/ActivityManager(  672): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.appsearchindexing.impl.AppSearchIndexUpdateJobService in 11000ms for connection
+12-28 16:11:04.425 W/ActivityManager(  672): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.suggestions.SuggestionService in 21000ms for connection
+12-28 16:11:04.433 D/HealthManager( 1102): unregister healthDebugReceiver
+12-28 16:11:04.440 W/ActivityManager(  672): ProcessRecord{b57416f 0:com.google.android.settings.intelligence/u0a136} is attached to a previous process 3567
+12-28 16:11:04.503 D/PrefCtrlListHelper( 1402): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 16:11:04.524 V/ActivityManager(  672): Got obituary of 3567:com.google.android.settings.intelligence
+12-28 16:11:04.525 W/ActivityManager(  672): Slow operation: 85ms so far, now at startProcess: asking zygote to start proc
+12-28 16:11:04.532 W/ActivityManager(  672): Slow operation: 92ms so far, now at startProcess: returned from zygote!
+12-28 16:11:04.532 W/ActivityManager(  672): Slow operation: 92ms so far, now at startProcess: done updating battery stats
+12-28 16:11:04.532 W/ActivityManager(  672): Slow operation: 92ms so far, now at startProcess: building log message
+12-28 16:11:04.532 I/ActivityManager(  672): Start proc 4732:com.google.android.settings.intelligence/u0a136 for service {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.sliceindexing.impl.SliceIndexUpdateJobService}
+12-28 16:11:04.532 W/ActivityManager(  672): Slow operation: 92ms so far, now at startProcess: starting to update pids map
+12-28 16:11:04.532 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:11:04.532 W/ActivityManager(  672): Slow operation: 92ms so far, now at startProcess: done updating pids map
+12-28 16:11:04.551 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.551 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.551 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.551 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.551 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:11:04.567 E/gs.intelligence( 4732): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:11:04.572 V/SettingsSearchProvider( 1402): com.android.settings.development.WirelessDebuggingFragment$2@2f9b135 tried to add an empty non-indexable key
+12-28 16:11:04.619 D/PrefCtrlListHelper( 1402): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 16:11:04.685 D/PrefCtrlListHelper( 1402): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 16:11:04.694 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.694 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.695 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.695 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.695 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:11:04.725 W/AllowlistedPackageIdentifiers( 4732): Is debuggable: false
+12-28 16:11:04.764 D/HealthManager( 1102): register healthDebugReceiver
+12-28 16:11:04.768 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.768 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.770 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.770 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.771 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:11:04.778 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.778 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.785 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.785 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.786 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.786 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.786 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:11:04.790 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.790 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.791 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:11:04.791 W/ActivityManager(  672): pid 4732 com.google.android.settings.intelligence sent binder code 6 with flags 2 to frozen apps and got error -74
+12-28 16:11:04.791 D/ActivityManager(  672): Too many transaction errors, throttling freezer binder callback.
+12-28 16:11:04.793 D/HealthManager( 1102): unregister healthDebugReceiver
+12-28 16:11:04.869 V/SettingsSearchProvider( 1402): com.android.settings.development.WirelessDebuggingFragment$2@2f9b135 tried to add an empty non-indexable key
+12-28 16:11:04.882 D/PrefCtrlListHelper( 1402): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 16:11:04.900 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.900 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.902 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:04.902 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:04.902 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:11:04.903 D/PrefCtrlListHelper( 1402): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 16:11:04.994 D/PrefCtrlListHelper( 1402): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 16:11:05.022 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:05.022 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:05.023 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 16:11:05.023 E/VoiceInputHelper( 1402): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 16:11:05.023 V/OnDeviceRecognitionPreferenceController( 1402): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 16:11:05.343 D/ActivityManager(  672): sync unfroze 3109 com.android.traceur for 7
+12-28 16:11:05.345 D/ActivityManager(  672): sync unfroze 3693 com.google.android.accessibility.switchaccess for 7
+12-28 16:11:05.351 D/ActivityManager(  672): sync unfroze 3697 com.google.android.apps.messaging for 7
+12-28 16:11:05.356 D/ActivityManager(  672): sync unfroze 3715 com.google.android.apps.safetyhub for 7
+12-28 16:11:05.359 D/ActivityManager(  672): sync unfroze 2418 com.google.android.cellbroadcastreceiver for 7
+12-28 16:11:05.363 D/ActivityManager(  672): sync unfroze 2357 com.google.android.gms.ui for 7
+12-28 16:11:05.378 D/ActivityManager(  672): sync unfroze 3720 com.google.android.healthconnect.controller for 7
+12-28 16:11:05.382 D/ActivityManager(  672): sync unfroze 3732 com.google.android.marvin.talkback for 7
+12-28 16:11:05.384 I/ActivityManager(  672): Start proc 4816:com.google.android.googlequicksearchbox:search/u0a147 for content provider {com.google.android.googlequicksearchbox/com.google.android.apps.gsa.assistant.settings.search.AssistantSettingsProvider}
+12-28 16:11:05.385 I/ActivityManager(  672): ProcessObserver broadcast disabled
+12-28 16:11:05.387 E/earchbox:search( 4816): Not starting debugger since process cannot load the jdwp agent.
+12-28 16:11:05.547 W/PersonalSafety( 2357): Debug page in internal setting true, true, false  [CONTEXT service_id=310 ]
+12-28 16:11:05.591 W/PersonalSafety( 2357): Debug page in internal setting true, true, false  [CONTEXT service_id=310 ]
+12-28 16:11:05.614 W/ActivityManager(  672): Unable to start service Intent { act=grpc.io.action.BIND xflg=0x4 cmp=com.google.android.apps.stargate/.endpointservice.GrpcEndpointService } U=0: not found
+12-28 16:11:05.614 W/ActivityManager(  672): Unbind failed: could not find connection for android.os.BinderProxy@339dd65
+12-28 16:11:06.011 W/IndexDataConverter( 4732): Skipping index for null-key item IndexData.Builder {title: Wireless debugging,package: com.android.settings}
+12-28 16:11:06.119 D/AndroidRuntime( 5004): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 16:11:06.123 I/AndroidRuntime( 5004): Using default boot image
+12-28 16:11:06.123 I/AndroidRuntime( 5004): Leaving lock profiling enabled
+12-28 16:11:06.217 D/nativeloader( 5004): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 16:11:06.246 D/AndroidRuntime( 5004): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 16:11:06.476 W/AllowlistedPackageIdentifiers( 4732): Is debuggable: false
+12-28 16:11:06.927 D/ActivityManager(  672): sync unfroze 2600 com.google.android.gms.unstable for 6
+12-28 16:11:06.960 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:11:06.960 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:11:06.989 W/libc    ( 2600): Access denied finding property "persist.adb.tls_server.enable"
+12-28 16:11:06.989 W/libc    ( 2600): Access denied finding property "service.adb.tls.port"
+12-28 16:11:07.301 I/GmsDebugLogger( 1868): [73] 1801
+12-28 16:11:07.302 I/GmsDebugLogger( 1868): [30] [MlkitOcrCommon.optional:252635100800],[VisionOcr.optional:252635100000],[TfliteDynamiteDynamite.integ:264010405100800]
+12-28 16:11:07.303 I/GmsDebugLogger( 1868): [83] 1 [vision.ocr]
+12-28 16:11:07.320 D/AndroidRuntime( 5004): Shutting down VM
+12-28 16:11:08.244 D/ActivityManager(  672): freezing 4439 com.google.android.googlequicksearchbox:googleapp
+12-28 16:11:08.245 D/ActivityManager(  672): freezing 4477 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-28 16:11:12.468 D/AndroidRuntime( 5073): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 16:11:12.471 I/AndroidRuntime( 5073): Using default boot image
+12-28 16:11:12.471 I/AndroidRuntime( 5073): Leaving lock profiling enabled
+12-28 16:11:12.535 D/nativeloader( 5073): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 16:11:12.559 D/AndroidRuntime( 5073): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 16:11:13.603 D/AndroidRuntime( 5073): Shutting down VM
+12-28 16:11:14.417 D/HealthManager( 1102): register healthDebugReceiver
+12-28 16:11:14.424 D/HealthManager( 1102): unregister healthDebugReceiver
+12-28 16:11:15.655 D/ActivityManager(  672): sync unfroze 2542 com.google.android.dialer for 6
+12-28 16:11:18.977 D/AndroidRuntime( 5096): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 16:11:18.981 I/AndroidRuntime( 5096): Using default boot image
+12-28 16:11:18.981 I/AndroidRuntime( 5096): Leaving lock profiling enabled
+12-28 16:11:19.042 D/nativeloader( 5096): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 16:11:19.069 D/AndroidRuntime( 5096): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 16:11:20.109 D/AndroidRuntime( 5096): Shutting down VM
+12-28 16:11:22.741 D/ActivityManager(  672): freezing 2600 com.google.android.gms.unstable
+12-28 16:11:25.467 D/AndroidRuntime( 5118): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 16:11:25.470 I/AndroidRuntime( 5118): Using default boot image
+12-28 16:11:25.470 I/AndroidRuntime( 5118): Leaving lock profiling enabled
+12-28 16:11:25.529 D/nativeloader( 5118): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 16:11:25.554 D/AndroidRuntime( 5118): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 16:11:25.743 D/ActivityManager(  672): freezing 2542 com.google.android.dialer
+12-28 16:11:26.597 D/AndroidRuntime( 5118): Shutting down VM
+12-28 16:11:31.735 D/AndroidRuntime( 5140): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 16:11:31.738 I/AndroidRuntime( 5140): Using default boot image
+12-28 16:11:31.738 I/AndroidRuntime( 5140): Leaving lock profiling enabled
+12-28 16:11:31.798 D/nativeloader( 5140): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 16:11:31.821 D/AndroidRuntime( 5140): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 16:11:31.921 D/ActivityManager(  672): freezing 1868 com.google.android.gms
+12-28 16:11:31.922 D/ActivityManager(  672): freezing 4036 com.google.android.adservices.api
+12-28 16:11:32.871 D/AndroidRuntime( 5140): Shutting down VM
+12-28 16:11:38.000 D/AndroidRuntime( 5162): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 16:11:38.003 I/AndroidRuntime( 5162): Using default boot image
+12-28 16:11:38.003 I/AndroidRuntime( 5162): Leaving lock profiling enabled
+12-28 16:11:38.061 D/nativeloader( 5162): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 16:11:38.085 D/AndroidRuntime( 5162): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 16:11:39.165 D/AndroidRuntime( 5162): Shutting down VM
+12-28 16:11:41.022 D/ActivityManager(  672): freezing 2121 com.google.android.as.oss
+12-28 16:11:42.312 D/ActivityManager(  672): freezing 4816 com.google.android.googlequicksearchbox:search
+12-28 16:11:42.312 D/ActivityManager(  672): freezing 2357 com.google.android.gms.ui
+12-28 16:11:42.313 D/ActivityManager(  672): freezing 3697 com.google.android.apps.messaging
+12-28 16:11:42.313 D/ActivityManager(  672): freezing 3732 com.google.android.marvin.talkback
+12-28 16:11:42.314 D/ActivityManager(  672): freezing 3720 com.google.android.healthconnect.controller
+12-28 16:11:42.314 D/ActivityManager(  672): freezing 2418 com.google.android.cellbroadcastreceiver
+12-28 16:11:42.314 D/ActivityManager(  672): freezing 3715 com.google.android.apps.safetyhub
+12-28 16:11:42.315 D/ActivityManager(  672): freezing 3693 com.google.android.accessibility.switchaccess
+12-28 16:11:42.315 D/ActivityManager(  672): freezing 3109 com.android.traceur
+12-28 16:11:43.316 D/ActivityManager(  672): freezing 1970 android.process.acore
+12-28 16:11:44.307 D/AndroidRuntime( 5184): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 16:11:44.310 I/AndroidRuntime( 5184): Using default boot image
+12-28 16:11:44.310 I/AndroidRuntime( 5184): Leaving lock profiling enabled
+12-28 16:11:44.376 D/nativeloader( 5184): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 16:11:44.400 D/AndroidRuntime( 5184): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 16:11:45.481 D/AndroidRuntime( 5184): Shutting down VM
