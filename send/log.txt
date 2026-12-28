@@ -1,0 +1,34 @@
+Display is at undefined
+Display is at 54,521,158,542
+Display size and text is at 18,581,155,602
+Display size and text is at 18,420,155,441
+Bold text is at 18,594,77,615
+Bold text is at 18,462,77,483
+bold text is 300
+path ["flick",[106,531],"flick",[86,430],"flick",[47,472]]
+bold text is 0
+clicked
+missing: Later
+## 1-teach "Let me teach you to make the words bold" => Thinking / Let me teach you to make the words bold || chips -
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Settings > 1. Open Settings. Go ahead.
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Settings > 1. Open Settings. Go ahead. > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 2. Tap "Notifications"
+Done at bar 9,30,311,101
+bold text is 0
+app went away
+--------- beginning of crash
+12-28 16:49:08.738  1188  1188 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 16:49:08.738  1188  1188 E AndroidRuntime: Process: com.android.phone, PID: 1188
+12-28 16:49:08.738  1188  1188 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-28 16:49:15.444  1189  1189 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 16:49:15.444  1189  1189 E AndroidRuntime: Process: com.android.settings, PID: 1189
+12-28 16:49:15.444  1189  1189 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-28 16:49:19.627   990  1156 E AndroidRuntime: FATAL EXCEPTION: WifiPickerTracker-WifiRepository
+12-28 16:49:19.627   990  1156 E AndroidRuntime: Process: com.android.systemui, PID: 990
+12-28 16:49:19.627   990  1156 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-28 16:49:19.633  1127  1824 E AndroidRuntime: FATAL EXCEPTION: IpClient.wlan0
+12-28 16:49:19.633  1127  1824 E AndroidRuntime: Process: com.android.networkstack.process, PID: 1127
+12-28 16:49:19.633  1127  1824 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+
+"gone"
+script stopped
