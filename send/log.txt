@@ -1,0 +1,60 @@
+Text is at 40,348,280,396
+Big words is at 40,300,280,400
+big words: big true x1
+path [[160,372],[160,350]]
+big words: big true x1
+clicked
+missing: Later
+## 1-teach "Let me teach you to make the words bigger" => Thinking / Let me teach you to make the words bigger || chips -
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead.
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on
+Done at bar 12,40,308,135
+big words: big true x2
+{"lessons":[{"given":false,"name":"make the words bigger","steps":["Open Reader","Tap \"Text\"","Switch \"Big words\" on"],"types":[]}]}
+clicked
+clicked
+## 5-send: Send “make the words bigger” / They see these steps, and nothing else from your phone. / Open Reader / Tap "Text" / Switch "Big words" on / Choose who gets it
+clicked
+on the share sheet: M5TPTcxOVSjJSFUozy9KKVZIykxPTy2Syy9IzZNPzs_VS61IzC3ISdXLAVLyUBCUmpgCVJOck5mcjakoJLWihCiFTpnpEEuBKg0RygE
+tapped Chat with Mom
+message: “make the words bigger”: a task for Ultron on Android. You see every step before it does anything.
+https://codewithnitish01.github.io/OpenUltron/task.html#M5TPTcxOVSjJSFUozy9KKVZIykxPTy2Syy9IzZNPzs_VS61IzC3ISdXLAVLyUBCUmpgCVJOck5mcjakoJLWihCiFTpnpEEuBKg0RygE
+app went away
+12-28 18:50:46.697   579  1023 I am_kill : [0,4501,com.ultron.phone,100,stop com.ultron.phone due to from pid 5143,317920]
+big words: big true x2
+no No thanks on screen: At a glance / Mon, Dec 28 / Mon, Dec 28 / Home / Phone / Phone / Messages / Messages / Chat / Predicted app: Chat / Chrome / Chrome / Camera / Camera / Google search / Google app / Voice search / Google Lens
+no Open in Ultron on screen: At a glance / Mon, Dec 28 / Mon, Dec 28 / Home / Phone / Phone / Messages / Messages / Chat / Predicted app: Chat / Chrome / Chrome / Camera / Camera / Google search / Google app / Voice search / Google Lens
+not running yet
+not running yet
+not running yet
+not running yet
+not running yet
+missing: Later
+## 9-got: Tap the core to talk / Good evening, sir || ULTRON / Standalone / Tap the core to talk / Good evening, sir / Message Ultron
+missing: Keep it
+## 10-kept: Tap the core to talk / Good evening, sir || ULTRON / Standalone / Tap the core to talk / Good evening, sir / Message Ultron / Ultron 1.0.10 is here / You have 1.0.9. The download is 38 MB. / AI keys on older phones / Your settings, keys and memory stay. The first time, Android asks you to allow installs from Ultron. / Install now / Later
+## 11-do "make the words bigger" => Tap the core to talk / Good evening, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on > Learned "make the words bigger"
+Yes: bar not listed, tapping where it always is
+Yes at bar 12,40,308,135
+bar: 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on > Learned "make the words bigger"
+big words: big true x2
+## 14-back: Tap the core to talk / Good evening, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || ULTRON / Standalone / Tap the core to talk / Good evening, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. / Message Ultron / How should I think? / Pick one. Each has a free way, and you can add the others later. / Link my PC / Already use Ultron there? Scan its code. Yo
+## 15-again "make the words bigger" => Tap the core to talk / Good evening, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+bar: 2. Tap "Text" > 3. Switch "Big words" on > Learned "make the words bigger"
+## 16-no "make the words bigger" => Tap the core to talk / Good evening, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+bar: 2. Tap "Text" > 3. Switch "Big words" on > Learned "make the words bigger"
+big words: big true x2
+## 17-scam: Ultron won’t take this task / This task changes how your phone is protected (“Accessibility”). Scammers ask for that, so it can't be kept. / OK
+clicked
+## 18-remote: Ultron won’t take this task / This task opens an app that lets someone else control your phone. Scammers ask for that, so it can't be kept. / OK
+clicked
+## 19-damaged: Ultron won’t take this task / This link is damaged. Ask for it again. / OK
+clicked
+## 20-nameless: Ultron won’t take this task / This link is damaged. Ask for it again. / OK
+clicked
+## 21-own: Someone sent you a task / You’ll say / and Ultron will do this: / Open com.example.none / Type your own words / Not on this phone: com.example.none (com.example.none). Install it first, from Google Play. / Nothing runs now. Is a caller telling you to do this? Don’t: hang up. Keep it only if you know who sent it. / No thanks / Keep it
+clicked
+{"lessons":[]}
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on > Learned "make the words bigger"
