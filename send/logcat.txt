@@ -1,0 +1,348 @@
+12-28 14:34:50.956 W/JavaBinder(  547): BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-28 14:34:51.067 I/ActivityManager(  547): Force stopping com.android.chrome appid=10150 user=-1: set debug app
+12-28 14:34:51.068 I/ActivityManager(  547): Killing 2848:com.android.chrome/u0a150 (adj 905): stop com.android.chrome due to set debug app
+12-28 14:34:51.086 V/ActivityManager(  547): Got obituary of 2848:com.android.chrome
+12-28 14:34:51.140 W/IndexDataConverter( 4133): Skipping index for null-key item IndexData.Builder {title: Wireless debugging,package: com.android.settings}
+12-28 14:34:52.364 I/GmsDebugLogger( 1562): [53] +tflite_dynamite:-1
+12-28 14:34:52.582 W/libc    ( 3216): Access denied finding property "persist.adb.tls_server.enable"
+12-28 14:34:52.582 W/libc    ( 3216): Access denied finding property "service.adb.tls.port"
+12-28 14:34:52.931 W/gle.android.gms( 1562): Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.chimera.debug.ModuleSetJournalUpdate$ModuleSetJournalIntentOperation for action com.google.android.chimera.MODULE_CONFIGURATION_CHANGED (2788) at void hjm.run()(:com.google.android.gms@231818047@23.18.18 (190800-535401451):3) waiters=0 in void hjm.run() for 7.148s
+12-28 14:34:53.529 I/AppsFilter(  547): interaction: PackageSetting{af62525 com.ultron.phone/10192} -> PackageSetting{9bd46fa com.google.android.rkpdapp/10179} BLOCKED
+12-28 14:34:55.958 I/HeterodyneSyncScheduler( 1512): Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-28 14:34:56.168 D/CarrierSvcBindHelper( 1141): onPackageAdded: com.ultron.phone
+12-28 14:34:56.201 D/ImsResolver( 1141): maybeAddedImsService, packageName: com.ultron.phone
+12-28 14:34:56.298 I/ActivityManager(  547): Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10119; uidState: BTOP; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<9725e51 android.intent.action.BOOT_COMPLETED/u0,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-28 14:34:57.785 W/AllowlistedPackageIdentifiers( 4133): Is debuggable: false
+12-28 14:34:57.960 W/binder_debug(    0): 8 callbacks suppressed
+12-28 14:34:58.066 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:34:58.143 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:34:58.247 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:34:58.252 W/libc    ( 3216): Access denied finding property "persist.adb.tls_server.enable"
+12-28 14:34:58.252 W/libc    ( 3216): Access denied finding property "service.adb.tls.port"
+12-28 14:34:58.308 D/CarrierSvcBindHelper( 1141): onPackageModified: com.ultron.phone
+12-28 14:34:58.314 D/ImsResolver( 1141): maybeAddedImsService, packageName: com.ultron.phone
+12-28 14:34:58.327 I/GmsDebugLogger( 1562): [53] +maps_core:-1
+12-28 14:34:58.329 D/ActivityManager(  547): freezing 2909 com.android.externalstorage
+12-28 14:34:58.548 W/libc    ( 1562): Access denied finding property "ro.hardware.chipname"
+12-28 14:34:58.624 I/ActivityManager(  547): Start proc 4716:com.google.android.apps.messaging:rcs/u0a131 for service {com.google.android.apps.messaging/com.google.android.ims.service.JibeService}
+12-28 14:34:58.649 E/s.messaging:rcs( 4716): Not starting debugger since process cannot load the jdwp agent.
+12-28 14:34:58.767 I/GmsDebugLogger( 1562): [53] +mlkit.barcode.ui:0
+12-28 14:34:58.789 I/PeopleInitIntentOp( 1562): Not initializing debuggability [CONTEXT service_id=5 ]
+12-28 14:34:58.862 I/SafetyLabelChangedBroadcastReceiver(  910): received broadcast packageName: com.ultron.phone, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-28 14:34:58.870 W/libc    ( 3216): Access denied finding property "persist.adb.tls_server.enable"
+12-28 14:34:58.874 I/ActivityManager(  547): Flag disabled. Ignoring finishAttachApplication from uid: 10131. pid: 4716
+12-28 14:34:58.897 W/libc    ( 3216): Access denied finding property "service.adb.tls.port"
+12-28 14:34:59.067 W/ActivityManager(  547): Unable to start service Intent { act=com.google.android.play.core.splitinstall.BIND_SPLIT_INSTALL_SERVICE pkg=com.android.vending } U=0: not found
+12-28 14:34:59.201 I/ModuleSetMgr( 1562): Download of container feature multipackage_debug is disabled.
+12-28 14:34:59.201 I/ModuleSetMgr( 1562): Download of container feature permissions_debug is disabled.
+12-28 14:34:59.201 I/ModuleSetMgr( 1562): Download of container feature semanticlocation_debug is disabled.
+12-28 14:34:59.209 I/AiAiEcho( 1727): AppFetcherImpl onPackageChanged com.ultron.phone.
+12-28 14:34:59.209 I/AiAiEcho( 1727): AppIndexer Package:[com.ultron.phone] UserProfile:[0] Enabled:[true].
+12-28 14:34:59.209 I/AiAiEcho( 1727): AppFetcherImplV2 updateApps package:[com.ultron.phone], userId:[0], reason:[package is updated.].
+12-28 14:34:59.288 I/FontLog ( 1512): Package com.ultron.phone has no metadata [CONTEXT service_id=132 ]
+12-28 14:34:59.441 I/BlockstoreStorage( 1562): Clearing Blockstore Data for package com.ultron.phone [CONTEXT service_id=258 ]
+12-28 14:34:59.503 I/ModuleSetMgr( 1562): Download of container feature multipackage_debug is disabled.
+12-28 14:34:59.503 I/ModuleSetMgr( 1562): Download of container feature permissions_debug is disabled.
+12-28 14:34:59.503 I/ModuleSetMgr( 1562): Download of container feature semanticlocation_debug is disabled.
+12-28 14:34:59.612 E/BugleRcsEngine( 4716): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@52bd0b4
+12-28 14:34:59.612 E/BugleRcsEngine( 4716): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+12-28 14:34:59.613 E/ActivityThread( 4716): Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@52bd0b4 that was originally registered here. Are you missing a call to unregisterReceiver()?
+12-28 14:34:59.613 E/ActivityThread( 4716): android.app.IntentReceiverLeaked: Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@52bd0b4 that was originally registered here. Are you missing a call to unregisterReceiver()?
+12-28 14:34:59.613 E/ActivityThread( 4716): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.a(PG:2)
+12-28 14:34:59.830 I/GmsDebugLogger( 1562): [101] +mlkit.ocr.common:1
+12-28 14:34:59.832 I/ModuleSetMgr( 1562): Download of container feature multipackage_debug is disabled.
+12-28 14:34:59.833 I/ModuleSetMgr( 1562): Download of container feature permissions_debug is disabled.
+12-28 14:34:59.833 I/ModuleSetMgr( 1562): Download of container feature semanticlocation_debug is disabled.
+12-28 14:35:00.128 I/ModuleSetMgr( 1562): Download of container feature multipackage_debug is disabled.
+12-28 14:35:00.128 I/ModuleSetMgr( 1562): Download of container feature permissions_debug is disabled.
+12-28 14:35:00.128 I/ModuleSetMgr( 1562): Download of container feature semanticlocation_debug is disabled.
+12-28 14:35:00.185 D/ActivityManager(  547): sync unfroze 1578 com.google.android.ext.services for 6
+12-28 14:35:00.637 I/ActivityManager(  547): Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10149; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:BOOT_COMPLETED; tempAllowListReason:<9725e51 android.intent.action.BOOT_COMPLETED/u0,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-28 14:35:00.642 W/ActivityManager(  547): Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-28 14:35:00.808 I/ActivityManager(  547): Start proc 4880:com.google.android.webview/u0a133 for broadcast {com.google.android.webview/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+12-28 14:35:00.881 E/android.webview( 4880): Not starting debugger since process cannot load the jdwp agent.
+12-28 14:35:01.022 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.032 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.051 I/ActivityManager(  547): Flag disabled. Ignoring finishAttachApplication from uid: 10133. pid: 4880
+12-28 14:35:01.056 W/ActivityManager(  547): Unable to start service Intent { act=android.settings.hats.START_SERVICE pkg=com.google.android.settings.intelligence (has extras) } U=0: not found
+12-28 14:35:01.073 I/AppsFilter(  547): interaction: PackageSetting{14773d com.ultron.phone/10192} -> PackageSetting{b398b32 com.google.android.settings.intelligence/10118} BLOCKED
+12-28 14:35:01.081 E/ActivityManager(  547): Unable to freeze binder for 4133: -11
+12-28 14:35:01.087 I/ActivityManager(  547): Killing 4133:com.google.android.settings.intelligence/u0a118 (adj 0): change com.google.android.settings.intelligence
+12-28 14:35:01.095 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 1000ms for connection
+12-28 14:35:01.095 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.appsearchindexing.impl.AppSearchIndexUpdateJobService in 11000ms for connection
+12-28 14:35:01.095 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService in 21000ms for connection
+12-28 14:35:01.095 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 31000ms for connection
+12-28 14:35:01.103 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.153 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.161 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.169 D/PrefCtrlListHelper( 1162): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 14:35:01.205 V/ActivityManager(  547): Got obituary of 4133:com.google.android.settings.intelligence
+12-28 14:35:01.258 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.281 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.281 E/VoiceInputHelper( 1162): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 14:35:01.281 E/VoiceInputHelper( 1162): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 14:35:01.282 E/VoiceInputHelper( 1162): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 14:35:01.282 E/VoiceInputHelper( 1162): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 14:35:01.282 V/OnDeviceRecognitionPreferenceController( 1162): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 14:35:01.314 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.355 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.370 D/PrefCtrlListHelper( 1162): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-28 14:35:01.469 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.492 V/SettingsSearchProvider( 1162): com.android.settings.development.WirelessDebuggingFragment$2@ce8d530 tried to add an empty non-indexable key
+12-28 14:35:01.511 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.520 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:01.521 E/VoiceInputHelper( 1162): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 14:35:01.521 E/VoiceInputHelper( 1162): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 14:35:01.522 E/VoiceInputHelper( 1162): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-28 14:35:01.522 E/VoiceInputHelper( 1162): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-28 14:35:01.522 V/OnDeviceRecognitionPreferenceController( 1162): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-28 14:35:02.106 W/libc    ( 1162): Access denied finding property "ro.vendor.aware_available"
+12-28 14:35:02.107 I/ActivityManager(  547): Start proc 4932:com.google.android.settings.intelligence/u0a118 for service {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.routines.impl.PruneDatabaseJobService}
+12-28 14:35:02.120 E/gs.intelligence( 4932): Not starting debugger since process cannot load the jdwp agent.
+12-28 14:35:02.261 I/ActivityManager(  547): Flag disabled. Ignoring finishAttachApplication from uid: 10118. pid: 4932
+12-28 14:35:02.271 W/AllowlistedPackageIdentifiers( 4932): Is debuggable: false
+12-28 14:35:02.565 E/BugleRcsEngine( 4716): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@52bd0b4
+12-28 14:35:02.565 E/BugleRcsEngine( 4716): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+12-28 14:35:03.339 I/GmsDebugLogger( 1562): [53] +vision.ocr:-1
+12-28 14:35:03.456 E/AppOps  (  547): 	at com.android.server.wm.ActivityTaskManagerService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:1076)
+12-28 14:35:03.456 E/AppOps  (  547): 	at com.android.server.wm.ActivityTaskManagerService$LocalService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:7006)
+12-28 14:35:03.456 E/AppOps  (  547): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13404)
+12-28 14:35:03.456 E/AppOps  (  547): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13368)
+12-28 14:35:03.456 E/AppOps  (  547): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13404)
+12-28 14:35:03.456 E/AppOps  (  547): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13368)
+12-28 14:35:03.456 E/AppOps  (  547): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13404)
+12-28 14:35:03.456 E/AppOps  (  547): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13368)
+12-28 14:35:03.456 E/AppOps  (  547): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13404)
+12-28 14:35:03.456 E/AppOps  (  547): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13368)
+12-28 14:35:04.271 I/init    (    0): processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-28 14:35:04.273 I/init    (    0): processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-28 14:35:04.275 I/init    (    0): starting service 'exec 23 (/system/bin/lmkd --reinit)'...
+12-28 14:35:04.311 I/init    (    0): ... started service 'exec 23 (/system/bin/lmkd --reinit)' has pid 5082
+12-28 14:35:04.149 I/lowmemorykiller(  151): lmkd data connection established
+12-28 14:35:04.187 I/lowmemorykiller(  151): Using psi monitors for memory pressure detection
+12-28 14:35:04.187 I/lowmemorykiller(  151): Properties reinitilized
+12-28 14:35:04.188 I/lowmemorykiller( 5082): lmkd updated properties successfully
+12-28 14:35:04.188 I/lowmemorykiller(  151): lmkd data connection dropped
+12-28 14:35:04.188 I/lowmemorykiller(  151): closing lmkd data connection
+12-28 14:35:04.356 I/init    (    0): Service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5082) exited with status 0 oneshot service took 0.078000 seconds in background
+12-28 14:35:04.360 I/init    (    0): Sending signal 9 to service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5082) process group...
+12-28 14:35:05.358 D/ActivityManager(  547): freezing 4345 com.android.emergency
+12-28 14:35:05.408 E/BugleRcsEngine( 4716): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@52bd0b4
+12-28 14:35:05.408 E/BugleRcsEngine( 4716): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+12-28 14:35:05.436 D/ActivityManager(  547): freezing 4409 com.google.android.healthconnect.controller
+12-28 14:35:05.562 D/AugmentedAutofillService( 1727): handleOnConnected(): debug=true, verbose=false
+12-28 14:35:05.953 E/BugleRcsEngine( 4716): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@52bd0b4
+12-28 14:35:05.953 E/BugleRcsEngine( 4716): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+12-28 14:35:07.005 W/libc    ( 3216): Access denied finding property "persist.adb.tls_server.enable"
+12-28 14:35:07.005 W/libc    ( 3216): Access denied finding property "service.adb.tls.port"
+12-28 14:35:07.524 I/cr_CronetUrlRequestContext( 4365): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@cbe8c4d
+12-28 14:35:08.583 W/binder_debug(    0): 9 callbacks suppressed
+12-28 14:35:08.787 D/ActivityManager(  547): freezing 3146 com.google.android.documentsui
+12-28 14:35:10.263 D/ActivityManager(  547): freezing 3404 com.android.traceur
+12-28 14:35:10.263 D/ActivityManager(  547): freezing 1404 com.android.cellbroadcastreceiver
+12-28 14:35:10.263 D/ActivityManager(  547): freezing 1286 com.android.bluetooth
+12-28 14:35:10.295 W/libc    ( 3216): Access denied finding property "persist.adb.tls_server.enable"
+12-28 14:35:10.295 W/libc    ( 3216): Access denied finding property "service.adb.tls.port"
+12-28 14:35:10.486 D/ActivityManager(  547): freezing 3454 com.google.android.onetimeinitializer
+12-28 14:35:10.830 W/PhenotypeConfigurationU( 1512): Update for unknown DeviceConfig package com.google.android.gms.chimera_debug [CONTEXT service_id=204 ]
+12-28 14:35:10.830 W/PhenotypeConfigurationU( 1512): bwix: No package exists for config package: com.google.android.gms.chimera_debug
+12-28 14:35:11.063 D/ActivityManager(  547): freezing 3510 com.android.camera2
+12-28 14:35:11.107 I/ModuleSetMgr( 1562): Download of container feature multipackage_debug is disabled.
+12-28 14:35:11.107 I/ModuleSetMgr( 1562): Download of container feature permissions_debug is disabled.
+12-28 14:35:11.107 I/ModuleSetMgr( 1562): Download of container feature semanticlocation_debug is disabled.
+12-28 14:35:11.117 D/ActivityManager(  547): freezing 4880 com.google.android.webview
+12-28 14:35:11.271 D/ActivityManager(  547): freezing 2419 com.android.imsserviceentitlement
+12-28 14:35:11.355 D/ActivityManager(  547): freezing 1351 com.google.android.cellbroadcastreceiver
+12-28 14:35:11.361 I/GmsDebugLogger( 1562): [46] container:2318189190800
+12-28 14:35:11.385 I/ActivityManager(  547): Process com.google.android.gms (pid 1562) has died: fg  BTOP
+12-28 14:35:11.388 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 12212ms for start-requested
+12-28 14:35:11.388 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 1000ms for connection
+12-28 14:35:11.388 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 22212ms for connection
+12-28 14:35:11.388 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 32212ms for connection
+12-28 14:35:11.388 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 42212ms for start-requested
+12-28 14:35:11.398 I/ActivityManager(  547): Process com.google.android.gms.persistent (pid 1512) has died: fg  BTOP
+12-28 14:35:11.400 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 52200ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.fido.fido2.pollux.CableAuthenticatorService in 62199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService in 72199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 82199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 92199ms for connection
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 102199ms for connection
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 112199ms for connection
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService in 122199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.nearby.messages.service.NearbyMessagesService in 132199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 142199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 152199ms for connection
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 162199ms for connection
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.thunderbird.EmergencyPersistentService in 172199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.location.persistent.LocationPersistentService in 182199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 192199ms for connection
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentIntentOperationService in 202199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 212199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.nearby.sharing.ReceiveSurfaceService in 222199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.common.stats.GmsCoreStatsService in 232199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 242199ms for connection
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 252199ms for connection
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureMatchingService in 262199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService in 272199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 282199ms for start-requested
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.auth.account.authenticator.GoogleAccountAuthenticatorService in 292199ms for connection
+12-28 14:35:11.401 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService in 302199ms for start-requested
+12-28 14:35:11.414 I/ActivityManager(  547): Start proc 5252:com.google.android.gms.persistent/u0a128 for service {com.google.android.gms/com.google.android.gms.chimera.PersistentBoundBrokerService}
+12-28 14:35:11.447 E/.gms.persistent( 5252): Not starting debugger since process cannot load the jdwp agent.
+12-28 14:35:11.456 W/ActivityManager(  547): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 932ms for other
+12-28 14:35:11.456 W/ActivityManager(  547): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 12144ms for other
+12-28 14:35:11.456 W/ActivityManager(  547): Rescheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 22144ms for other
+12-28 14:35:11.456 W/ActivityManager(  547): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 32144ms for other
+12-28 14:35:11.456 W/ActivityManager(  547): Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 42144ms for other
+12-28 14:35:11.508 I/ActivityManager(  547): Flag disabled. Ignoring finishAttachApplication from uid: 10128. pid: 5252
+12-28 14:35:11.719 I/ActivityManager(  547): Start proc 5330:com.google.android.gms/u0a128 for service {com.google.android.gms/com.google.android.gms.checkin.CheckinApiService}
+12-28 14:35:11.740 E/gle.android.gms( 5330): Not starting debugger since process cannot load the jdwp agent.
+12-28 14:35:11.772 D/ActivityManager(  547): freezing 2659 com.android.providers.calendar
+12-28 14:35:11.858 I/ActivityManager(  547): Flag disabled. Ignoring finishAttachApplication from uid: 10128. pid: 5330
+12-28 14:35:11.909 D/ActivityManager(  547): freezing 3594 com.android.dynsystem:dynsystem
+12-28 14:35:11.910 D/ActivityManager(  547): freezing 3548 com.android.dynsystem
+12-28 14:35:11.910 D/ActivityManager(  547): freezing 2699 com.android.localtransport
+12-28 14:35:11.910 D/ActivityManager(  547): freezing 1877 com.android.keychain
+12-28 14:35:11.994 I/ActivityManager(  547): Process com.google.android.gms.ui (pid 4375) has died: fg  SVC 
+12-28 14:35:11.995 W/ActivityManager(  547): Scheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 1000ms for start-requested
+12-28 14:35:12.070 W/ActivityManager(  547): Unable to start service Intent { act=com.google.android.gms.home.service.START pkg=com.google.android.gms } U=0: not found
+12-28 14:35:12.071 W/ActivityManager(  547): Unbind failed: could not find connection for android.os.BinderProxy@4927055
+12-28 14:35:12.277 W/libc    ( 5330): Access denied finding property "ro.hardware.chipname"
+12-28 14:35:12.386 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:12.389 I/GmsDebugLogger( 5330): [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-28 14:35:12.509 I/GmsDebugLogger( 5330): [46] container:2318189190800
+12-28 14:35:12.513 I/GmsDebugLogger( 5330): [83] 1 [maps_core, mlkit.barcode.ui, mlkit.ocr.common, tflite_dynamite, vision.ocr]
+12-28 14:35:12.532 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:12.534 I/GmsDebugLogger( 5330): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 14:35:12.535 I/GmsDebugLogger( 5330): [83] 1 [tflite_dynamite]
+12-28 14:35:12.552 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:12.553 I/GmsDebugLogger( 5330): [30] [MapsCoreDynamite.integ:231112103100800]
+12-28 14:35:12.554 I/GmsDebugLogger( 5330): [83] 1 [maps_core]
+12-28 14:35:12.566 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:12.567 I/GmsDebugLogger( 5330): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-28 14:35:12.568 I/GmsDebugLogger( 5330): [83] 1 [mlkit.barcode.ui]
+12-28 14:35:12.584 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:12.585 I/GmsDebugLogger( 5330): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 14:35:12.586 I/GmsDebugLogger( 5330): [83] 1 [tflite_dynamite]
+12-28 14:35:12.599 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:12.600 I/GmsDebugLogger( 5330): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 14:35:12.601 I/GmsDebugLogger( 5330): [83] 1 [vision.ocr]
+12-28 14:35:12.616 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:12.617 I/GmsDebugLogger( 5330): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 14:35:12.620 I/GmsDebugLogger( 5330): [83] 1 [tflite_dynamite]
+12-28 14:35:12.642 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:12.644 I/GmsDebugLogger( 5330): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 14:35:12.645 I/GmsDebugLogger( 5330): [83] 1 [vision.ocr]
+12-28 14:35:12.714 W/libc    ( 3216): Access denied finding property "persist.adb.tls_server.enable"
+12-28 14:35:12.714 W/libc    ( 3216): Access denied finding property "service.adb.tls.port"
+12-28 14:35:13.003 I/ActivityManager(  547): Start proc 5494:com.google.android.gms.ui/u0a128 for service {com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}
+12-28 14:35:13.023 E/.android.gms.ui( 5494): Not starting debugger since process cannot load the jdwp agent.
+12-28 14:35:13.091 I/ActivityManager(  547): Flag disabled. Ignoring finishAttachApplication from uid: 10128. pid: 5494
+12-28 14:35:15.391 D/ActivityManager(  547): freezing 1786 com.google.android.apps.youtube.music
+12-28 14:35:15.584 D/ActivityManager(  547): freezing 2060 com.google.android.partnersetup
+12-28 14:35:15.880 D/ActivityManager(  547): freezing 4387 com.google.android.marvin.talkback
+12-28 14:35:17.569 W/binder_debug(    0): 17 callbacks suppressed
+12-28 14:35:17.669 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:17.670 I/GmsDebugLogger( 5330): [30] [MapsCoreDynamite.integ:231112103100800]
+12-28 14:35:17.672 I/GmsDebugLogger( 5330): [83] 1 [maps_core]
+12-28 14:35:17.762 W/libc    ( 5330): Access denied finding property "ro.hardware.chipname"
+12-28 14:35:18.002 W/libc    ( 3216): Access denied finding property "persist.adb.tls_server.enable"
+12-28 14:35:18.002 W/libc    ( 3216): Access denied finding property "service.adb.tls.port"
+12-28 14:35:18.060 I/PeopleInitIntentOp( 5330): Not initializing debuggability [CONTEXT service_id=5 ]
+12-28 14:35:18.243 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:18.245 I/GmsDebugLogger( 5330): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-28 14:35:18.249 I/GmsDebugLogger( 5330): [83] 1 [mlkit.barcode.ui]
+12-28 14:35:18.563 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:18.571 I/GmsDebugLogger( 5330): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 14:35:18.575 I/GmsDebugLogger( 5330): [83] 1 [tflite_dynamite]
+12-28 14:35:18.744 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:18.745 I/GmsDebugLogger( 5330): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 14:35:18.746 I/GmsDebugLogger( 5330): [83] 1 [vision.ocr]
+12-28 14:35:19.373 W/libc    ( 3216): Access denied finding property "persist.adb.tls_server.enable"
+12-28 14:35:19.374 W/libc    ( 3216): Access denied finding property "service.adb.tls.port"
+12-28 14:35:19.503 D/ActivityManager(  547): freezing 2949 com.google.android.tts
+12-28 14:35:19.874 D/ActivityManager(  547): freezing 4247 com.google.android.googlequicksearchbox
+12-28 14:35:19.945 D/ActivityManager(  547): freezing 3813 com.google.android.gm
+12-28 14:35:19.965 D/ActivityManager(  547): freezing 3874 com.google.android.projection.gearhead:shared
+12-28 14:35:20.080 D/ActivityManager(  547): freezing 1799 com.google.android.youtube
+12-28 14:35:21.119 D/ActivityManager(  547): sync unfroze 2949 com.google.android.tts for 3
+12-28 14:35:21.183 D/ActivityManager(  547): sync unfroze 4247 com.google.android.googlequicksearchbox for 3
+12-28 14:35:21.333 D/ActivityManager(  547): sync unfroze 3813 com.google.android.gm for 3
+12-28 14:35:21.389 D/ActivityManager(  547): freezing 2648 com.google.android.apps.wallpaper
+12-28 14:35:21.429 D/ActivityManager(  547): sync unfroze 3874 com.google.android.projection.gearhead:shared for 3
+12-28 14:35:21.678 D/ActivityManager(  547): sync unfroze 1799 com.google.android.youtube for 3
+12-28 14:35:21.975 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:21.977 I/GmsDebugLogger( 5330): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 14:35:21.980 I/GmsDebugLogger( 5330): [83] 1 [vision.ocr]
+12-28 14:35:24.969 D/ActivityManager(  547): sync unfroze 1786 com.google.android.apps.youtube.music for 3
+12-28 14:35:25.345 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:25.346 I/GmsDebugLogger( 5330): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 14:35:25.377 I/GmsDebugLogger( 5330): [83] 1 [vision.ocr]
+12-28 14:35:25.713 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:25.719 I/GmsDebugLogger( 5330): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 14:35:25.721 I/GmsDebugLogger( 5330): [83] 1 [vision.ocr]
+12-28 14:35:26.532 D/ActivityManager(  547): sync unfroze 4387 com.google.android.marvin.talkback for 3
+12-28 14:35:29.157 D/ActivityManager(  547): freezing 3851 com.google.android.rkpdapp
+12-28 14:35:30.115 D/ActivityManager(  547): freezing 5494 com.google.android.gms.ui
+12-28 14:35:33.439 D/ActivityManager(  547): freezing 3216 com.google.android.gms.unstable
+12-28 14:35:35.371 W/ActivityManager(  547): stopServiceToken startId 1016 is last, but have 62 remaining args
+12-28 14:35:35.740 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:35.742 I/GmsDebugLogger( 5330): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 14:35:35.767 I/GmsDebugLogger( 5330): [83] 1 [vision.ocr]
+12-28 14:35:36.411 D/ActivityManager(  547): freezing 1786 com.google.android.apps.youtube.music
+12-28 14:35:36.411 D/ActivityManager(  547): freezing 2949 com.google.android.tts
+12-28 14:35:36.471 D/ActivityManager(  547): sync unfroze 1786 com.google.android.apps.youtube.music for 6
+12-28 14:35:36.555 D/ActivityManager(  547): freezing 4387 com.google.android.marvin.talkback
+12-28 14:35:36.558 D/ActivityManager(  547): freezing 3813 com.google.android.gm
+12-28 14:35:36.598 D/ActivityManager(  547): freezing 4247 com.google.android.googlequicksearchbox
+12-28 14:35:36.626 D/ActivityManager(  547): freezing 3874 com.google.android.projection.gearhead:shared
+12-28 14:35:38.174 D/ActivityManager(  547): freezing 1799 com.google.android.youtube
+12-28 14:35:42.133 D/ActivityManager(  547): freezing 1162 com.android.settings
+12-28 14:35:42.134 D/ActivityManager(  547): freezing 3713 com.google.android.configupdater
+12-28 14:35:42.134 D/ActivityManager(  547): freezing 2074 android.process.media
+12-28 14:35:42.181 D/ActivityManager(  547): freezing 4932 com.google.android.settings.intelligence
+12-28 14:35:46.587 D/ActivityManager(  547): freezing 1786 com.google.android.apps.youtube.music
+12-28 14:35:51.109 W/ActivityTaskManager(  547): callingPackage for (uid=2000, pid=5792) has no WPC
+12-28 14:35:51.116 I/ActivityTaskManager(  547): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10000000 pkg=com.android.settings cmp=com.android.settings/.Settings} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-28 14:35:51.118 D/ActivityManager(  547): quick sync unfreeze 1162 for 1
+12-28 14:35:51.131 D/ActivityManager(  547): sync unfroze 1162 com.android.settings for 1
+12-28 14:35:51.138 V/WindowManagerShell(  909):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@85965e5, appThread = android.app.IApplicationThread$Stub$Proxy@f3a58ba, debugName = LauncherToDream }}
+12-28 14:35:51.138 V/WindowManagerShell(  909):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@cbca36b, appThread = android.app.IApplicationThread$Stub$Proxy@5de5ec8, debugName = QuickstepLaunchHome }}
+12-28 14:35:51.238 D/ActivityManager(  547): sync unfroze 4932 com.google.android.settings.intelligence for 6
+12-28 14:35:51.406 I/ActivityTaskManager(  547): Displayed com.android.settings/.Settings for user 0: +294ms
+12-28 14:35:51.406 I/ActivityTaskManager(  547): Fully drawn com.android.settings/.Settings: +294ms
+12-28 14:35:51.565 I/ContentCaptureHelper( 1183): Setting logging level to DEBUG
+12-28 14:35:51.645 I/ActivityTaskManager(  547): Activity reported stop, but no longer stopping: ActivityRecord{5d4cc3a u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+12-28 14:35:51.812 D/ActivityManager(  547): sync unfroze 2074 android.process.media for 7
+12-28 14:35:56.188 D/ActivityManager(  547): freezing 2438 com.google.android.contacts
+12-28 14:35:57.594 D/ActivityManager(  547): sync unfroze 2648 com.google.android.apps.wallpaper for 3
+12-28 14:35:57.631 I/GmsDebugLogger( 5330): [73] 1801
+12-28 14:35:57.632 I/GmsDebugLogger( 5330): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-28 14:35:57.633 I/GmsDebugLogger( 5330): [83] 1 [vision.ocr]
+12-28 14:36:01.132 D/AndroidRuntime( 5889): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 14:36:01.135 I/AndroidRuntime( 5889): Using default boot image
+12-28 14:36:01.135 I/AndroidRuntime( 5889): Leaving lock profiling enabled
+12-28 14:36:01.172 D/nativeloader( 5889): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 14:36:01.193 W/libc    ( 5889): Access denied finding property "ro.product.name_for_attestation"
+12-28 14:36:01.193 W/libc    ( 5889): Access denied finding property "ro.product.brand_for_attestation"
+12-28 14:36:01.193 W/libc    ( 5889): Access denied finding property "ro.product.model_for_attestation"
+12-28 14:36:01.193 D/AndroidRuntime( 5889): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 14:36:02.223 D/AndroidRuntime( 5889): Shutting down VM
+12-28 14:36:02.246 W/ActivityManager(  547): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-28 14:36:02.601 D/ActivityManager(  547): freezing 4365 com.google.android.apps.messaging
+12-28 14:36:03.083 W/ActivityTaskManager(  547): setResumedActivity on non-leaf task fragment Task{1894914 #8 type=standard A=1000:com.android.settings.root}
+12-28 14:36:03.088 I/ActivityTaskManager(  547): START u0 {act=android.intent.action.MAIN cmp=com.android.settings/.SubSettings (has extras)} with LAUNCH_MULTIPLE from uid 1000 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+12-28 14:36:03.312 W/ActivityManager(  547): Receiver with filter android.content.IntentFilter@b6fed90 already registered for pid 1162, callerPackage is com.android.settings
+12-28 14:36:03.458 I/ActivityTaskManager(  547): Displayed com.android.settings/.SubSettings for user 0: +373ms
+12-28 14:36:03.458 I/ActivityTaskManager(  547): Fully drawn com.android.settings/.SubSettings: +373ms
+12-28 14:36:07.617 D/ActivityManager(  547): freezing 2648 com.google.android.apps.wallpaper
+12-28 14:36:08.120 D/AndroidRuntime( 5946): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-28 14:36:08.122 I/AndroidRuntime( 5946): Using default boot image
+12-28 14:36:08.122 I/AndroidRuntime( 5946): Leaving lock profiling enabled
+12-28 14:36:08.159 D/nativeloader( 5946): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-28 14:36:08.177 W/libc    ( 5946): Access denied finding property "ro.product.name_for_attestation"
+12-28 14:36:08.177 W/libc    ( 5946): Access denied finding property "ro.product.brand_for_attestation"
+12-28 14:36:08.177 W/libc    ( 5946): Access denied finding property "ro.product.model_for_attestation"
+12-28 14:36:08.177 D/AndroidRuntime( 5946): Calling main entry com.android.commands.uiautomator.Launcher
+12-28 14:36:09.190 D/AndroidRuntime( 5946): Shutting down VM
+12-28 14:36:09.204 W/ActivityManager(  547): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found

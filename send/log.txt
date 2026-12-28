@@ -1,0 +1,5 @@
+Display is at 72,637,136,640
+Display size and text is at undefined
+STOPPED TypeError: Cannot read properties of undefined (reading 'join')
+    at file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:60:173
+bar: 
