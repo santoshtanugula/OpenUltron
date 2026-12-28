@@ -1,0 +1,47 @@
+clicked
+voices: en-US,hi-IN,te-IN,ta-IN,kn-IN,ml-IN,mr-IN,bn-IN,gu-IN,pa-IN,ur-PK,es-ES,fr-FR,ja-JP,zh-CN,ar-SA,sk-SK
+app went away
+12-28 14:58:33.144   545   559 I am_kill : [0,6023,com.ultron.phone,0,stop com.ultron.phone due to from pid 6310]
+missing: Later
+ok
+ears on
+not responding: Pixel Launcher isn't responding
+## 1-open "Hindi interpreter" => Tap the core to talk / Good afternoon, sir || chips -
+not responding: Pixel Launcher isn't responding
+## 2-ready: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note -
+clicked Speak English
+## 3-listening: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine on: Tap and speak <Stop> || note -
+## 4-thinking:  || note -
+not responding: Pixel Launcher isn't responding
+## 5-talk:  || note -
+not responding: Pixel Launcher isn't responding
+## 6-talk:  || note -
+not responding: Pixel Launcher isn't responding
+## 7-talk:  || note -
+not responding: Pixel Launcher isn't responding
+## 8-talk:  || note -
+not responding: Pixel Launcher isn't responding
+## 9-talk:  || note -
+not responding: Pixel Launcher isn't responding
+## 10-talk:  || note -
+not responding: Pixel Launcher isn't responding
+## 11-talk:  || note -
+not responding: Pixel Launcher isn't responding
+phone: en-US names false
+## 12-quiet:  || note -
+not responding: Pixel Launcher isn't responding
+missing Their language
+missing தமிழ்
+## 14-tamil:  || note -
+not responding: Pixel Launcher isn't responding
+missing Speak English
+## 15-tamil:  || note -
+not responding: Pixel Launcher isn't responding
+missing Speak English
+## 16-came-back:  || note -
+after back: 0 Tap the core to talk
+
+Good afternoon, sir
+
+The interpreter needs an AI: add a free key, or use Gemma on this phone.
+phone: en-US names false
