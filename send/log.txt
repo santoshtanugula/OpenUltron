@@ -1,0 +1,13 @@
+Display is at undefined
+Display is at undefined
+Display is at undefined
+Display is at undefined
+Display is at undefined
+Display is at undefined
+Display is at undefined
+Display is at undefined
+Display is at undefined
+STOPPED Error: no Display
+    at go (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:62:249)
+    at async file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:63:3
+bar: 
