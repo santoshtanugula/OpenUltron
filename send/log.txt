@@ -1,0 +1,24 @@
+Display is at undefined
+Display is at 54,521,103,542
+Display size and text is at 18,581,155,602
+Display size and text is at 18,421,155,442
+Bold text is at 18,594,77,615
+Bold text is at 18,480,77,501
+bold text is 300
+path ["flick",[78,531],"flick",[86,431],"flick",[47,490]]
+bold text is 0
+clicked
+missing: Later
+## 1-teach "Let me teach you to make the words bold" => Thinking / Let me teach you to make the words bold || chips -
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+app went away
+
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+Done: no bar
+STOPPED TypeError: fetch failed
+    at node:internal/deps/undici/undici:15503:13
+    at async attach (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:17:24)
+    at async again (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:53:63)
+    at async file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:68:203
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
