@@ -1,0 +1,46 @@
+clicked
+## 1-first "Ring me in 40 seconds to call the bank" => Thinking / Ring me in 40 seconds to call the bank || chips -
+tapped Allow
+says: Speaking / I’ll ring you at 3:09 PM to call the bank. || no call
+alarms: Alarm{2e43987 type 0 origWhen 1798470545291 whenElapsed 197481 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 15:09:05.291 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{2e43987 type 0 origWhen 1798470545291 whenElapsed 197481 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 15:09:05.291 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+## 2-cancel "cancel all my calls" => Tap the core to talk / I’ll ring you at 3:09 PM to call the bank. / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+alarms: Alarm{2e43987 type 0 origWhen 1798470545291 whenElapsed 197481 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 15:09:05.291 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{2e43987 type 0 origWhen 1798470545291 whenElapsed 197481 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 15:09:05.291 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+## 7-in-use "Call me in 30 seconds" => Tap the core to talk / I’ll ring you at 3:09 PM. || chips -
+front: topResumedActivity=ActivityRecord{384f168 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}
+notes: 71 android.title=String (Ultron) android.text=String (is calling you)flags=0x2086 color=0x00000000 category=call actions=2 vis=PUBLIC))
+no Answer on screen: Profile picture, double tap to open Google Account / Settings / Search settings / Network &amp; internet / Mobile, Wi‑Fi, hotspot / Connected devices / Bluetooth, pairing / Apps / Assistant, recent apps, default apps / Notifications / Notification history, conversations
+says: Tap the core to talk / I’ll ring you at 3:09 PM. || no call
+missing: Hang up
+says: Tap the core to talk / I’ll ring you at 3:09 PM. || no call
+## 10-decline "ring me in 30 seconds" => Tap the core to talk / I’ll ring you at 3:10 PM. || chips -
+no Decline on screen: Profile picture, double tap to open Google Account / Settings / Search settings / Network &amp; internet / Mobile, Wi‑Fi, hotspot / Connected devices / Bluetooth, pairing / Apps / Assistant, recent apps, default apps / Notifications / Notification history, conversations
+notes: 71 android.title=String (Ultron) android.text=String (is calling you)flags=0x2086 color=0x00000000 category=call actions=2 vis=PUBLIC))
+sound: 
+front: topResumedActivity=ActivityRecord{384f168 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}
+## 12-missed "ring me in 20 seconds about my keys" => Speaking / I’ll ring you at 3:11 PM about your keys. || chips -
+notes: 71 android.title=String (Ultron) android.text=String (is calling you)flags=0x2086 color=0x00000000 category=call actions=2 vis=PUBLIC))
+sound:   AudioPlaybackConfiguration piid:167 deviceId:2 type:android.media.MediaPlayer u/pid:10164/913 state:started attr:AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:185 mutedState:none  Form
+front: topResumedActivity=ActivityRecord{31f6768 u0 com.ultron.phone/.MainActivity t8}
+## 14-later "ring me in 20 seconds" => Tap the core to talk / I’ll ring you at 3:12 PM. || chips -
+no Ring again in 10 minutes on screen: 
+alarms: Alarm{e02f741 type 0 origWhen 1798470720842 whenElapsed 373032 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 15:12:00.842 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{e02f741 type 0 origWhen 1798470720842 whenElapsed 373032 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 15:12:00.842 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+notes: 72 android.title=String (Missed call from Ultron) android.text=String (You asked me to ring you about my keys.)flags=0x10 color=0x00000000 category=missed_call vis=PRIVATE))
+## 15-weekdays "ring me at 7:30 am every weekday" => Tap the core to talk / I’ll ring you at 7:30 AM every weekday. || chips -
+## 16-list "when will you ring me?" => Tap the core to talk / I’ll ring you at 7:30 AM every weekday. || chips -
+## 17-drop "cancel my call at 7:30" => Speaking / OK, I won’t ring you at 7:30 AM every weekday. || chips -
+## 18-weekdays "ring me at 6 am every day" => Tap the core to talk / I’ll ring you at 6:00 AM every day. || chips -
+app went away
+
+alarms: Alarm{546e7c1 type 0 origWhen 1798470766148 whenElapsed 418338 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_MISSED type=RTC_WAKEUP origWhen=2026-12-28 15:12:46.148 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x5 ## Alarm{553ba16 type 0 origWhen 1798524000000 whenElapsed 53652190 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-29 06:00:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{553ba16 type 0 origWhen 1798524000000 whenElapsed 53652190 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-29 06:00:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+Broadcasting: Intent { act=android.intent.action.BOOT_COMPLETED flg=0x400000 pkg=com.ultron.phone }
+Broadcast completed: result=0
+alarms: Alarm{546e7c1 type 0 origWhen 1798470766148 whenElapsed 418338 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_MISSED type=RTC_WAKEUP origWhen=2026-12-28 15:12:46.148 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x5 ## Alarm{f36175 type 0 origWhen 1798524000000 whenElapsed 53652189 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-29 06:00:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{f36175 type 0 origWhen 1798524000000 whenElapsed 53652189 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-29 06:00:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+## 19-closed "ring me in 40 seconds to check the oven" => Speaking / I’ll ring you at 3:13 PM to check the oven. || chips -
+app went away
+12-28 15:12:36.127   547  2145 I am_kill : [0,5844,com.ultron.phone,700,kill background]
+app is closed
+no Answer on screen: Mon, Dec 28 / Mon, Dec 28 / Home / Phone / Phone / Messages / Messages / Gmail / Predicted app: Gmail / Chrome / Chrome / Camera / Camera / Search / Google app / Voice search / Google Lens
+STOPPED TypeError: fetch failed
+    at node:internal/deps/undici/undici:15503:13
+    at async attach (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/ring.mjs:16:24)
+    at async file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/ring.mjs:66:485
