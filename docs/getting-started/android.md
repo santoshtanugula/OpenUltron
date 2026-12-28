@@ -177,6 +177,7 @@ These work at once, even without an AI key:
 | Get a reminder | "Remind me to call Mom at 5 pm" |
 | Control music and sound | "Pause", "Next song", "Volume 40" |
 | Use the phone | "Turn on the flashlight", "What's my battery?" |
+| Check your screen time | "How long was I on Instagram?", "What's my screen time?" Add "yesterday" for the day before |
 | Call someone | "Call" and the number. You press the call button yourself |
 
 With an AI, you can also ask:
@@ -230,6 +231,7 @@ Ultron never learns passwords, codes or card numbers.
 - What you ask goes only to the AI you chose. With Gemma it stays on the phone.
 - Web searches go to DuckDuckGo or Wikipedia, news to Google News, and your city to Open-Meteo.
 - Pilot sends the words on your screen to your AI. Card numbers and one-time codes are hidden first.
+- Your screen time is counted by Android and stays on the phone. Ultron asks you to allow it the first time you ask.
 - Speech is turned into text by your phone's own speech service.
 - Your keys are stored encrypted on the phone and go only to their own AI service.
 

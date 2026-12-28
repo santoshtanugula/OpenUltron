@@ -31,6 +31,13 @@ it.each([
   ['turn on the flashlight', { action: 'torch', number: 1 }],
   ['torch off', { action: 'torch', number: 0 }],
   ["what's my battery", { action: 'battery' }],
+  ['How long was I on Instagram today?', { action: 'screentime', text: 'Instagram', number: 0 }],
+  ['how much time did I spend on YouTube yesterday', { action: 'screentime', text: 'YouTube', number: 1 }],
+  ['how much have I used WhatsApp', { action: 'screentime', text: 'WhatsApp', number: 0 }],
+  ['how long was I on my phone', { action: 'screentime', text: '', number: 0 }],
+  ['how long was I on my phone yesterday', { action: 'screentime', text: '', number: 1 }],
+  ["what's my screen time", { action: 'screentime', text: '', number: 0 }],
+  ['screen time for Chrome yesterday', { action: 'screentime', text: 'Chrome', number: 1 }],
   ['call +91 98765 43210', { action: 'call', text: '+919876543210' }],
   ['play Lonely by Akon', { action: 'playthis', text: 'Lonely by Akon' }],
   ['play a song called Kesariya on YouTube', { action: 'playthis', text: 'Kesariya' }],
@@ -38,7 +45,7 @@ it.each([
 
 it.each([
   'open whatsapp and message Ravi, then call him back in the evening', 'turn on the lights', 'call me boss', 'call it a day', 'call Mom', 'set an alarm', 'remind me about the meeting', 'remind me to be kind',
-  'set an alarm for 25', 'what is the time', 'how does a battery work', 'play a game with me', 'play chess', 'play', 'volume 400', 'set a timer for 0 seconds', '',
+  'set an alarm for 25', 'what is the time', 'how does a battery work', 'play a game with me', 'how much did I spend on Amazon today', 'play chess', 'play', 'volume 400', 'set a timer for 0 seconds', '',
 ])('leaves "%s" to the AI', (text) => expect(said(text)).toBeNull());
 
 it('linked to the PC, the PC does them unless you say "on my phone"', () => {

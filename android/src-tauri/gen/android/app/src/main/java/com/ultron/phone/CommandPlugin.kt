@@ -1,7 +1,10 @@
 package com.ultron.phone
 
 import android.app.Activity
+import android.app.AppOpsManager
 import android.app.SearchManager
+import android.app.usage.UsageEvents
+import android.app.usage.UsageStatsManager
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
@@ -13,6 +16,7 @@ import android.net.Uri
 import android.os.BatteryManager
 import android.os.Handler
 import android.os.Looper
+import android.os.Process
 import android.provider.AlarmClock
 import android.provider.MediaStore
 import android.provider.Settings
@@ -47,8 +51,8 @@ class LookupArgs {
 }
 
 /**
- * The instant commands (frontend/src/lib/commands.ts), with what every app may do: no permission is
- * asked for. Media keys and volume are adapted from Vikas Kashyap's Ultron phone app (Player.kt).
+ * The instant commands (frontend/src/lib/commands.ts), with what every app may do. Only screen time
+ * needs you to allow something, on Android's own page. Media keys and volume are adapted from Vikas Kashyap's Ultron phone app (Player.kt).
  */
 @TauriPlugin
 class CommandPlugin(private val activity: Activity) : Plugin(activity) {
@@ -131,6 +135,7 @@ class CommandPlugin(private val activity: Activity) : Plugin(activity) {
         "battery" -> battery()
         // The dialer opens with the number: you press call.
         "call" -> if (!Regex("""\+?\d{3,15}""").matches(a.text)) null else { go(Intent(Intent.ACTION_DIAL, Uri.fromParts("tel", a.text, null))); "Press call when you're ready." }
+        "screentime" -> screenTime(a.text, if (a.number == 1) 1 else 0)
         "playthis" -> play(a.text.take(100))
         else -> null
     }
@@ -152,14 +157,44 @@ class CommandPlugin(private val activity: Activity) : Plugin(activity) {
 
     /** Only an app whose name is that, or starts with it: "open the door" is not for us. */
     private fun open(name: String): String? {
+        val (label, id) = find(name) ?: return null
+        go(activity.packageManager.getLaunchIntentForPackage(id) ?: return null)
+        return "Opening $label."
+    }
+
+    private fun find(name: String): Pair<String, String>? {
         val pm = activity.packageManager
         val want = name.trim().lowercase()
         if (want.length < 2) return null
         val apps = pm.queryIntentActivities(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_LAUNCHER), 0)
             .map { it.loadLabel(pm).toString() to it.activityInfo.packageName }
-        val (label, id) = apps.firstOrNull { it.first.lowercase() == want } ?: apps.filter { it.first.lowercase().startsWith("$want ") }.minByOrNull { it.first.length } ?: return null
-        go(pm.getLaunchIntentForPackage(id) ?: return null)
-        return "Opening $label."
+        return apps.firstOrNull { it.first.lowercase() == want } ?: apps.filter { it.first.lowercase().startsWith("$want ") }.minByOrNull { it.first.length }
+    }
+
+    /** Today's or yesterday's time in one app, or in all of them. Android counts it; it stays on the phone. */
+    private fun screenTime(name: String, daysAgo: Int): String? {
+        val app = if (name.isBlank()) null else find(name) ?: return null
+        val ops = activity.getSystemService(Context.APP_OPS_SERVICE) as AppOpsManager
+        @Suppress("DEPRECATION") // its replacement needs Android 10
+        if (ops.checkOpNoThrow(AppOpsManager.OPSTR_GET_USAGE_STATS, Process.myUid(), activity.packageName) != AppOpsManager.MODE_ALLOWED) {
+            go(Intent(Settings.ACTION_USAGE_ACCESS_SETTINGS))
+            return "Android has to allow that first. Choose Ultron on the page I opened, switch it on, then ask me again."
+        }
+        val from = Calendar.getInstance().apply { set(Calendar.HOUR_OF_DAY, 0); set(Calendar.MINUTE, 0); set(Calendar.SECOND, 0); set(Calendar.MILLISECOND, 0); add(Calendar.DATE, -daysAgo) }
+        val to = if (daysAgo == 0) System.currentTimeMillis() else (from.clone() as Calendar).apply { add(Calendar.DATE, 1) }.timeInMillis
+        val stats = activity.getSystemService(Context.USAGE_STATS_SERVICE) as UsageStatsManager
+        val seen = mutableListOf<ScreenTime.Seen>()
+        // From half a day before: an app can be open across midnight.
+        val events = stats.queryEvents(from.timeInMillis - 12 * 3600_000L, to) ?: return null
+        val e = UsageEvents.Event()
+        while (events.getNextEvent(e)) seen += ScreenTime.Seen(e.eventType, e.packageName.orEmpty(), e.timeStamp)
+        val pm = activity.packageManager
+        val home = pm.queryIntentActivities(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME), 0).map { it.activityInfo.packageName }.toSet()
+        val time = ScreenTime.count(seen, from.timeInMillis, to) - home
+        val label = { id: String -> try { pm.getApplicationLabel(pm.getApplicationInfo(id, 0)).toString() } catch (_: PackageManager.NameNotFoundException) { null } }
+        val day = if (daysAgo == 0) "today" else "yesterday"
+        return if (app != null) ScreenTime.one(app.first, time[app.second] ?: 0, day)
+            else ScreenTime.all(time.values.sum(), time.entries.sortedByDescending { it.value }.mapNotNull { (id, ms) -> label(id)?.let { it to ms } }, day)
     }
 
     private fun key(code: Int) {

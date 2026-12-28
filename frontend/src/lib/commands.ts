@@ -60,6 +60,10 @@ const PAGES: Record<string, string> = {
   volume: 'sound', battery: 'battery', storage: 'storage', apps: 'apps', app: 'apps', location: 'location', notification: 'notifications', notifications: 'notifications',
 };
 
+// ponytail: Android keeps the details for a few days only, so no weeks.
+const DAYS = String.raw`(?: (today|yesterday)| so far(?: today)?)?`;
+const screenTime = (app: string, day = ''): Command => ({ action: 'screentime', text: /^(?:phone|screen|mobile)$/i.test(app) ? '' : app.trim(), number: /yesterday/i.test(day) ? 1 : 0 });
+
 type Rule = [string, (m: RegExpMatchArray, now: Date) => Command | null];
 const RULES: Rule[] = [
   [`(?:pause|stop|halt)(?: playing)? ${PIECE}|pause|stop playing`, () => ({ action: 'pause' })],
@@ -84,6 +88,9 @@ const RULES: Rule[] = [
   [`remind me (tomorrow )?at ${CLOCK}( tomorrow)? (?:to|about|that) (.{2,100})`, (m, now) => remindAt(m[4], m[2], !!(m[1] || m[3]), now)],
   [`remind me (tomorrow )?(?:to|about|that) (.{2,100}?)( tomorrow)? at ${CLOCK}( tomorrow)?`, (m, now) => remindAt(m[2], m[4], !!(m[1] || m[3] || m[5]), now)],
   ["what(?:'?s| is) (?:my |the )?battery(?: level| status| percentage)?|how much battery (?:do i have|is left)(?: left)?|(?:my )?battery (?:level|status|percentage)", () => ({ action: 'battery' })],
+  // "How much did I spend on Amazon?" is about money: only "how long" and "how much time".
+  [`(?:how (?:long|much time) (?:was i|have i been|(?:did|do|have) i (?:spend|spent|use|used))|how much (?:did i use|have i used))(?: (?:on |in |using )?(?:my |the )?${NAME})??${DAYS}`, (m) => screenTime(m[1] ?? '', m[2])],
+  [`(?:what(?:'?s| is| was) |show |tell me )?(?:me )?(?:my )?screen ?time(?: (?:on|in|for) ${NAME})?${DAYS}`, (m) => screenTime(m[1] ?? '', m[2])],
   ['(?:open|show|go to) (?:the |my )?(?:([\\p{L}-]+) )?settings', (m) => {
     const page = PAGES[(m[1] ?? '').toLowerCase()];
     return page ? { action: 'settings', text: page } : null;

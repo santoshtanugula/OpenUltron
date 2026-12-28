@@ -57,6 +57,7 @@ Tap the core to talk. **Unpair all phones** on the PC locks every phone out at o
 These work at once, without an AI key or internet: "open WhatsApp", "set an alarm for 7:30 am", "set a
 timer for 10 minutes", "pause", "next song", "volume 40", "turn on the flashlight", "what's my battery",
 "remind me to call Mom at 5 pm", "open Wi-Fi settings", "call 98765 43210" (you press call), "morning brief" (see below). "Play …" needs your music app or YouTube.
+"How long was I on Instagram today?" and "what's my screen time?" need Android's usage access: Ultron opens that page the first time (`ScreenTime.kt`).
 Linked to your PC, the PC gets these; add "on my phone" to do them here.
 
 ## Routines

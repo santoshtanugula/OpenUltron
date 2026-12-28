@@ -22,6 +22,9 @@ to the old one.
 **Morning brief on the phone.** Say "morning brief" for the day, the weather and three
 headlines, without an AI key or a PC. It can also be a step in a routine.
 
+**Screen time (Android).** Ask "how long was I on Instagram?" or "what's my screen time
+yesterday?". It works without an AI, and the numbers stay on the phone.
+
 **Teach Ultron a task (Android).** Say "let me teach you to ...", do it once in any app,
 and Ultron repeats the same steps whenever you ask, without an AI. It stops when a button
 isn't there any more, asks before sending, buying or deleting, and never learns passwords.
