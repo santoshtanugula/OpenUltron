@@ -1,0 +1,150 @@
+[1m[92m   Compiling[0m jni-sys v0.3.1
+[1m[92m   Compiling[0m dom_query v0.30.0
+[1m[92m   Compiling[0m walkdir v2.5.1
+[1m[92m   Compiling[0m plist v1.10.5
+[1m[92m   Compiling[0m cargo_metadata v0.23.1
+[1m[92m   Compiling[0m brotli v9.1.5
+[1m[92m   Compiling[0m jni-sys v0.4.1
+[1m[92m   Compiling[0m json-patch v5.0.0
+[1m[92m   Compiling[0m serde-untagged v0.1.9
+[1m[92m   Compiling[0m infer v0.22.0
+[1m[92m   Compiling[0m urlpattern v0.6.0
+[1m[92m   Compiling[0m serde_with v3.25.0
+[1m[92m   Compiling[0m ctor v1.0.14
+[1m[92m   Compiling[0m simd-adler32 v0.3.10
+[1m[92m   Compiling[0m thiserror v1.0.69
+[1m[92m   Compiling[0m glob v0.3.4
+[1m[92m   Compiling[0m toml_edit v0.25.21+spec-1.1.0
+[1m[92m   Compiling[0m thiserror-impl v1.0.69
+[1m[92m   Compiling[0m time-macros v0.2.32
+[1m[92m   Compiling[0m mio v1.2.6
+[1m[92m   Compiling[0m socket2 v0.6.7
+[1m[92m   Compiling[0m typenum v1.20.1
+[1m[92m   Compiling[0m adler2 v2.0.1
+[1m[92m   Compiling[0m crc32fast v1.5.6
+[1m[92m   Compiling[0m rustversion v1.0.23
+[1m[92m   Compiling[0m hybrid-array v0.4.16
+[1m[92m   Compiling[0m tokio v1.54.2
+[1m[92m   Compiling[0m proc-macro-crate v3.5.0
+[1m[92m   Compiling[0m version_check v0.9.5
+[1m[92m   Compiling[0m crossbeam-utils v0.8.23
+[1m[92m   Compiling[0m cookie v0.18.4
+[1m[92m   Compiling[0m num_enum_derive v0.7.6
+[1m[92m   Compiling[0m miniz_oxide v0.9.1
+[1m[92m   Compiling[0m http-body v1.1.0
+[1m[92m   Compiling[0m combine v4.6.10
+[1m[92m   Compiling[0m shlex v2.0.1
+[1m[92m   Compiling[0m futures-task v0.3.34
+[1m[92m   Compiling[0m cesu8 v1.1.0
+[1m[92m   Compiling[0m httparse v1.10.1
+[1m[92m   Compiling[0m slab v0.4.12
+[1m[92m   Compiling[0m raw-window-handle v0.6.2
+[1m[92m   Compiling[0m find-msvc-tools v0.1.18
+[1m[92m   Compiling[0m cc v1.14.0
+[1m[92m   Compiling[0m futures-util v0.3.34
+[1m[92m   Compiling[0m jni v0.21.1
+[1m[92m   Compiling[0m num_enum v0.7.6
+[1m[92m   Compiling[0m flate2 v1.1.11
+[1m[92m   Compiling[0m crypto-common v0.2.2
+[1m[92m   Compiling[0m block-buffer v0.12.2
+[1m[92m   Compiling[0m miniz_oxide v0.8.9
+[1m[92m   Compiling[0m ndk-sys v0.6.0+11769913
+[1m[92m   Compiling[0m fdeflate v0.3.7
+[1m[92m   Compiling[0m sync_wrapper v1.0.3
+[1m[92m   Compiling[0m rustc_version v0.4.1
+[1m[92m   Compiling[0m dpi v0.1.2
+[1m[92m   Compiling[0m const-oid v0.10.3
+[1m[92m   Compiling[0m option-ext v0.2.0
+[1m[92m   Compiling[0m try-lock v0.2.5
+[1m[92m   Compiling[0m heck v0.5.0
+[1m[92m   Compiling[0m tower-service v0.3.3
+[1m[92m   Compiling[0m digest v0.11.3
+[1m[92m   Compiling[0m want v0.3.2
+[1m[92m   Compiling[0m dirs-sys v0.5.0
+[1m[92m   Compiling[0m ndk v0.9.0
+[1m[92m   Compiling[0m embed-resource v3.0.12
+[1m[92m   Compiling[0m png v0.18.1
+[1m[92m   Compiling[0m crossbeam-channel v0.5.17
+[1m[92m   Compiling[0m tao-macros v0.1.4
+[1m[92m   Compiling[0m wry v0.58.2
+[1m[92m   Compiling[0m atomic-waker v1.1.2
+[1m[92m   Compiling[0m tower-layer v0.3.3
+[1m[92m   Compiling[0m tauri-runtime v2.13.1
+[1m[92m   Compiling[0m byteorder v1.5.1
+[1m[92m   Compiling[0m tracing-core v0.1.37
+[1m[92m   Compiling[0m ico v0.6.0
+[1m[92m   Compiling[0m tower v0.5.3
+[1m[92m   Compiling[0m tracing v0.1.45
+[1m[92m   Compiling[0m hyper v1.13.1
+[1m[92m   Compiling[0m sha2 v0.11.3
+[1m[92m   Compiling[0m tauri-winres v0.3.7
+[1m[92m   Compiling[0m dirs v7.0.0
+[1m[92m   Compiling[0m tauri v2.13.1
+[1m[92m   Compiling[0m futures-channel v0.3.34
+[1m[92m   Compiling[0m cargo_toml v1.0.1
+[1m[92m   Compiling[0m getrandom v0.3.4
+[1m[92m   Compiling[0m ipnet v2.12.3
+[1m[92m   Compiling[0m ndk-context v0.1.1
+[1m[92m   Compiling[0m futures-sink v0.3.34
+[1m[92m   Compiling[0m static_vcruntime v3.0.0
+[1m[92m   Compiling[0m tauri-runtime-wry v2.14.0
+[1m[92m   Compiling[0m tokio-util v0.7.20
+[1m[92m   Compiling[0m hyper-util v0.1.22
+[1m[92m   Compiling[0m tauri-build v2.8.1
+[1m[92m   Compiling[0m tao v0.38.0
+[1m[92m   Compiling[0m tauri-codegen v2.8.1
+[1m[92m   Compiling[0m tower-http v0.6.11
+[1m[92m   Compiling[0m http-body-util v0.1.5
+[1m[92m   Compiling[0m serialize-to-javascript-impl v0.1.2
+[1m[92m   Compiling[0m serialize-to-javascript v0.1.2
+[1m[92m   Compiling[0m reqwest v0.13.5
+[1m[92m   Compiling[0m tauri-macros v2.8.1
+[1m[92m   Compiling[0m ultron-phone v1.0.1 (/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri)
+[1m[92m   Compiling[0m serde_repr v0.1.21
+[1m[92m   Compiling[0m mime v0.3.18
+[1m[92m    Finished[0m `dev` profile [unoptimized + debuginfo] target(s) in 1m 05s
+        Info symlinking lib "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/target/x86_64-linux-android/debug/libultron_phone_lib.so" in jniLibs dir "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android/app/src/main/jniLibs/x86_64"
+        Info "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/target/x86_64-linux-android/debug/libultron_phone_lib.so" requires shared lib "libandroid.so"
+        Info "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/target/x86_64-linux-android/debug/libultron_phone_lib.so" requires shared lib "libdl.so"
+        Info "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/target/x86_64-linux-android/debug/libultron_phone_lib.so" requires shared lib "liblog.so"
+        Info "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/target/x86_64-linux-android/debug/libultron_phone_lib.so" requires shared lib "libm.so"
+        Info "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/target/x86_64-linux-android/debug/libultron_phone_lib.so" requires shared lib "libc.so"
+        Info symlink at "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android/app/src/main/jniLibs/x86_64/libultron_phone_lib.so" points to "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/target/x86_64-linux-android/debug/libultron_phone_lib.so"
+Fetching distribution.
+Downloading https://services.gradle.org/distributions/gradle-9.6.1-bin.zip
+.............10%.............20%..............30%.............40%..............50%.............60%.............70%..............80%.............90%..............100%
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+A problem occurred configuring project ':buildSrc'.
+> Could not resolve all artifacts for configuration 'classpath'.
+   > Could not resolve org.jetbrains.kotlin:kotlin-stdlib:2.3.21.
+     Required by:
+         buildscript of project ':buildSrc'
+         buildscript of project ':buildSrc' > org.gradle.kotlin.kotlin-dsl:org.gradle.kotlin.kotlin-dsl.gradle.plugin:6.6.4 > org.gradle.kotlin:gradle-kotlin-dsl-plugins:6.6.4
+      > Repository Gradle Central Plugin Repository is disabled due to earlier error below:
+         > Could not resolve org.jetbrains.kotlin:kotlin-gradle-plugin-api:2.3.21.
+            > Could not get resource 'https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.21/kotlin-gradle-plugin-api-2.3.21.pom'.
+               > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugin-api/2.3.21/kotlin-gradle-plugin-api-2.3.21.pom'. Received status code 429 from server: Too Many Requests
+   > Could not resolve org.jetbrains.kotlin:kotlin-gradle-plugin:2.3.21.
+     Required by:
+         buildscript of project ':buildSrc' > org.gradle.kotlin.kotlin-dsl:org.gradle.kotlin.kotlin-dsl.gradle.plugin:6.6.4 > org.gradle.kotlin:gradle-kotlin-dsl-plugins:6.6.4
+      > Could not resolve org.jetbrains.kotlin:kotlin-gradle-plugin:2.3.21.
+         > Could not parse POM https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugin/2.3.21/kotlin-gradle-plugin-2.3.21.pom
+            > Could not resolve org.jetbrains.kotlin:kotlin-gradle-plugins-bom:2.3.21.
+               > Could not resolve org.jetbrains.kotlin:kotlin-gradle-plugins-bom:2.3.21.
+                  > Could not get resource 'https://plugins.gradle.org/m2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.3.21/kotlin-gradle-plugins-bom-2.3.21.pom'.
+                     > Could not GET 'https://repo.maven.apache.org/maven2/org/jetbrains/kotlin/kotlin-gradle-plugins-bom/2.3.21/kotlin-gradle-plugins-bom-2.3.21.pom'. Received status code 429 from server: Too Many Requests
+> There are 3 more failures with identical causes.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 20s
+Configuration cache entry stored.
+failed to build APK: Failed to assemble APK with Io(BeforeSpawn(<closure>), Io(StderrFile(OwnedFd { fd: 27 }), Io(StdoutFile(OwnedFd { fd: 26 }), Io(StdinFile(OwnedFd { fd: 25 }), Io(Env("TAURI_ANDROID_PROJECT_PATH", "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android"), Io(Env("WRY_ANDROID_LIBRARY", "ultron_phone_lib"), Io(Env("CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER", "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang"), Io(Env("CARGO_TARGET_X86_64_LINUX_ANDROID_LINKER", "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/x86_64-linux-android24-clang"), Io(Env("TAURI_ANDROID_PACKAGE_UNESCAPED", "com.ultron.phone"), Io(Env("PATH", "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin:/opt/hostedtoolcache/node/22.24.0/x64/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin"), Io(Env("CARGO_TARGET_I686_LINUX_ANDROID_RUSTFLAGS", "-Clink-arg=-landroid -Clink-arg=-llog -Clink-arg=-lOpenSLES"), Io(Env("CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_LINKER", "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/armv7a-linux-androideabi24-clang"), Io(Env("CARGO_TARGET_I686_LINUX_ANDROID_LINKER", "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/i686-linux-android24-clang"), Io(Env("RUST_LOG_STYLE", "always"), Io(Env("TAURI_CLI_VERBOSITY", "0"), Io(Env("WRY_ANDROID_KOTLIN_FILES_OUT_DIR", "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android/app/src/main/java/com/ultron/phone/generated"), Io(Env("HOME", "/home/runner"), Io(Env("CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_RUSTFLAGS", "-Clink-arg=-landroid -Clink-arg=-llog -Clink-arg=-lOpenSLES"), Io(Env("CARGO_TARGET_AARCH64_LINUX_ANDROID_RUSTFLAGS", "-Clink-arg=-landroid -Clink-arg=-llog -Clink-arg=-lOpenSLES"), Io(Env("CARGO_TARGET_X86_64_LINUX_ANDROID_RUSTFLAGS", "-Clink-arg=-landroid -Clink-arg=-llog -Clink-arg=-lOpenSLES"), Io(Env("ANDROID_HOME", "/usr/local/lib/android/sdk"), Io(Env("NDK_HOME", "/usr/local/lib/android/sdk/ndk/30.0.16248370"), Io(Env("WRY_ANDROID_PACKAGE", "com.ultron.phone"), Cmd(["/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android/gradlew", "--project-dir", "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android"])))))))))))))))))))))))): command ["/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android/gradlew", "--project-dir", "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android"] exited with code 1
+       Error failed to build APK: Failed to assemble APK with Io(BeforeSpawn(<closure>), Io(StderrFile(OwnedFd { fd: 27 }), Io(StdoutFile(OwnedFd { fd: 26 }), Io(StdinFile(OwnedFd { fd: 25 }), Io(Env("TAURI_ANDROID_PROJECT_PATH", "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android"), Io(Env("WRY_ANDROID_LIBRARY", "ultron_phone_lib"), Io(Env("CARGO_TARGET_AARCH64_LINUX_ANDROID_LINKER", "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/aarch64-linux-android24-clang"), Io(Env("CARGO_TARGET_X86_64_LINUX_ANDROID_LINKER", "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/x86_64-linux-android24-clang"), Io(Env("TAURI_ANDROID_PACKAGE_UNESCAPED", "com.ultron.phone"), Io(Env("PATH", "/opt/hostedtoolcache/Java_Temurin-Hotspot_jdk/17.0.21-2/x64/bin:/opt/hostedtoolcache/node/22.24.0/x64/bin:/snap/bin:/home/runner/.local/bin:/opt/pipx_bin:/home/runner/.cargo/bin:/home/runner/.config/composer/vendor/bin:/usr/local/.ghcup/bin:/home/runner/.dotnet/tools:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin"), Io(Env("CARGO_TARGET_I686_LINUX_ANDROID_RUSTFLAGS", "-Clink-arg=-landroid -Clink-arg=-llog -Clink-arg=-lOpenSLES"), Io(Env("CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_LINKER", "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/armv7a-linux-androideabi24-clang"), Io(Env("CARGO_TARGET_I686_LINUX_ANDROID_LINKER", "/usr/local/lib/android/sdk/ndk/30.0.16248370/toolchains/llvm/prebuilt/linux-x86_64/bin/i686-linux-android24-clang"), Io(Env("RUST_LOG_STYLE", "always"), Io(Env("TAURI_CLI_VERBOSITY", "0"), Io(Env("WRY_ANDROID_KOTLIN_FILES_OUT_DIR", "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android/app/src/main/java/com/ultron/phone/generated"), Io(Env("HOME", "/home/runner"), Io(Env("CARGO_TARGET_ARMV7_LINUX_ANDROIDEABI_RUSTFLAGS", "-Clink-arg=-landroid -Clink-arg=-llog -Clink-arg=-lOpenSLES"), Io(Env("CARGO_TARGET_AARCH64_LINUX_ANDROID_RUSTFLAGS", "-Clink-arg=-landroid -Clink-arg=-llog -Clink-arg=-lOpenSLES"), Io(Env("CARGO_TARGET_X86_64_LINUX_ANDROID_RUSTFLAGS", "-Clink-arg=-landroid -Clink-arg=-llog -Clink-arg=-lOpenSLES"), Io(Env("ANDROID_HOME", "/usr/local/lib/android/sdk"), Io(Env("NDK_HOME", "/usr/local/lib/android/sdk/ndk/30.0.16248370"), Io(Env("WRY_ANDROID_PACKAGE", "com.ultron.phone"), Cmd(["/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android/gradlew", "--project-dir", "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android"])))))))))))))))))))))))): command ["/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android/gradlew", "--project-dir", "/home/runner/work/OpenUltron/OpenUltron/a/android/src-tauri/gen/android"] exited with code 1
