@@ -1,0 +1,31 @@
+clicked
+voices: en-US,hi-IN,te-IN,ta-IN,kn-IN,ml-IN,mr-IN,bn-IN,gu-IN,pa-IN,ur-PK,es-ES,fr-FR,ja-JP,zh-CN,ar-SA,sk-SK
+app went away
+12-28 14:39:08.378   547   970 I am_kill : [0,5892,com.ultron.phone,0,stop com.ultron.phone due to from pid 6149]
+missing: Later
+ok
+## 1-open "Hindi interpreter" => Tap the core to talk / Good afternoon, sir || chips -
+## 2-ready: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note -
+clicked Speak English
+## 3-listening: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+## 4-thinking: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+## 5-talk: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+## 6-talk: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+## 7-talk: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+## 8-talk: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+## 9-talk: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+## 10-talk: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+## 11-talk: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+phone: 
+## 12-quiet: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+clicked Their language
+clicked தமிழ்
+## 14-tamil: pi-theirs : தட்டிப் பேசுங்கள் <Speak Tamil> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+clicked Speak English
+## 15-tamil: pi-theirs : தட்டிப் பேசுங்கள் <Speak Tamil> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+clicked Speak English
+## 16-came-back: pi-theirs : தட்டிப் பேசுங்கள் <Speak Tamil> || pi-mine : Tap and speak <Speak English> || note Allow the microphone for Ultron in Android’s settings.
+after back: 0 Tap the core to talk
+
+Good afternoon, sir
+phone: 
