@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: true
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: interp, res: interp1, ref: 2f5d18f258e9739b23733dc8075b51f9dbf4e84d } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: ring, res: ring1, ref: 5f134df480a1937d60ca2c773c67641853e776ee } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
@@ -17,11 +17,13 @@ jobs:
       - uses: actions/setup-java@v5
         with: { distribution: temurin, java-version: '17' }
       - name: the AI
+        if: matrix.name == 'interp'
         run: |
           curl -fsSL https://ollama.com/install.sh | sh; sleep 5
           for m in gemma4:e2b gemma3n:e2b gemma3:4b; do if ollama pull $m > /dev/null 2>&1; then echo "MODEL=$m" >> $GITHUB_ENV; echo $m; break; fi; done
         continue-on-error: true
-      - run: mkdir -p out/${{ matrix.name }} && echo "model $MODEL" > out/${{ matrix.name }}/quality.txt && timeout 900 node t/tmp-check/quality.mjs out/${{ matrix.name }} || true
+      - if: matrix.name == 'interp'
+        run: mkdir -p out/${{ matrix.name }} && echo "model $MODEL" > out/${{ matrix.name }}/quality.txt && timeout 900 node t/tmp-check/quality.mjs out/${{ matrix.name }} || true
       - run: rustup target add x86_64-linux-android
       - run: npm i -g npm@11.19.0 && cd a/frontend && npm ci && npm run build:tauri
       - name: build
