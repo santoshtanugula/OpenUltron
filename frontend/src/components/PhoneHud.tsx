@@ -1,7 +1,7 @@
 import { onBackButtonPress } from '@tauri-apps/api/app';
 import '@fontsource-variable/geist';
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
-import { ArrowUp, Camera, Crosshair, GraduationCap, MessageSquareText, Mic, Orbit, PersonStanding, Play, Settings2, Square, Trash2, X } from 'lucide-react';
+import { ArrowUp, Camera, Crosshair, GraduationCap, MessageSquareText, Mic, Orbit, PersonStanding, PhoneIncoming, PhoneOff, Play, Settings2, Square, Trash2, X } from 'lucide-react';
 import { openKeyPage } from '../lib/brain';
 import { allowPilot } from '../lib/pilot';
 import { lessons, unlearn, type Lesson } from '../lib/teach';
@@ -34,6 +34,24 @@ function greeting(name: string) {
 }
 
 const TEACH = 'Let me teach you to ';
+const RING = 'Ring me at 7:30 am every weekday';
+
+/** On a call Ultron rang you for: how long, and the way out. */
+function OnCall({ since, onHangUp }: { since: number; onHangUp: () => void }) {
+  const [now, setNow] = useState(Date.now());
+  useEffect(() => {
+    const id = setInterval(() => setNow(Date.now()), 1000);
+    return () => clearInterval(id);
+  }, []);
+  const s = Math.max(0, Math.floor((now - since) / 1000));
+  return (
+    <div className="ph-call">
+      <span>On a call</span>
+      <time>{Math.floor(s / 60)}:{String(s % 60).padStart(2, '0')}</time>
+      <button onClick={onHangUp}><PhoneOff size={20} aria-hidden /> Hang up</button>
+    </div>
+  );
+}
 
 /** What you taught Ultron, with every step it will do. Nothing to show: nothing on the screen. */
 function Lessons({ onRun }: { onRun: (name: string) => void }) {
@@ -73,6 +91,8 @@ export function PhoneHud(p: {
   pilotCard: 'old' | 'off' | 'ready' | null; // the pop-up at every switch-on
   onPilot: () => void;
   onPilotCard: (next: 'close' | 'start' | 'coffee') => void;
+  call: number; // since when you are on a call with Ultron, 0 when not
+  onHangUp: () => void;
   draft: string;
   orb: ReactNode;
   activity: ReactNode;
@@ -152,10 +172,13 @@ export function PhoneHud(p: {
         </section>
       )}
 
-      {!talked && !p.vision && (
+      {!!p.call && <OnCall since={p.call} onHangUp={p.onHangUp} />}
+
+      {!talked && !p.vision && !p.call && (
         <div className="ph-ideas">
           <button onClick={p.onVision}><Camera size={16} aria-hidden /> Ask about what you see</button>
           <button onClick={p.onPilot}><Crosshair size={16} aria-hidden /> Pilot: I use your phone for you</button>
+          <button onClick={() => (p.onDraft(RING), document.getElementById('ph-input')?.focus())}><PhoneIncoming size={16} aria-hidden /> Ring me every morning</button>
           <button onClick={() => (p.onDraft(TEACH), document.getElementById('ph-input')?.focus())}><GraduationCap size={16} aria-hidden /> Teach me a task</button>
           {IDEAS.map((i) => <button key={i} onClick={() => p.onAsk(i)}>{i}</button>)}
         </div>
@@ -288,6 +311,9 @@ const CSS = `
 @keyframes ph-shine{from{background-position:130% 0}to{background-position:-30% 0}}
 @keyframes ph-up{from{opacity:0;transform:translateY(14px)}}
 .ph-note{margin:14px 0 0;padding:10px 16px;border-radius:16px;background:var(--glass);font-size:14px;line-height:1.45;color:var(--text)}
+.ph-call{flex:none;display:flex;align-items:center;gap:12px;margin:0 14px 12px;padding:6px 6px 6px 22px;border-radius:32px;background:var(--glass);border:1px solid var(--edge);font-size:16px}
+.ph-call span{color:var(--muted)}.ph-call time{font-variant-numeric:tabular-nums}
+.ph-call button{display:inline-flex;align-items:center;gap:9px;height:52px;margin-left:auto;padding:0 22px;border:0;border-radius:26px;background:#c62d22;color:#fff;font:500 16px "Geist Variable",sans-serif}
 .ph-ideas{flex:none;display:flex;gap:8px;overflow-x:auto;padding:0 16px 14px;scrollbar-width:none;scroll-snap-type:x proximity;scroll-padding:16px}
 .ph-ideas button,.pv-asks button{flex:none;display:inline-flex;align-items:center;gap:8px;height:48px;padding:0 18px;border:1px solid var(--edge);border-radius:24px;background:var(--glass);color:var(--text);font:400 15px "Geist Variable",sans-serif;scroll-snap-align:start}
 .ph-dock{flex:none;display:flex;align-items:center;gap:4px;margin:0 14px 6px;padding:7px;border-radius:36px;background:var(--glass);backdrop-filter:blur(22px) saturate(1.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.16),inset 0 0 0 1px var(--edge),0 12px 40px rgba(0,0,0,.5)}

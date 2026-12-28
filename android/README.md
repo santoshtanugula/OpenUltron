@@ -70,6 +70,19 @@ Netflix". Later, "movie time" does all three. No AI key, internet or new permiss
 - One step can open an app or a page, and it runs last: Android lets no app in the background open a second one.
 - Routines stay on the phone. Linked to your PC, they still run on the phone.
 
+## Ultron rings you
+
+"Ring me at 7:30 am every weekday", "call me tomorrow at 9 to call the bank", "ring me in 20 minutes". At that time the
+phone rings like a call (`Rings.kt`, `RingActivity.kt`, `frontend/src/lib/ring.ts`). Pick up and Ultron speaks first, then listens
+until you say "bye" or tap **Hang up**.
+
+- In the morning it starts with the morning brief. With a reason, it says the reason.
+- No phone line or internet is needed for it to ring. Talking needs your AI, as usual.
+- It rings on the alarm volume for 45 seconds, also when the phone is silent. Nobody picks up: "Missed call from Ultron". While you are in another call it goes straight to that.
+- A locked phone asks for your finger or PIN before the call opens, and doesn't show the reason.
+- "When will you call me?", "cancel my call at 7", "stop ringing me". It survives a restart and a new time zone.
+- New permissions: notifications, asked for the first time you want a call. Exact alarms, full screen and start after a restart are granted by Android without asking.
+
 ## Without your PC
 
 The phone looks things up itself, with any AI, Gemma too: "weather in Pune", "what's in the news", "search for …",

@@ -29,6 +29,7 @@ import { hydrateVault } from '../lib/vault';
 import { parseCommand, runCommand } from '../lib/commands';
 import { routineCommand } from '../lib/routines';
 import { fly, pilotState, whenPilotReady } from '../lib/pilot';
+import { answeredRing, hangsUp, parseRing, pickUp, runRing } from '../lib/ring';
 import { lessons, parseTask, runTask } from '../lib/teach';
 import { facts, HANDS_NOTE, HANDS_SAID, memoryCommand, memoryNote, recitesHands } from '../lib/skills';
 import { PhoneVision } from '../components/PhoneVision';
@@ -301,6 +302,10 @@ export function UltronPage() {
   const voiceSetupSeen = useRef(-1); // -1: not polled yet
   // Vision mode: the webcam fills the screen and each question carries one frame.
   const [vision, setVision] = useState(false);
+  const [call, setCall] = useState(0); // Ultron rang and you picked up: since when, 0 without a call
+  const callRef = useRef(call);
+  callRef.current = call;
+  const hangUpRef = useRef<() => void>(() => undefined);
   // Pilot mode: Ultron drives the PC; the server owns it, so this only mirrors and switches it.
   const [pilot, setPilot] = useState('');
   // On a phone, Pilot works in other apps (lib/pilot.ts). It asks for support at every switch-on.
@@ -1044,14 +1049,23 @@ export function UltronPage() {
           return go('idle');
         }
       }
+      if (callRef.current && hangsUp(text)) {
+        say({ role: 'ultron', text: 'Bye.' });
+        go('speaking');
+        await playBrowser('Bye.', runId);
+        if (runId === runIdRef.current) hangUpRef.current();
+        return;
+      }
       const newLook = onPhone() && !task ? lookCommand(text) : null;
       if (newLook) setLook(newLook);
       const routine = onPhone() && !task && !newLook ? await routineCommand(text, () => runId === runIdRef.current) : null;
-      const command = onPhone() && !task && !newLook && !routine ? parseCommand(text, isSynced()) : null;
+      const ring = onPhone() && !task && !newLook && !routine ? parseRing(text) : null;
+      const command = onPhone() && !task && !newLook && !routine && !ring ? parseCommand(text, isSynced()) : null;
       const did =
         (task && (await runTask(task, known, abort.signal))) ||
         (newLook && LOOK_SAID[newLook]) ||
         routine ||
+        (ring && (await runRing(ring))) ||
         (onPhone() && !isSynced() && memoryCommand(text)) ||
         (command && (await runCommand(command)));
       if (runId !== runIdRef.current) return;
@@ -1409,7 +1423,7 @@ export function UltronPage() {
         const WAKE = /\b(ultron|ultrons|ultran|altron|alltron|all tron|ul tron|ultra on)\b/i;
         // Only the first question needs the wake word; follow-ups within
         // FOLLOW_UP_MS of Ultron finishing a reply are heard directly.
-        const awake = Date.now() < awakeRef.current;
+        const awake = !!callRef.current || Date.now() < awakeRef.current;
         if (!awake && !WAKE.test(said)) return ignore('no “Ultron” wake word — turn it off in Settings to talk freely');
         if (!awake) orbBeat('wakeAt');
         said = said.replace(new RegExp(`^.*?${WAKE.source}[,.!?]?\\s*`, 'i'), '') || 'Yes?';
@@ -1526,6 +1540,47 @@ export function UltronPage() {
     else void startMic();
   }, [interrupt, resume, startMic, stopMic]);
 
+  /** Ultron rang and you picked up: it speaks first, then listens until one of you hangs up. */
+  const pickedUp = async (about: string) => {
+    interrupt();
+    setVision(false);
+    setSheet(null);
+    setShowSettings(false);
+    setCall(Date.now());
+    const runId = ++runIdRef.current;
+    go('thinking');
+    const said = await pickUp(about, settingsRef.current.callMe);
+    if (runId !== runIdRef.current) return;
+    say({ role: 'ultron', text: said });
+    historyRef.current.push({ role: 'user', content: '(You rang me, as I asked, and I picked up.)' }, { role: 'assistant', content: said });
+    spokenRef.current = said;
+    phoneEarsRef.current = true;
+    go('speaking');
+    // The app may have started just now, and Android's voice with it.
+    for (let i = 0; i < 6 && runId === runIdRef.current; i++) {
+      const spoke = await speakNative(said, isHindi(said) ? 'hi-IN' : settingsRef.current.lang, isMaleVoice(settingsRef.current.kokoroVoice), settingsRef.current.rate).then(() => true, () => false);
+      if (spoke) break;
+      await new Promise((r) => setTimeout(r, 1000));
+    }
+    if (runId === runIdRef.current) resume();
+  };
+  const hangUp = () => {
+    interrupt();
+    phoneEarsRef.current = false;
+    setCall(0);
+    go('idle');
+  };
+  hangUpRef.current = hangUp;
+  const pickedUpRef = useRef(pickedUp);
+  pickedUpRef.current = pickedUp;
+  useEffect(() => {
+    if (!onPhone()) return;
+    const look = () => void (document.hidden || answeredRing().then((about) => (about === null ? undefined : pickedUpRef.current(about))));
+    look();
+    document.addEventListener('visibilitychange', look);
+    window.addEventListener('focus', look);
+    return () => (document.removeEventListener('visibilitychange', look), window.removeEventListener('focus', look));
+  }, []);
   const ask = (t: string) => {
     interrupt();
     stopEars();
@@ -1552,7 +1607,7 @@ export function UltronPage() {
     window.addEventListener('offline', warm);
     return () => window.removeEventListener('offline', warm);
   }, [link, setup]);
-  const quiet = phase === 'idle' && !flying && !(pilotCard || support || vision || sheet || showSettings || scan || setup);
+  const quiet = phase === 'idle' && !flying && !(call || pilotCard || support || vision || sheet || showSettings || scan || setup);
   const [news, setNews] = useState<Notes | null>(null); // once after an update
   const updates = useUpdate(quiet && !news);
   useEffect(() => {
@@ -1858,6 +1913,8 @@ export function UltronPage() {
             if (next === 'coffee') openSupport();
           }}
           draft={draft}
+          call={call}
+          onHangUp={hangUp}
           sheet={sheet}
           onSheet={setSheet}
           waking={look === 'humanoid' && !headReady && !vision}

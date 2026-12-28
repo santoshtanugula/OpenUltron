@@ -25,6 +25,10 @@ to the old one.
 **Morning brief on the phone.** Say "morning brief" for the day, the weather and three
 headlines, without an AI key or a PC. It can also be a step in a routine.
 
+**Ultron rings you (Android).** Say "ring me at 7:30 every weekday" or "call me in 20 minutes
+to check the oven". The phone rings like a call, on a locked phone too. Pick up, and Ultron
+tells you your day or your reason, and then listens. No phone line and no AI key needed for the ring.
+
 **Teach Ultron a task (Android).** Say "let me teach you to ...", do it once in any app,
 and Ultron repeats the same steps whenever you ask, without an AI. It stops when a button
 isn't there any more, asks before sending, buying or deleting, and never learns passwords.

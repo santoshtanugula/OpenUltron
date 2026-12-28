@@ -175,6 +175,7 @@ These work at once, even without an AI key:
 | Open an app | "Open WhatsApp" |
 | Set an alarm or a timer | "Set an alarm for 7:30 am" |
 | Get a reminder | "Remind me to call Mom at 5 pm" |
+| Be called by Ultron | "Ring me at 7:30 am every weekday", "Call me in 20 minutes to check the oven" |
 | Control music and sound | "Pause", "Next song", "Volume 40" |
 | Use the phone | "Turn on the flashlight", "What's my battery?" |
 | Call someone | "Call" and the number. You press the call button yourself |
@@ -204,6 +205,16 @@ One phrase can do several things:
 2. Later, just say "Movie time."
 
 A routine can open one app, as its last step. Ask "What are my routines?" to hear them, or say "Delete the movie time routine."
+
+## Let Ultron call you
+
+1. Say "Ring me at 7:30 am every weekday." The first time, Android asks to allow notifications: tap **Allow**.
+2. At 7:30 your phone rings, even when it is locked or silent. Tap **Answer** and unlock it.
+3. Ultron tells you the day, the weather and the news. Then talk to it, and say "Bye" or tap **Hang up** when you're done.
+
+You can give a reason: "Call me at 5 pm to call the bank." **Ring again in 10 minutes** is for five more minutes in bed. To stop, say "Stop ringing me."
+
+If it rings late or not at all, some phones put apps to sleep to save battery: open Android's **Settings > Apps > Ultron > Battery** and choose **Unrestricted**.
 
 ## Teach Ultron a task
 
