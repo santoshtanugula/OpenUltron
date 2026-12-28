@@ -1,0 +1,10 @@
+STOPPED Error: Command failed: adb shell am start -f 0x10008000 -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.example.lamp
+Error: Activity not started, unable to resolve Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 pkg=com.example.lamp }
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:916:11)
+    at execSync (node:child_process:988:15)
+    at adb (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:4:20)
+    at file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:60:3
+bar: 

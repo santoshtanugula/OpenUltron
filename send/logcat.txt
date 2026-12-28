@@ -1,0 +1,217 @@
+12-28 17:21:56.666 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-28 17:21:56.666 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-28 17:21:56.666 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.666 D/StrictMode( 3220): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.673 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-28 17:21:56.673 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-28 17:21:56.673 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.673 D/StrictMode( 3220): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.673 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-28 17:21:56.673 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-28 17:21:56.673 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.673 D/StrictMode( 3220): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.674 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-28 17:21:56.674 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-28 17:21:56.674 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.674 D/StrictMode( 3220): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.674 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-28 17:21:56.674 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-28 17:21:56.674 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.674 D/StrictMode( 3220): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.675 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.getEnabledCronetProviders(PG:25)
+12-28 17:21:56.675 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.createBuilderDelegate(PG:16)
+12-28 17:21:56.675 D/StrictMode( 3220): 	at org.chromium.net.CronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.675 D/StrictMode( 3220): 	at org.chromium.net.ExperimentalCronetEngine$Builder.<init>(PG:1)
+12-28 17:21:56.712 I/FontLog ( 1277): Package com.ultron.phone has no metadata [CONTEXT service_id=132 ]
+12-28 17:21:56.834 W/ogle.android.as( 1633): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~pYox8178J8H74AT5o0zDkQ==/com.ultron.phone-IcqtNLtUJHgnStUPRZQ6lg==/base.apk' with 1 weak references
+12-28 17:21:56.849 I/Blockstore( 1382): [DataStoreImpl] Clearing Blockstore Data for package com.ultron.phone [CONTEXT service_id=258 ]
+12-28 17:21:56.921 I/ActivityManager(  579): Force stopping com.android.chrome appid=10145 user=-1: set debug app
+12-28 17:21:56.922 I/ActivityManager(  579): Killing 2448:com.android.chrome/u0a145 (adj 905): stop com.android.chrome due to set debug app
+12-28 17:21:57.004 V/ActivityManager(  579): Got obituary of 2448:com.android.chrome
+12-28 17:21:57.179 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.217 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.217 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.217 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.217 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.217 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.217 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.217 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.217 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.217 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.217 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.217 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.235 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.235 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.235 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.235 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.235 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.235 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.235 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.235 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.235 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.235 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.235 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.235 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.235 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.235 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.264 I/cr_CronetUrlRequestContext( 3220): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@8f9e99a
+12-28 17:21:57.417 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.417 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.558 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.558 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.631 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.631 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.698 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.698 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.703 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.703 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.709 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.709 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.720 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.720 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.720 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.720 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.737 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.737 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.743 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:21:57.743 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:21:57.816 I/ActivityManager(  579): Background started FGS: Allowed [callingPackage: com.google.android.apps.wellbeing; callingUid: 10142; uidState: BTOP; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.apps.wellbeing/com.google.apps.tiktok.concurrent.InternalForegroundService (has extras) }; code:BACKGROUND_ACTIVITY_PERMISSION; tempAllowListReason:<b50a551 android.intent.action.BOOT_COMPLETED/u0,reasonCode:BOOT_COMPLETED,duration:20000,callingUid:1000>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-28 17:21:58.567 W/libc    ( 2040): Access denied finding property "persist.adb.tls_server.enable"
+12-28 17:21:58.575 W/libc    ( 2040): Access denied finding property "service.adb.tls.port"
+12-28 17:21:59.101 I/ActivityManager(  579): Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10154; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:CURRENT_INPUT_METHOD; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-28 17:21:59.137 W/ActivityManager(  579): Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-28 17:21:59.169 W/.apps.wellbeing( 1438): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~pYox8178J8H74AT5o0zDkQ==/com.ultron.phone-IcqtNLtUJHgnStUPRZQ6lg==/base.apk' with 1 weak references
+12-28 17:21:59.596 W/system_server(  579): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~pYox8178J8H74AT5o0zDkQ==/com.ultron.phone-IcqtNLtUJHgnStUPRZQ6lg==/base.apk' with 1 weak references
+12-28 17:21:59.706 I/cr_CronetUrlRequestContext( 3220): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@57e13d8
+12-28 17:21:59.951 I/ActivityManager(  579): Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10154; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:CURRENT_INPUT_METHOD; tempAllowListReason:<null>; targetSdkVersion:34; callerTargetSdkVersion:34; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-28 17:21:59.957 W/ActivityManager(  579): Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-28 17:22:00.759 I/init    (    0): processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:47)
+12-28 17:22:00.775 I/init    (    0): processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-28 17:22:00.777 I/init    (    0): starting service 'exec 23 (/system/bin/lmkd --reinit)'...
+12-28 17:22:00.805 I/init    (    0): ... started service 'exec 23 (/system/bin/lmkd --reinit)' has pid 3945
+12-28 17:22:00.655 I/lowmemorykiller(  164): lmkd data connection established
+12-28 17:22:00.684 I/lowmemorykiller(  164): Using psi monitors for memory pressure detection
+12-28 17:22:00.684 I/lowmemorykiller(  164): Properties reinitilized
+12-28 17:22:00.684 I/lowmemorykiller( 3945): lmkd updated properties successfully
+12-28 17:22:00.685 I/lowmemorykiller(  164): lmkd data connection dropped
+12-28 17:22:00.685 I/lowmemorykiller(  164): closing lmkd data connection
+12-28 17:22:00.846 I/init    (    0): Service 'exec 23 (/system/bin/lmkd --reinit)' (pid 3945) exited with status 0 oneshot service took 0.063000 seconds in background
+12-28 17:22:00.852 I/init    (    0): Sending signal 9 to service 'exec 23 (/system/bin/lmkd --reinit)' (pid 3945) process group...
+12-28 17:22:00.864 W/libc    ( 2040): Access denied finding property "persist.adb.tls_server.enable"
+12-28 17:22:00.864 W/libc    ( 2040): Access denied finding property "service.adb.tls.port"
+12-28 17:22:01.381 I/ActivityManager(  579): Start proc 3955:com.android.chrome/u0a145 for broadcast {com.android.chrome/com.google.android.apps.chrome.rlz.RevenueStatsConfigurationUpdateReceiver}
+12-28 17:22:01.420 E/.android.chrome( 3955): Not starting debugger since process cannot load the jdwp agent.
+12-28 17:22:01.627 D/ActivityManager(  579): freezing 2333 com.google.android.documentsui
+12-28 17:22:01.717 D/nativeloader( 3955): Load /data/app/~~e7QdJ-ZZkKKnf96Q3iPXDQ==/com.android.chrome-e2EEsZpCg-JEcozgPf6x8A==/Chrome.apk!/lib/x86_64/libchromium_android_linker.so using ns clns-8 from class loader (caller=/data/app/~~e7QdJ-ZZkKKnf96Q3iPXDQ==/com.android.chrome-e2EEsZpCg-JEcozgPf6x8A==/Chrome.apk): ok
+12-28 17:22:01.793 I/cr_CronetUrlRequestContext( 1382): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@92dbc25
+12-28 17:22:02.300 D/AugmentedAutofillService( 1633): handleOnConnected(): debug=true, verbose=false
+12-28 17:22:03.219 W/libc    ( 2040): Access denied finding property "persist.adb.tls_server.enable"
+12-28 17:22:03.235 W/libc    ( 2040): Access denied finding property "service.adb.tls.port"
+12-28 17:22:03.444 D/ActivityManager(  579): freezing 2666 com.google.android.onetimeinitializer
+12-28 17:22:04.125 D/ActivityManager(  579): freezing 2226 com.android.imsserviceentitlement
+12-28 17:22:04.193 D/ActivityManager(  579): freezing 1947 com.android.managedprovisioning
+12-28 17:22:04.214 D/ActivityManager(  579): freezing 2727 com.android.camera2
+12-28 17:22:04.360 D/ActivityManager(  579): freezing 1541 com.android.providers.calendar
+12-28 17:22:04.433 I/ModuleSetMgr( 1382): Download of container feature multipackage_debug is disabled.
+12-28 17:22:04.433 I/ModuleSetMgr( 1382): Download of container feature permissions_debug is disabled.
+12-28 17:22:04.433 I/ModuleSetMgr( 1382): Download of container feature semanticlocation_debug is disabled.
+12-28 17:22:04.721 I/GmsDebugLogger( 1382): [78] 
+12-28 17:22:04.761 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:22:04.874 I/GmsDebugLogger( 1382): [73] 1801
+12-28 17:22:04.885 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:22:04.885 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:22:04.888 I/GmsDebugLogger( 1382): [30] [VisionBarcode.optional:242335100800],[MapsCoreDynamite.integ:264320701100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:242335100800]
+12-28 17:22:04.963 W/gle.android.gms( 1382): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~pYox8178J8H74AT5o0zDkQ==/com.ultron.phone-IcqtNLtUJHgnStUPRZQ6lg==/base.apk' with 1 weak references
+12-28 17:22:04.974 W/ActivityManager(  579): pid 579 system sent binder code 2 with flags 1 to frozen apps and got error -32
+12-28 17:22:04.974 D/ActivityManager(  579): Too many transaction errors, throttling freezer binder callback.
+12-28 17:22:05.031 D/ActivityManager(  579): freezing 1194 com.android.bluetooth
+12-28 17:22:05.181 I/GmsDebugLogger( 1382): [46] container:2423359190800
+12-28 17:22:05.187 I/GmsDebugLogger( 1382): [83] 1 []
+12-28 17:22:05.207 D/ActivityManager(  579): freezing 2856 com.android.dynsystem:dynsystem
+12-28 17:22:05.208 D/ActivityManager(  579): freezing 2797 com.android.dynsystem
+12-28 17:22:05.209 D/ActivityManager(  579): freezing 1799 com.android.keychain
+12-28 17:22:05.209 D/ActivityManager(  579): freezing 2032 com.android.localtransport
+12-28 17:22:05.242 I/GmsDebugLogger( 1382): [73] 1801
+12-28 17:22:05.245 I/GmsDebugLogger( 1382): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 17:22:05.247 I/GmsDebugLogger( 1382): [83] 1 [tflite_dynamite]
+12-28 17:22:05.289 I/GmsDebugLogger( 1382): [73] 1801
+12-28 17:22:05.292 I/GmsDebugLogger( 1382): [30] [MapsCoreDynamite.integ:264320701100800]
+12-28 17:22:05.296 I/GmsDebugLogger( 1382): [83] 1 [maps_core]
+12-28 17:22:05.381 I/GmsDebugLogger( 1382): [73] 1801
+12-28 17:22:05.386 I/GmsDebugLogger( 1382): [30] [VisionBarcode.optional:242335100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:242335100800]
+12-28 17:22:05.392 I/GmsDebugLogger( 1382): [83] 1 [mlkit.barcode.ui]
+12-28 17:22:05.450 I/GmsDebugLogger( 1382): [73] 1801
+12-28 17:22:05.454 I/GmsDebugLogger( 1382): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 17:22:05.477 I/GmsDebugLogger( 1382): [83] 1 [tflite_dynamite]
+12-28 17:22:05.793 D/ActivityManager(  579): freezing 2878 com.android.shell
+12-28 17:22:07.477 D/ActivityManager(  579): freezing 2998 com.google.android.federatedcompute
+12-28 17:22:07.904 D/ActivityManager(  579): freezing 3073 com.google.android.ondevicepersonalization.services
+12-28 17:22:08.107 D/ActivityManager(  579): freezing 3104 com.google.android.packageinstaller
+12-28 17:22:08.997 I/RescueParty(  579): Starting to observe: [android], updated namespace: lmkd_native
+12-28 17:22:09.162 I/init    (    0): processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:47)
+12-28 17:22:09.174 I/init    (    0): processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-28 17:22:09.178 I/init    (    0): starting service 'exec 24 (/system/bin/lmkd --reinit)'...
+12-28 17:22:09.210 I/init    (    0): ... started service 'exec 24 (/system/bin/lmkd --reinit)' has pid 4091
+12-28 17:22:09.063 I/lowmemorykiller(  164): lmkd data connection established
+12-28 17:22:09.117 I/lowmemorykiller(  164): Using psi monitors for memory pressure detection
+12-28 17:22:09.118 I/lowmemorykiller(  164): Properties reinitilized
+12-28 17:22:09.118 I/lowmemorykiller( 4091): lmkd updated properties successfully
+12-28 17:22:09.118 I/lowmemorykiller(  164): lmkd data connection dropped
+12-28 17:22:09.118 I/lowmemorykiller(  164): closing lmkd data connection
+12-28 17:22:09.279 I/init    (    0): Service 'exec 24 (/system/bin/lmkd --reinit)' (pid 4091) exited with status 0 oneshot service took 0.093000 seconds in background
+12-28 17:22:09.288 I/init    (    0): Sending signal 9 to service 'exec 24 (/system/bin/lmkd --reinit)' (pid 4091) process group...
+12-28 17:22:09.274 D/AugmentedAutofillService( 1633): handleOnConnected(): debug=true, verbose=false
+12-28 17:22:11.157 D/ActivityManager(  579): freezing 1811 com.google.android.partnersetup
+12-28 17:22:11.744 D/ActivityManager(  579): freezing 3955 com.android.chrome
+12-28 17:22:12.190 W/system_server(  579): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~pYox8178J8H74AT5o0zDkQ==/com.ultron.phone-IcqtNLtUJHgnStUPRZQ6lg==/base.apk' with 1 weak references
+12-28 17:22:12.568 D/ActivityManager(  579): freezing 2464 com.google.android.rkpdapp
+12-28 17:22:13.672 D/ActivityManager(  579): freezing 2580 com.google.android.tts
+12-28 17:22:14.590 D/ActivityManager(  579): freezing 1866 android.process.media
+12-28 17:22:16.277 D/ActivityManager(  579): sync unfroze 2464 com.google.android.rkpdapp for 6
+12-28 17:22:16.834 W/libc    ( 2040): Access denied finding property "persist.adb.tls_server.enable"
+12-28 17:22:16.834 W/libc    ( 2040): Access denied finding property "service.adb.tls.port"
+12-28 17:22:18.846 D/ActivityManager(  579): sync unfroze 1811 com.google.android.partnersetup for 3
+12-28 17:22:18.851 D/ActivityManager(  579): sync unfroze 2580 com.google.android.tts for 3
+12-28 17:22:18.997 W/.apps.wellbeing( 1438): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~pYox8178J8H74AT5o0zDkQ==/com.ultron.phone-IcqtNLtUJHgnStUPRZQ6lg==/base.apk' with 1 weak references
+12-28 17:22:19.310 D/ActivityManager(  579): sync unfroze 3955 com.android.chrome for 3
+12-28 17:22:20.056 W/PlatformConfigurator( 1277): Update for unknown DeviceConfig package com.google.android.gms.chimera_debug [CONTEXT service_id=204 ]
+12-28 17:22:20.056 W/PlatformConfigurator( 1277): daaf: No package exists for config package: com.google.android.gms.chimera_debug
+12-28 17:22:26.390 D/ActivityManager(  579): freezing 2464 com.google.android.rkpdapp
+12-28 17:22:29.005 D/ActivityManager(  579): freezing 2580 com.google.android.tts
+12-28 17:22:29.099 D/ActivityManager(  579): freezing 3247 com.google.android.marvin.talkback
+12-28 17:22:29.114 D/ActivityManager(  579): freezing 3222 com.google.android.apps.safetyhub
+12-28 17:22:29.314 D/ActivityManager(  579): freezing 1811 com.google.android.partnersetup
+12-28 17:22:29.362 D/ActivityManager(  579): freezing 3955 com.android.chrome
+12-28 17:22:30.331 W/ActivityManager(  579): stopServiceToken startId 1007 is last, but have 2 remaining args
+12-28 17:22:38.389 D/ActivityManager(  579): sync unfroze 2464 com.google.android.rkpdapp for 6
+12-28 17:22:38.416 W/gle.android.gms( 1382): Missing inline cache for void com.google.android.gms.chimera.debug.ModuleSetJournalUpdate$ModuleSetJournalIntentOperation.a(android.content.Context, byte[], boolean)
+12-28 17:22:38.428 I/GmsDebugLogger( 1382): [73] 1801
+12-28 17:22:38.430 I/GmsDebugLogger( 1382): [30] [MapsCoreDynamite.integ:264320701100800]
+12-28 17:22:38.431 I/GmsDebugLogger( 1382): [83] 1 [maps_core]
+12-28 17:22:38.462 W/libc    ( 1382): Access denied finding property "ro.hardware.chipname"
+12-28 17:22:38.621 I/PeopleInitIntentOp( 1382): Not initializing debuggability [CONTEXT service_id=5 ]
+12-28 17:22:38.664 I/GmsDebugLogger( 1382): [73] 1801
+12-28 17:22:38.667 I/GmsDebugLogger( 1382): [30] [VisionBarcode.optional:242335100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:242335100800]
+12-28 17:22:38.669 I/GmsDebugLogger( 1382): [83] 1 [mlkit.barcode.ui]
+12-28 17:22:38.833 I/GmsDebugLogger( 1382): [73] 1801
+12-28 17:22:38.834 I/GmsDebugLogger( 1382): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-28 17:22:38.835 I/GmsDebugLogger( 1382): [83] 1 [tflite_dynamite]
+12-28 17:22:38.924 W/system_server(  579): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~pYox8178J8H74AT5o0zDkQ==/com.ultron.phone-IcqtNLtUJHgnStUPRZQ6lg==/base.apk' with 1 weak references
+12-28 17:22:39.005 W/gle.android.gms( 1382): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~pYox8178J8H74AT5o0zDkQ==/com.ultron.phone-IcqtNLtUJHgnStUPRZQ6lg==/base.apk' with 1 weak references
+12-28 17:22:39.015 W/libc    ( 2040): Access denied finding property "persist.adb.tls_server.enable"
+12-28 17:22:39.015 W/libc    ( 2040): Access denied finding property "service.adb.tls.port"
+12-28 17:22:39.616 W/libc    ( 2040): Access denied finding property "persist.adb.tls_server.enable"
+12-28 17:22:39.616 W/libc    ( 2040): Access denied finding property "service.adb.tls.port"
+12-28 17:22:48.420 D/ActivityManager(  579): freezing 2464 com.google.android.rkpdapp
+12-28 17:22:49.409 D/ActivityManager(  579): freezing 3778 com.google.android.settings.intelligence
+12-28 17:22:57.223 I/ActivityTaskManager(  579): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10008000 pkg=com.example.lamp} with LAUNCH_MULTIPLE from uid 2000 result code=-91
