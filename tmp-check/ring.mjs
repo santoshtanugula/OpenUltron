@@ -67,7 +67,7 @@ try {
   await off(); await ringing(120); log('screen ' + state()); starts(); chan(); shot('21-closed-ring'); front(); sound(); await tap('Answer'); await wait(20); front(); ws = null; await attach(); await head(); shot('22-closed-talking'); log(await click('Hang up')); await wait(2); await head();
   // locked with a PIN, Ultron closed
   await say('30-lock', 'ring me in 60 seconds to call the bank', 3); adb('shell input keyevent 3'); await wait(3); adb('shell am kill com.ultron.phone'); adb('shell locksettings set-pin 1234'); await off(); await ringing(120); log('screen ' + state()); starts(); shot('31-locked'); front(); sound();
-  await tap('Answer'); await wait(8); shot('32-pin'); front(); adb('shell input text 1234'); await wait(2); shot('33-typed'); adb('shell input keyevent 66'); await wait(20); front(); ws = null; await attach(); await head(); sound(); shot('34-talking'); await wait(12); await head(); shot('35-later');
+  await tap('Answer'); await wait(8); shot('32-pin'); front(); adb('shell input text 1234'); await wait(2); shot('33-typed'); adb('shell input keyevent 66'); await wait(20); front(); ws = null; await attach(); await head(); sound(); shot('34-talking'); await wait(60); await head(); await wait(80); log('after two quiet minutes'); await head(); shot('35-later');
   // locked again: decline, without the PIN
   await say('40-lock', 'ring me in 40 seconds', 3); await off(); await ringing(90); shot('41-locked'); await tap('Decline'); await wait(4); front(); notes(); sound(); shot('42-declined'); adb('shell locksettings clear --old 1234');
 } catch (e) { log('STOPPED ' + e.stack); try { adb('shell locksettings clear --old 1234'); } catch {} try { shot('99-stopped'); } catch {} }
