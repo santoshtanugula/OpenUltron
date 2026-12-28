@@ -1,0 +1,3 @@
+import { readFileSync, appendFileSync, mkdirSync } from 'node:fs';
+const out = process.argv[2]; mkdirSync(out, { recursive: true });
+for (const x of JSON.parse(readFileSync(new URL('./samples.json', import.meta.url)))) { const t = Date.now(); const j = await (await fetch('http://127.0.0.1:11434/api/chat', { method: 'POST', body: JSON.stringify({ model: process.env.MODEL, messages: x.m, stream: false, think: false, options: { temperature: 0.2 } }) })).json(); appendFileSync(`${out}/quality.txt`, `${x.a}>${x.b} ${((Date.now() - t) / 1000).toFixed(1)}s | ${x.s}\n   => ${j.message?.content ?? JSON.stringify(j)}\n`); }
