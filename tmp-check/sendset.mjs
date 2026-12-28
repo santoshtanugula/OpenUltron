@@ -59,7 +59,7 @@ try {
   const S = 'com.android.settings'; const air = () => log('airplane mode is ' + adb('shell settings get global airplane_mode_on').trim());
   adb('shell am start -n com.android.settings/.Settings'); await wait(25); await tap('Network &amp; internet'); await wait(12); shot('s0'); adb('shell uiautomator dump /sdcard/u.xml'); log('page: ' + [...adb('shell cat /sdcard/u.xml').matchAll(/text="([^"]+)"/g)].map((m) => m[1]).join(' / ')); adb('shell input keyevent 3'); air();
   await pilot(true); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); await wait(2); teaching = true;
-  await link(pack('quiet plane', [['open', S], ['click', S, 'Network & internet'], ['click', S, 'Airplane mode', '', '', '1']])); await sheet('s1-got'); log(await click('Keep it')); await wait(2);
+  await link(pack('quiet plane', [['open', S], ['click', S, 'Network & internet', '', '', '', 'Network & internet'], ['click', S, 'Airplane mode', '', '', '1', 'Airplane mode']])); await sheet('s1-got'); log(await click('Keep it')); await wait(2);
   const ask = async (n, t) => { await say(n, 'quiet plane', 3); for (let i = 0; i < 30; i++) { await wait(2); if (/BAR (Switch "|I |Done|Okay)/.test(adb('logcat -d -s UltronPilot:D').split('3 of 3').at(-1))) break; } shot(n + '-bar'); bars(3); if (t) { await bar(t); } await wait(6); bars(3); air(); await again(); await sheet(n + '-end'); };
   await ask('s2'); await wait(32); air(); await ask('s3', 'Yes');
 } catch (e) { log('STOPPED ' + e.stack); try { shot('99-stopped'); } catch {} }
