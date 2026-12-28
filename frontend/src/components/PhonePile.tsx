@@ -238,6 +238,7 @@ export function PhonePile({ all, me, lang, reads, onNoBrain, onExit }: { all: No
                 {d.kind === 'choose' && (
                   <div className="pp-pick" role="group" aria-label="Your answer">
                     {d.options.map((o) => <button key={o.label} aria-pressed={now.text === o.text} onClick={() => put(now.n.key, { text: o.text })}>{o.label}</button>)}
+                    <button aria-pressed={false} onClick={() => put(now.n.key, { draft: { kind: 'ask', question: 'What should I say?' }, text: '' })}>Something else</button>
                   </div>
                 )}
                 {d.kind === 'ask' && !now.text && <p className="pp-ask">{d.question}</p>}

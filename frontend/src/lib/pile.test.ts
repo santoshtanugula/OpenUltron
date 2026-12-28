@@ -35,7 +35,7 @@ it('takes what can be answered, once per chat', () => {
 });
 
 it('reads the four kinds of answer', () => {
-  expect(readDraft('```json\n{"kind":"reply","text":"Thank you!"}\n```', n())).toEqual({ kind: 'reply', text: 'Thank you!' });
+  expect(readDraft('```json\n{"kind":"reply","text":"Thank you!"}\n```', n({ text: 'Happy birthday!' }))).toEqual({ kind: 'reply', text: 'Thank you!' });
   expect(readDraft('{"kind":"none"}', n({ text: 'Ok thanks' }))).toEqual({ kind: 'none' });
   expect(readDraft('{"kind":"none"}', n()).kind).toBe('ask'); // a question to you
   expect(readDraft('{"kind":"none"}', n({ group: true })).kind).toBe('none');
@@ -46,6 +46,11 @@ it('reads the four kinds of answer', () => {
     kind: 'choose',
     options: [{ label: 'Haan, pakka!', text: 'Haan, pakka!' }, { label: 'Nahi, kal bahut kaam…', text: 'Nahi, kal bahut kaam hai mujhe yaar' }],
   });
+});
+
+it('never says yes for you', () => {
+  const yes = 'Yes, we are still on for Sunday!';
+  expect(readDraft(JSON.stringify({ kind: 'reply', text: yes }), n({ text: 'Still on for Sunday?' }))).toEqual({ kind: 'choose', options: [{ label: 'Yes, we are still on…', text: yes }] });
 });
 
 it('asks you instead of making something up', () => {

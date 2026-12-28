@@ -36,7 +36,7 @@ export const forgetStyle = () => localStorage.removeItem(STYLE);
 const talk = (n: Notice) => (n.said?.length ? n.said.map((m) => `${m.who || 'ME'}: ${m.text}`).join('\n') : `${n.who}: ${n.text}`).replace(/<\/?chat>/g, '');
 const voice = () => {
   const mine = style();
-  return mine.length ? `\nHow I write (copy the length, tone, spelling and emoji habits, not the content):\n${mine.map((s) => `- ${s.replace(/\s+/g, ' ')}`).join('\n')}` : '\nI write short, warm and plain, like a normal chat.';
+  return mine.length ? `\nHow I write (copy the length, tone and emoji habits, not the content or the language):\n${mine.map((s) => `- ${s.replace(/\s+/g, ' ')}`).join('\n')}` : '\nI write short, warm and plain, like a normal chat.';
 };
 const LANGUAGE = 'Use the language and the script of their last message.';
 
@@ -63,6 +63,7 @@ export function invented(text: string, known: string): boolean {
 }
 
 const clean = (s: unknown): string => (typeof s === 'string' ? s.trim().replace(/^["“”]+|["“”]+$/g, '').trim().slice(0, 1000) : '');
+const label = (s: string) => (s.length > 24 ? `${s.slice(0, 22).replace(/\s+\S*$/, '')}…` : s);
 const ASK: Draft = { kind: 'ask', question: 'What should I say?' };
 
 /** The AI's answer as a draft. Anything odd, or made up, becomes a question to you. */
@@ -75,15 +76,20 @@ export function readDraft(full: string, n: Notice): Draft {
   }
   const known = talk(n);
   const real = (text: string) => !!text && !invented(text, known);
+  const asks = /[?？؟]/.test(n.text);
   // A question is never nothing, except in a group: there it may be for someone else.
-  if (d.kind === 'none') return /[?？؟]/.test(n.text) && !n.group ? ASK : { kind: 'none' };
-  if (d.kind === 'reply' && real(clean(d.text))) return { kind: 'reply', text: clean(d.text) };
+  if (d.kind === 'none') return asks && !n.group ? ASK : { kind: 'none' };
+  if (d.kind === 'reply' && real(clean(d.text))) {
+    const text = clean(d.text);
+    // They asked something: a small AI then says yes for you. It becomes a pick, next to your own words.
+    return asks ? { kind: 'choose', options: [{ label: label(text), text }] } : { kind: 'reply', text };
+  }
   if (d.kind === 'choose' && Array.isArray(d.options)) {
     // A small AI leaves the label or the text out: one stands in for the other.
     const options = d.options
       .map((o) => (typeof o === 'string' ? { label: clean(o), text: clean(o) } : { label: clean(o?.label) || clean(o?.text), text: clean(o?.text) || clean(o?.label) }))
       .filter((o) => real(o.text))
-      .map((o) => ({ ...o, label: o.label.length > 24 ? `${o.label.slice(0, 22).replace(/\s+\S*$/, '')}…` : o.label }))
+      .map((o) => ({ ...o, label: label(o.label) }))
       .slice(0, 3);
     if (options.length > 1) return { kind: 'choose', options };
   }
