@@ -24,9 +24,10 @@ const share = (args) => log(adb(`shell "am start ${args}"`).trim().replace(/\n/g
 const ME = '-n com.ultron.phone/.MainActivity -a android.intent.action.SEND';
 const reads = async (n) => log(`page ${n}: ` + await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronshare|page').then((r) => r.page.length + ' ' + (r.page.match(/<title[^>]*>([^<]*)/) ?? [])[1], String)`));
 const tap = async (t, long) => { for (let i = 0; ; i++) { try { adb('shell uiautomator dump /sdcard/u.xml'); break; } catch (e) { if (i > 5) throw e; await wait(3); } } const x = adb('shell cat /sdcard/u.xml'); const m = [...x.matchAll(/<node [^>]*>/g)].map((m) => m[0]).find((n) => n.includes(`text="${t}"`) || n.includes(`content-desc="${t}"`)); const b = m?.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)?.slice(1).map(Number); if (!b) { log(`no ${t} on screen: ` + [...x.matchAll(/(?:text|content-desc)="([^"]+)"/g)].map((m) => m[1]).join(' / ').slice(0, 400)); return; } const c = `${(b[0] + b[2]) >> 1} ${(b[1] + b[3]) >> 1}`; adb(long ? `shell input swipe ${c} ${c} 900` : `shell input tap ${c}`); log('tapped ' + t); await wait(2); };
+const press = async (t) => { for (let i = 0; i < 12; i++) { try { adb('shell uiautomator dump /sdcard/u.xml'); if (adb('shell cat /sdcard/u.xml').includes(`text="${t}"`)) break; } catch {} await wait(3); } await tap(t); await wait(4); };
 const small = () => { adb('shell wm size reset'); adb('shell wm density reset'); };
 
-const say = async (n, t, s = 5) => {
+const say = async (n, t, s = 8) => {
   await ev(`(() => { const i = document.getElementById('ph-input'); Object.getOwnPropertyDescriptor(HTMLInputElement.prototype, 'value').set.call(i, ${JSON.stringify(t)}); i.dispatchEvent(new Event('input', { bubbles: true })); return new Promise((r) => setTimeout(() => { i.form.requestSubmit(); r('ok'); }, 200)); })()`);
   await wait(s); log(`## ${n} "${t}" => ` + String(await ev(`document.querySelector('.ph-say')?.innerText + ' || chips ' + (document.querySelector('.ph-confirm')?.innerText ?? '-')`)).replace(/\n+/g, ' / ')); shot(n);
 };
@@ -34,16 +35,16 @@ const msg = async (id, who, text) => { adb(`shell "am start -n com.example.chat/
 const back = async () => { adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(3); };
 const got = () => log('chat app got: ' + adb('logcat -d -s CHATGOT:I').split('\n').filter((l) => l.includes('to ')).join(' | '));
 try {
-  adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm size 1080x2340'); adb('shell wm density 420'); await wait(5);
+  adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm size 720x1560'); adb('shell wm density 280'); adb('shell settings put global hide_error_dialogs 1'); await wait(75);
   adb('install -r t/tmp-check/chat/o/chat.apk'); adb('shell pm grant com.example.chat android.permission.POST_NOTIFICATIONS');
   await msg(1, 'Ravi Kumar', 'Are you coming? I am at the gate'); await msg(2, 'Meera', 'Lunch tomorrow?'); await msg(3, 'VM-SIGNIN', 'Your login code is 482913');
   adb(`shell "cmd notification post -t 'City Power' bill 'Your bill for December is ready'"`);
   adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); await wait(2);
-  await say('1-first', 'Read my notifications', 6);
-  await tap('Allow notification access'); await wait(2); shot('2-allow'); await tap('Allow'); await wait(2); shot('2-allowed');
+  await say('1-first', 'Read my notifications', 10);
+  await tap('Allow notification access'); await wait(2); shot('2-allow'); await press('Allow'); await wait(2); shot('2-allowed');
   log('listeners: ' + adb('shell settings get secure enabled_notification_listeners').trim());
   if (!adb('shell settings get secure enabled_notification_listeners').includes('ultron')) { log('FALLBACK cmd allow'); adb('shell cmd notification allow_listener com.ultron.phone/com.ultron.phone.NoticeService'); }
-  await back(); await say('3-all', 'Read my notifications', 6); log('raw ' + await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronnotice|list').then(JSON.stringify)`));
+  await back(); await say('3-all', 'Read my notifications', 10); log('raw ' + await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronnotice|list').then(JSON.stringify)`));
   await say('4-ravi', 'Any messages from Ravi?'); await say('5-app', 'read my Chat messages');
   await say('6-reply', "Reply to Ravi that I'm on my way"); got();
   log(await click('Don')); await wait(4); shot('7-no'); got();
