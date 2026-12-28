@@ -1,0 +1,11 @@
+Row: 0 display_name=Ravi Kumar, data1=(650) 555-0102, data2=2 | Row: 1 display_name=Ravi Kumar, data1=+1 650 555 0102, data2=2 | Row: 2 display_name=Ravi Kumar, data1=555-0101, data2=1 | Row: 3 display_name=Ravi Shah, data1=5550103, data2=2 | Row: 4 display_name=Mom, data1=5550104, data2=2
+clicked
+## 1-first "Call Mom" => Thinking / Call Mom || chips -
+no Don’t allow on screen: Pixel Launcher isn't responding / Close app / Wait
+## 1-again "Call Mom" => Speaking / I need your contacts for that. You can allow them in Android’s settings for Ultron, or say the number instead. || chips -
+no Allow on screen: Pixel Launcher isn't responding / Close app / Wait
+Tap the core to talk
+
+I need your contacts for that. You can allow them in Android’s settings for Ultron, or say the number instead.
+missing: Don
+calls: CallsManager: mCalls: mCallAudioManager: All calls: Active dialing, or connecting calls: Ringing calls: Holding calls: Foreground call: null CallAudioModeStateMachine: History: 2026-12-28T06:24:39.148589 - Enter UNFOCUSED Pending Msg: Looper (CallAudioModeStateMachi
