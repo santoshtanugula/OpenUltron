@@ -1,0 +1,44 @@
+tapped Network &amp; internet
+page: Internet / AndroidWifi / Calls &amp; SMS / T-Mobile / SIMs / T-Mobile / Airplane mode / Hotspot &amp; tethering / Off / Data Saver
+airplane mode is 0
+clicked
+## s1-got: Someone sent you a task / You’ll say / and Ultron will do this: / Open Settings / Tap "Network & internet" / Switch "Airplane mode" on / Asks you first, every time / Nothing runs now. Is a caller telling you to do this? Don’t: hang up. Keep it only if you know who sent it. / No thanks / Keep it
+clicked
+## s2 "quiet plane" => Thinking / quiet plane || chips -
+bar: 2 of 3: Tap "Network & internet" > 3 of 3: Switch "Airplane mode" on > I can't find "Airplane mode", so I stopped at step 3 of 3. If the app has changed, teach me again.
+bar: 2 of 3: Tap "Network & internet" > 3 of 3: Switch "Airplane mode" on > I can't find "Airplane mode", so I stopped at step 3 of 3. If the app has changed, teach me again.
+airplane mode is 0
+## s2-end: Tap the core to talk / I can't find "Airplane mode", so I stopped at step 3 of 3. If the app has changed, teach me again. || ULTRON / Standalone / Tap the core to talk / I can't find "Airplane mode", so I stopped at step 3 of 3. If the app has changed, teach me again. / Message Ultron / Ultron 1.0.10 is here / You have 1.0.9. The download is 38 MB. / AI keys on older phones / Your settings, keys and memory stay. The first time, And
+airplane mode is 0
+## s3 "quiet plane" => Thinking / quiet plane || chips -
+bar: 1 of 3: Open Settings > 2 of 3: Tap "Network & internet" > I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again.
+Yes: bar not listed, tapping where it always is
+8 Window{728aa92 u0 com.ultron.phone/com.ultron.phone.MainActivity}:
+    mDisplayId=0 rootTaskId=9 mSession=Session{980cac7 6091:u0a10193} mClient=android.os.BinderProxy@398f81d
+    mOwnerUid=10193 showForAllUsers=false package=com.ultron.phone appop=NONE
+    mAttrs={(0,0)(fillxfill) sim={adjust=pan forwardNavigation} layoutInDisplayCutoutMode=always ty=BASE_APPLICATION wanim=0x10302fe
+      fl=KEEP_SCREEN_ON LAYOUT_IN_SCREEN LAYOUT_INSET_DECOR SPLIT_TOUCH HARDWARE_ACCELERATED DRAWS_SYSTEM_BAR_BACKGROUNDS
+      pfl=NO_MOVE_ANIMATION FORCE_DRAW_STATUS_BAR_BACKGROUND USE_BLAST APPEARANCE_CONTROLLED FIT_INSETS_CONTROLLED
+      bhv=DEFAULT
+      fitSides=}
+    Requested w=320 h=640 mLayoutSeq=122
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{482f0f5 u0 com.ultron.phone/.MainActivity t9}
+    mActivityRecord=ActivityRecord{482f0f5 u0 com.ultron.phone/.MainActivity t9}
+    drawnStat @@ 11 Window{268c575 u0 com.android.systemui.wallpapers.ImageWallpaper}:
+    mDisplayId=0 rootTaskId=1 mSession=Session{b4a571b 910:u0a10168} mClient=android.os.BinderProxy@49cf4ac
+    mOwnerUid=10168 showForAllUsers=true package=com.android.systemui appop=NONE
+    mAttrs={(0,0)(576x640) gr=TOP START CENTER layoutInDisplayCutoutMode=always ty=WALLPAPER fmt=RGBX_8888 wanim=0x103030e
+      fl=NOT_FOCUSABLE NOT_TOUCHABLE LAYOUT_IN_SCREEN LAYOUT_NO_LIMITS SCALED LAYOUT_INSET_DECOR
+      pfl=WANTS_OFFSET_NOTIFICATIONS SHOW_FOR_ALL_USERS USE_BLAST
+      bhv=DEFAULT}
+    Requested w=922 h=1024 mLayoutSeq=107
+    mIsImWindow=false mIsWallpaper=true mIsFloatingLayer=true
+    mBaseLayer=11000 mSubLayer=0    mToken=WallpaperWindowToken{93de24a token=android.os.Binder@415dbb5}
+    mViewVisibility=0x0 mHaveFrame=true mObscured=true
+    mGivenContentInsets=[0,0][0,0] mGivenVisibleInsets=[0,0][0,0]
+    mF
+Yes at bar 12,40,308,155
+bar: 1 of 3: Open Settings > 2 of 3: Tap "Network & internet" > I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again.
+airplane mode is 0
+## s3-end: Speaking / I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again. || ULTRON / Standalone / Speaking / I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again. / Message Ultron / Ultron 1.0.10 is here / You have 1.0.9. The download is 38 MB. / AI keys on older phones / Your settings, keys and memory stay. The first time, Android as
+bar: 1 of 3: Open Settings > 2 of 3: Tap "Network & internet" > 3 of 3: Switch "Airplane mode" on > I can't find "Airplane mode", so I stopped at step 3 of 3. If the app has changed, teach me again. > 1 of 3: Open Settings > 2 of 3: Tap "Network & internet" > I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again.
