@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: true
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: send, res: send11, api: 34, ref: c41658b5bd63fdd26e5a9db137361393bb88c9f6 }, { name: send, res: send11b, api: 35, ref: c41658b5bd63fdd26e5a9db137361393bb88c9f6 } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: send, res: send12, api: 34, ref: c41658b5bd63fdd26e5a9db137361393bb88c9f6 }, { name: send, res: send12b, api: 35, ref: c41658b5bd63fdd26e5a9db137361393bb88c9f6 } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
