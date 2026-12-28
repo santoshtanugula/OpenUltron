@@ -15,6 +15,8 @@ const attach = async () => {
   const page = (await (await fetch('http://127.0.0.1:9222/json')).json())[0];
   ws = new WebSocket(page.webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
   ws.onmessage = (m) => { const j = JSON.parse(m.data); open.get(j.id)?.(j); };
+  ws.onclose = () => { log('app went away'); for (const f of open.values()) f({ result: 'gone' }); };
+  await ev(`window.requestAnimationFrame = (f) => setTimeout(() => f(performance.now()), 700)`); // the test machine has no graphics chip
 };
 const ev = (expression) => new Promise((r) => { open.set(++id, (j) => r(j.result?.result?.value ?? JSON.stringify(j.result))); ws.send(JSON.stringify({ id, method: 'Runtime.evaluate', params: { expression, awaitPromise: true, returnByValue: true } })); });
 const click = (t) => ev(`(() => { const b = [...document.querySelectorAll('button')].find((b) => (b.innerText || b.ariaLabel || '').trim().startsWith(${JSON.stringify(t)})); b?.click(); return b ? 'clicked' : 'missing: ${t}'; })()`);
@@ -35,7 +37,7 @@ const msg = async (id, who, text) => { adb(`shell "am start -n com.example.chat/
 const back = async () => { adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(3); };
 const got = () => log('chat app got: ' + adb('logcat -d -s CHATGOT:I').split('\n').filter((l) => l.includes('to ')).join(' | '));
 try {
-  adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm size 720x1560'); adb('shell wm density 280'); adb('shell settings put global hide_error_dialogs 1'); await wait(75);
+  adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm size 720x1560'); adb('shell wm density 280'); await wait(75);
   let raw = 0;
   const contact = (who, nums) => { adb('shell content insert --uri content://com.android.contacts/raw_contacts --bind account_type:n: --bind account_name:n:'); raw++;
     adb(`shell "content insert --uri content://com.android.contacts/data --bind raw_contact_id:i:${raw} --bind mimetype:s:vnd.android.cursor.item/name --bind data1:s:'${who}'"`);
