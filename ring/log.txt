@@ -1,0 +1,61 @@
+clicked
+## 1-first "Ring me in 40 seconds to call the bank" => Thinking / Ring me in 40 seconds to call the bank || chips -
+tapped Allow
+says: Speaking / I’ll ring you at 3:40 PM to call the bank. || no call
+alarms: Alarm{81b49df type 0 origWhen 1798472434362 whenElapsed 185866 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 15:40:34.362 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{81b49df type 0 origWhen 1798472434362 whenElapsed 185866 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 15:40:34.362 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+## 2-cancel "cancel all my calls" => Tap the core to talk / OK, I won’t ring you at 3:40 PM. || chips -
+alarms: 
+## 3-set "ring me at 7 am every weekday" => Tap the core to talk / I’ll ring you at 7:00 AM every weekday. || chips -
+## 4-set "ring me at 9 pm to call mom" => Tap the core to talk / I’ll ring you at 9:00 PM to call mom. || chips -
+## 5-list "what are my calls" => Speaking / I’ll ring you at 9:00 PM to call mom, and at 7:00 AM every weekday. || chips -
+## 6-cancel "cancel all my calls" => Tap the core to talk / OK, I won’t ring you any more. || chips -
+alarms: 
+## 7-in-use "Call me in 25 seconds" => Tap the core to talk / I’ll ring you at 3:40 PM. || chips -
+rings
+front: topResumedActivity=ActivityRecord{139216713 u0 com.android.settings/.homepage.SettingsHomepageActivity t9}
+notes: 
+sound: 
+## 10-in-use "Call me in 25 seconds to check the oven" => Speaking / I’ll ring you at 3:41 PM to check the oven. || chips -
+rings
+says: Listening / Hello, sir. It’s 3:41 PM. You asked me to ring you to check the oven. || On a call / 0:11 / Hang up
+front: topResumedActivity=ActivityRecord{237132235 u0 com.ultron.phone/.MainActivity t8}
+clicked
+says: Tap the core to talk / Hello, sir. It’s 3:41 PM. You asked me to ring you to check the oven. || no call
+## 20-closed "ring me in 60 seconds to take the pills" => Speaking / I’ll ring you at 3:43 PM to take the pills. || chips -
+app went away
+12-28 15:42:11.520   667   819 I am_kill : [0,4430,com.ultron.phone,700,kill background,323276]
+app is closed
+screen Asleep
+rings
+screen Awake
+starts: 12-28 15:41:50.298   667  2095 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10216 (realCallingUid=10184) (BAL_ALLOW_NON_APP_VISIBLE_ ## 12-28 15:43:06.062   667   989 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10216 (realCallingUid=10184) (BAL_ALLOW_NON_APP_VISIBLE_ ## 12-28 15:43:06.841   667   692 I ActivityTaskManager: Displayed com.ultron.phone/.RingActivity for user 0: +773ms
+front: topResumedActivity=ActivityRecord{119418901 u0 com.ultron.phone/.RingActivity t11}
+sound:   AudioPlaybackConfiguration piid:263 deviceIds:[2] type:android.media.MediaPlayer u/pid:10184/1095 state:started attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:305 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}
+tapped Answer
+front: topResumedActivity=ActivityRecord{237132235 u0 com.ultron.phone/.MainActivity t8}
+says: Tap the core to talk / Good afternoon, sir || no call
+missing: Hang up
+says: Tap the core to talk / Good afternoon, sir || no call
+## 30-lock "ring me in 60 seconds to call the bank" => Speaking / I’ll ring you at 3:44 PM to call the bank. || chips -
+app went away
+12-28 15:42:11.520   667   819 I am_kill : [0,4430,com.ultron.phone,700,kill background,323276]
+12-28 15:43:49.354   667  2163 I am_kill : [0,5519,com.ultron.phone,700,kill background,325512]
+screen Asleep
+rings
+screen Awake
+starts: 12-28 15:41:50.298   667  2095 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10216 (realCallingUid=10184) (BAL_ALLOW_NON_APP_VISIBLE_ ## 12-28 15:43:06.062   667   989 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10216 (realCallingUid=10184) (BAL_ALLOW_NON_APP_VISIBLE_ ## 12-28 15:43:06.841   667   692 I ActivityTaskManager: Displayed com.ultron.phone/.RingActivity for user 0: +773ms ## 12-28 15:44:43.569   667  1853 I ActivityTaskManager: START u0 {flg=0x10000000 xflg=0x4 cmp=com.ultron.phone/.RingActivity (has extras)} with LAUNCH_SINGLE_INSTANCE from uid 10216 (realCallingUid=10184) (BAL_ALLOW_NON_APP_VISIBLE_
+front: topResumedActivity=ActivityRecord{139510834 u0 com.ultron.phone/.RingActivity t12}
+sound:   AudioPlaybackConfiguration piid:279 deviceIds:[2] type:android.media.MediaPlayer u/pid:10184/1095 state:started attr:AudioAttributes: usage=USAGE_NOTIFICATION content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:345 mutedState:none  FormatInfo{isSpatialized=false, channelMask=0x3, sampleRate=44100}
+tapped Answer
+front: topResumedActivity=ActivityRecord{139510834 u0 com.ultron.phone/.RingActivity t12}
+front: topResumedActivity=ActivityRecord{237132235 u0 com.ultron.phone/.MainActivity t8}
+says: Tap the core to talk / Good afternoon, sir || no call
+sound: 
+says: Tap the core to talk / Good afternoon, sir || no call
+## 40-lock "ring me in 40 seconds" => Speaking / I’ll ring you at 3:46 PM. || chips -
+screen Asleep
+rings
+tapped Decline
+front: 
+notes: 
+sound: 
