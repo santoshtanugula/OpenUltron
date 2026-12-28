@@ -1,0 +1,19 @@
+tapped Network &amp; internet
+page: Internet / AndroidWifi / SIMs / T-Mobile / Airplane mode / Hotspot &amp; tethering / Off / Data Saver / Off / VPN
+airplane mode is 0
+clicked
+## s1-got: Someone sent you a task / You’ll say / and Ultron will do this: / Open Settings / Tap "Network & internet" / Switch "Airplane mode" on / Asks you first, every time / Nothing runs now. Is a caller telling you to do this? Don’t: hang up. Keep it only if you know who sent it. / No thanks / Keep it
+clicked
+## s2 "quiet plane" => Thinking / quiet plane || chips -
+bar: 1 of 3: Open Settings > 2 of 3: Tap "Network & internet" > I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again.
+bar: 1 of 3: Open Settings > 2 of 3: Tap "Network & internet" > I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again.
+airplane mode is 0
+## s2-end: Tap the core to talk / I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again. || ULTRON / Standalone / Tap the core to talk / I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again. / Message Ultron / Ultron 1.0.10 is here / You have 1.0.9. The download is 38 MB. / AI keys on older phones / Your settings, keys and memory stay. The first time
+airplane mode is 0
+## s3 "quiet plane" => Thinking / quiet plane || chips -
+bar: I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again. > 1 of 3: Open Settings > 2 of 3: Tap "Network & internet"
+Yes at bar 12,40,308,104
+bar: 1 of 3: Open Settings > 2 of 3: Tap "Network & internet" > You pressed STOP, so I stopped.
+airplane mode is 0
+## s3-end: Tap the core to talk / You pressed STOP, so I stopped. || ULTRON / Standalone / Tap the core to talk / You pressed STOP, so I stopped. / Message Ultron / Ultron 1.0.10 is here / You have 1.0.9. The download is 38 MB. / AI keys on older phones / Your settings, keys and memory stay. The first time, Android asks you to allow installs from Ultron. / Install now / Later
+bar: 1 of 3: Open Settings > 2 of 3: Tap "Network & internet" > I can't find "Network & internet", so I stopped at step 2 of 3. If the app has changed, teach me again. > 1 of 3: Open Settings > 2 of 3: Tap "Network & internet" > You pressed STOP, so I stopped.
