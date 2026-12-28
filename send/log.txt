@@ -1,0 +1,58 @@
+Display is at undefined
+Display is at undefined
+Display is at 72,595,136,623
+Display is at 72,442,136,470
+Display size and text is at undefined
+Display size and text is at 24,627,207,640
+Display size and text is at 24,471,207,499
+Bold text is at undefined
+Bold text is at undefined
+Bold text is at 24,514,103,542
+bold text is 300
+path ["flick","flick","flick",[104,456],"flick","flick",[115,485],"flick","flick",[63,528]]
+bold text is 0
+clicked
+## 1-teach "Let me teach you to make the words bold" => Thinking / Let me teach you to make the words bold || chips -
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Settings > 1. Open Settings. Go ahead.
+bar: I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 2. Tap "Sound & vibration" > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 3. Tap "Phone ringtone" > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 4. Tap "Natural Elements"
+Done: no bar
+bold text is 0
+{"lessons":[]}
+missing: Pilot
+missing: Send
+## 5-send: Thinking / Let me teach you to make the words bold || ULTRON / Standalone / Thinking / Let me teach you to make the words bold / Message Ultron
+missing: Choose
+no Chat with Mom on screen: Natural Elements / Navigate up / SAVE / Select a ringtone / 12 Sounds / Awakening / Busy Bee / Cloud Drift / Dewdrop
+message: 
+app went away
+12-28 14:59:15.327   547   561 I am_kill : [0,6415,com.ultron.phone,100,stop com.ultron.phone due to from pid 7056]
+bold text is 0
+no Open in Ultron on screen: Chrome notifications make things easier / You’ll be able to easily manage media controls, Incognito sessions, downloads and more / No thanks / Continue
+not running yet
+not running yet
+not running yet
+not running yet
+not running yet
+missing: Later
+## 9-got: Tap the core to talk / Good afternoon, sir || ULTRON / Standalone / Tap the core to talk / Good afternoon, sir / Message Ultron
+missing: Keep it
+## 10-kept: Tap the core to talk / Good afternoon, sir || ULTRON / Standalone / Tap the core to talk / Good afternoon, sir / Message Ultron
+## 11-do "make the words bold" => Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+bar: 1. Open Settings. Go ahead. > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 2. Tap "Sound & vibration" > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 3. Tap "Phone ringtone" > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 4. Tap "Natural Elements" > Pilot was switched off.
+Yes: no bar
+bar: 3. Tap "Phone ringtone" > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 4. Tap "Natural Elements" > Pilot was switched off.
+bold text is 0
+## 14-back: Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || ULTRON / Standalone / Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. / Message Ultron / How should I think? / Pick one. Each has a free way, and you can add the others later. / Link my PC / Already use Ultron there? Scan its code. 
+## 15-again "make the words bold" => Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+bar: I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 4. Tap "Natural Elements" > Pilot was switched off.
+## 16-no "make the words bold" => Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+bar: I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 4. Tap "Natural Elements" > Pilot was switched off.
+bold text is 0
+## 17-scam: Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || ULTRON / Standalone / Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. / Message Ultron / How should I think? / Pick one. Each has a free way, and you can add the others later. / Link my PC / Already use Ultron there? Scan its code. 
+missing: OK
+## 18-remote: Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || ULTRON / Standalone / Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. / Message Ultron / How should I think? / Pick one. Each has a free way, and you can add the others later. / Link my PC / Already use Ultron there? Scan its code. 
+missing: OK
+STOPPED TypeError: Cannot read properties of undefined (reading 'slice')
+    at file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:82:19
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Settings > 1. Open Settings. Go ahead. > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 2. Tap "Sound & vibration" > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 3. Tap "Phone ringtone" > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 4. Tap "Natural Elements" > Pilot was switched off.
