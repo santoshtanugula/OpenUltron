@@ -57,7 +57,7 @@ object Handed {
                 // You see the title and Ultron looks for the label, so they have to say the same.
                 title.takeIf { label.startsWith(it) } ?: "", clean(r[7]), given = true, own = r[0] == "type" && r[8] == "1")
         }
-        if (name.isEmpty() || steps.isEmpty() || steps.size > Lessons.STEPS || steps.any { !Lessons.findable(it) || (it.cmd == "press" && it.text !in setOf("back", "enter")) }) no("This link is damaged. Ask for it again.")
+        if (name.isEmpty() || steps.isEmpty() || steps.size > Lessons.STEPS || steps.any { (it.cmd == "click" && !Lessons.findable(it)) || (it.cmd == "press" && it.text !in setOf("back", "enter")) }) no("This link is damaged. Ask for it again.")
         steps.forEach { a -> refused(a, apps[a.pkg] ?: "")?.let(::no) }
         return Task(name, steps) to apps
     }
@@ -84,7 +84,7 @@ object Handed {
     private val TRAP = Regex(
         """accessibility|unknown (apps|sources)|install unknown|developer options|build number|usb debugging|wireless debugging|oem unlock|device admin|""" +
             """play protect|harmful apps|(draw|display|appear) (over|on top)|over other apps|notification access|call forwarding|forward calls|""" +
-            """linked? (a )?devices?|link with phone number|screen lock|fingerprint|face unlock|two.?(step|factor)|security key|recovery|\bvpn\b|proxy|private dns|""" +
+            """link(ed)? (a )?devices?|link with phone number|screen lock|fingerprint|face unlock|two.?(step|factor)|security key|recovery|\bvpn\b|proxy|private dns|""" +
             """certificate|factory reset|erase all|share screen|screen shar|remote control|find my device|sim lock""",
         RegexOption.IGNORE_CASE,
     )
