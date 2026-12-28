@@ -55,6 +55,8 @@ it('lists and cancels', async () => {
   expect(parseRing('stop ringing me')).toEqual({ do: 'drop', time: '' });
   expect(parseRing('don’t call me any more')).toEqual({ do: 'drop', time: '' });
   expect(parseRing('cancel my call at 7')).toEqual({ do: 'drop', time: '7' });
+  for (const all of ['cancel all my calls', 'cancel all calls', 'delete all of my calls', 'cancel the daily call']) expect(parseRing(all)).toEqual({ do: 'drop', time: '' });
+  expect(parseRing('cancel my call with the bank')).toBeNull();
   const at = (h: number) => new Date(2030, 0, 1, h, 0).getTime();
   phone.rings = [{ id: 1, at: at(7), days: 127, about: '' }, { id: 2, at: at(21), days: 127, about: 'to lock my door' }];
   expect(await runRing({ do: 'list' })).toBe('I’ll ring you at 7:00 AM every day, and at 9:00 PM every day to lock your door.');

@@ -28,7 +28,7 @@ const mask = (s = ''): number => {
 export function parseRing(said: string, now = new Date()): RingAsk | null {
   const text = said.trim().replace(FILLER, '').replace(/\s+/g, ' ');
   if (/^(?:when (?:will|do) you (?:ring|call|phone) me|(?:show|list|what are) (?:my |the )?(?:ultron )?calls(?: from you)?)$/i.test(text)) return { do: 'list' };
-  const off = text.match(new RegExp(`^(?:(?:stop|don['’]t) (?:ring|call|phon)(?:ing|e)? me|(?:cancel|delete) (?:my|the|your)(?: morning| daily)? calls?)(?: (?:any ?more|again))?(?: at ${CLOCK})?$`, 'i'));
+  const off = text.match(new RegExp(`^(?:(?:stop|don['’]t) (?:ring|call|phon)(?:ing|e)? me|(?:cancel|delete) (?:all )?(?:(?:of )?(?:my|the|your|these|those) )?(?:planned |morning |daily )?calls?)(?: (?:any ?more|again))?(?: at ${CLOCK})?$`, 'i'));
   if (off) return { do: 'drop', time: off[1]?.trim() ?? '' };
   const about = String.raw`(?: (?:and )?((?:to|about|for|so) .{2,90}))?`;
   let m = text.match(new RegExp(`^${ME}(?: (?:again|back))? in ${SPAN}${about}$`, 'i'));
