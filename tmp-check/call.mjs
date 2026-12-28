@@ -15,7 +15,7 @@ const attach = async () => {
   const page = (await (await fetch('http://127.0.0.1:9222/json')).json())[0];
   ws = new WebSocket(page.webSocketDebuggerUrl); await new Promise((r) => (ws.onopen = r));
   ws.onmessage = (m) => { const j = JSON.parse(m.data); open.get(j.id)?.(j); };
-  ws.onclose = () => { log('app went away'); for (const f of open.values()) f({ result: 'gone' }); };
+  ws.onclose = () => { log('app went away'); try { log(adb('logcat -d -b crash -t 60') + adb('logcat -d -b events -t 4000').split('\n').filter((l) => /ultron/.test(l) && /am_(kill|proc_died|crash|anr|low)/.test(l)).join('\n')); } catch {} logcat(); for (const f of open.values()) f({ result: 'gone' }); };
   await ev(`window.requestAnimationFrame = (f) => setTimeout(() => f(performance.now()), 700)`); // the test machine has no graphics chip
 };
 const ev = (expression) => new Promise((r) => { open.set(++id, (j) => r(j.result?.result?.value ?? JSON.stringify(j.result))); ws.send(JSON.stringify({ id, method: 'Runtime.evaluate', params: { expression, awaitPromise: true, returnByValue: true } })); });
@@ -25,7 +25,7 @@ const look = async (n) => { log(`## ${n}: ${(await card()).replace(/\n+/g, ' / '
 const share = (args) => log(adb(`shell "am start ${args}"`).trim().replace(/\n/g, ' | '));
 const ME = '-n com.ultron.phone/.MainActivity -a android.intent.action.SEND';
 const reads = async (n) => log(`page ${n}: ` + await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronshare|page').then((r) => r.page.length + ' ' + (r.page.match(/<title[^>]*>([^<]*)/) ?? [])[1], String)`));
-const tap = async (t, long) => { for (let i = 0; ; i++) { try { adb('shell uiautomator dump /sdcard/u.xml'); break; } catch (e) { if (i > 5) throw e; await wait(3); } } const x = adb('shell cat /sdcard/u.xml'); const m = [...x.matchAll(/<node [^>]*>/g)].map((m) => m[0]).find((n) => n.includes(`text="${t}"`) || n.includes(`content-desc="${t}"`)); const b = m?.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)?.slice(1).map(Number); if (!b) { log(`no ${t} on screen: ` + [...x.matchAll(/(?:text|content-desc)="([^"]+)"/g)].map((m) => m[1]).join(' / ').slice(0, 400)); return; } const c = `${(b[0] + b[2]) >> 1} ${(b[1] + b[3]) >> 1}`; adb(long ? `shell input swipe ${c} ${c} 900` : `shell input tap ${c}`); log('tapped ' + t); await wait(2); };
+const tap = async (t, long) => { for (let i = 0; ; i++) { try { adb('shell uiautomator dump /sdcard/u.xml'); adb('shell ls /sdcard/u.xml'); break; } catch (e) { if (i > 5) throw e; await wait(3); } } const x = adb('shell cat /sdcard/u.xml'); const m = [...x.matchAll(/<node [^>]*>/g)].map((m) => m[0]).find((n) => n.includes(`text="${t}"`) || n.includes(`content-desc="${t}"`)); const b = m?.match(/bounds="\[(\d+),(\d+)\]\[(\d+),(\d+)\]"/)?.slice(1).map(Number); if (!b) { log(`no ${t} on screen: ` + [...x.matchAll(/(?:text|content-desc)="([^"]+)"/g)].map((m) => m[1]).join(' / ').slice(0, 400)); return; } const c = `${(b[0] + b[2]) >> 1} ${(b[1] + b[3]) >> 1}`; adb(long ? `shell input swipe ${c} ${c} 900` : `shell input tap ${c}`); log('tapped ' + t); await wait(2); };
 const press = async (t) => { for (let i = 0; i < 12; i++) { try { adb('shell uiautomator dump /sdcard/u.xml'); if (adb('shell cat /sdcard/u.xml').includes(`text="${t}"`)) break; } catch {} await wait(3); } await tap(t); await wait(4); };
 const small = () => { adb('shell wm size reset'); adb('shell wm density reset'); };
 
@@ -46,7 +46,7 @@ try {
   log(adb('shell content query --uri content://com.android.contacts/data/phones --projection display_name:data1:data2').trim().replace(/\n/g, ' | '));
   const calls = () => log('calls: ' + (adb('shell dumpsys telecom').match(/CallsManager[\s\S]{0,40}mCalls:[\s\S]{0,300}/)?.[0] ?? '').replace(/\s+/g, ' '));
   const front = () => log('front: ' + (adb('shell dumpsys activity activities').match(/topResumedActivity=.*/)?.[0] ?? ''));
-  const home = async () => { adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(4); };
+  const home = async () => { adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(4); if (ws && ws.readyState !== 1) { await wait(20); await attach(); log(await click('Later')); await wait(2); } };
   await home(); await wait(22); await attach(); log(await click('Later')); await wait(2);
   await say('1-first', 'Call Mom', 5); await press('Don’t allow'); await wait(3); await say('1-again', 'Call Mom', 5); await press('Allow'); await wait(4); log(String(await ev(`document.querySelector('.ph-say')?.innerText`))); shot('2-mom');
   log(await click('Don')); await wait(3); calls();
