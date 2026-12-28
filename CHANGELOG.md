@@ -26,6 +26,9 @@ headlines, without an AI key or a PC. It can also be a step in a routine.
 from Ravi?", and answer with "reply to Ravi that I'm on my way". Ultron asks before it sends.
 No AI sees them; login codes, bank and password apps are left out.
 
+**Call by name (Android).** "Call Mom" or "call Ravi at work": Ultron asks, and calls after
+your yes. "Text Ravi that I'm late" opens the text for you to send. Contacts stay on the phone.
+
 **Teach Ultron a task (Android).** Say "let me teach you to ...", do it once in any app,
 and Ultron repeats the same steps whenever you ask, without an AI. It stops when a button
 isn't there any more, asks before sending, buying or deleting, and never learns passwords.

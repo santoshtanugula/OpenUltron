@@ -179,7 +179,8 @@ These work at once, even without an AI key:
 | Use the phone | "Turn on the flashlight", "What's my battery?" |
 | Hear your notifications | "Read my notifications", "Any messages from Ravi?" |
 | Answer a message | "Reply to Ravi that I'm on my way". Ultron asks before it sends |
-| Call someone | "Call" and the number. You press the call button yourself |
+| Call someone | "Call Mom", "Call Ravi at work". Ultron asks before it calls |
+| Text someone | "Text Ravi that I'm late". It opens in your messages app, and you press send |
 
 With an AI, you can also ask:
 
@@ -243,6 +244,7 @@ Ultron never learns passwords, codes or card numbers.
 - Web searches go to DuckDuckGo or Wikipedia, news to Google News, and your city to Open-Meteo.
 - Pilot sends the words on your screen to your AI. Card numbers and one-time codes are hidden first.
 - Your notifications are read by the phone itself, only when you ask. No AI sees them and nothing is stored.
+- Your contacts are searched on the phone when you name someone. They are not sent to an AI.
 - Speech is turned into text by your phone's own speech service.
 - Your keys are stored encrypted on the phone and go only to their own AI service.
 

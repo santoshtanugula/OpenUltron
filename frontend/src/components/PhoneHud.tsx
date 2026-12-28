@@ -71,7 +71,7 @@ export function PhoneHud(p: {
   vision: boolean;
   pilot: boolean;
   pilotCard: 'old' | 'off' | 'ready' | null; // the pop-up at every switch-on
-  confirm: boolean; // a reply waits for your yes
+  confirm: [yes: string, no: string] | null; // a reply or a call waits for your yes
   onPilot: () => void;
   onPilotCard: (next: 'close' | 'start' | 'coffee') => void;
   draft: string;
@@ -155,8 +155,8 @@ export function PhoneHud(p: {
 
       {p.confirm && !p.vision && (
         <div className="ph-confirm">
-          <button className="on" onClick={() => p.onAsk('Send it')}>Send it</button>
-          <button onClick={() => p.onAsk('Don’t send')}>Don’t send</button>
+          <button className="on" onClick={() => p.onAsk(p.confirm![0])}>{p.confirm[0]}</button>
+          <button onClick={() => p.onAsk(p.confirm![1])}>{p.confirm[1]}</button>
         </div>
       )}
 

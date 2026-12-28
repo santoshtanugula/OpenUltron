@@ -26,7 +26,9 @@ import { Tip } from '../components/Tip';
 import { answer, cloudNames, errorText, forgetPcKeys, gemmaState, openKeyPage, pcKeys, routes as phoneRoutes, saveQr, warmGemma, why } from '../lib/brain';
 import { hydrateVault } from '../lib/vault';
 import { parseCommand, runCommand } from '../lib/commands';
-import { dropReply, noticeCommand, replyWaits } from '../lib/notices';
+import { asking, decide, dropQuestion } from '../lib/confirm';
+import { noticeCommand } from '../lib/notices';
+import { peopleCommand } from '../lib/people';
 import { routineCommand } from '../lib/routines';
 import { fly, pilotState, whenPilotReady } from '../lib/pilot';
 import { lessons, parseTask, runTask } from '../lib/teach';
@@ -1046,8 +1048,9 @@ export function UltronPage() {
         abortRef.current = null;
         return go('idle');
       }
-      // Your notifications; also the yes or no to a reply, so before anything else.
-      const noticed = onPhone() && !visionRef.current ? await noticeCommand(text, isSynced()) : null;
+      // The yes or no to a reply or a call comes before anything else. Then your notifications and the people you call.
+      const mine = onPhone() && !visionRef.current;
+      const noticed = mine ? ((await decide(text)) ?? (await noticeCommand(text, isSynced())) ?? (await peopleCommand(text, isSynced()))) : null;
       // A task you taught comes first: its name may read like a command ("open YouTube and…").
       const known = onPhone() && !noticed ? await lessons() : [];
       const task = onPhone() && !noticed ? parseTask(text, known.map((l) => l.name)) : null;
@@ -1414,7 +1417,7 @@ export function UltronPage() {
       }
       // "stop" / "wait" just silences Ultron (already done above); no reply.
       if (STOP_WORDS.test(said)) {
-        dropReply();
+        dropQuestion();
         return resume();
       }
       const ignore = (why: string) => {
@@ -1870,7 +1873,7 @@ export function UltronPage() {
           vision={vision}
           pilot={flying}
           pilotCard={pilotCard}
-          confirm={replyWaits() && phase !== 'thinking'}
+          confirm={phase === 'thinking' ? null : asking()}
           onPilot={tapPilot}
           onPilotCard={(next) => {
             setPilotCard(null);

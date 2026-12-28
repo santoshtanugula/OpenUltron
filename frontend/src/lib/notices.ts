@@ -3,13 +3,11 @@
  * the words stay between this phone and its voice (NoticePlugin.kt). A reply goes out only after your yes.
  */
 import { invoke } from '@tauri-apps/api/core';
+import { askFirst, END, plain, START } from './confirm';
 
 type Notice = { key: string; app: string; who: string; text: string; code: boolean; chat: boolean; canReply: boolean };
 type Ask = { do: 'read'; chats: boolean; from: string } | { do: 'reply'; to: string; text: string };
 
-// Not \W: that also strips Hindi letters.
-const START = /^[^\p{L}\p{M}\p{N}]*(?:(?:hey|ok|okay)\s+)?(?:ultron[\s,.!]+)?(?:(?:please|can you|could you)\s+)*/iu;
-const END = /(?:[\s,]+(?:please|ultron|sir))*[\s.!?।]*$/iu;
 const WHAT = '(?:text )?(notifications?|messages?|texts)'; // not "text": "read the text" is for the camera
 const FROM = '(?: (?:from|on|in) (?:my )?(.{2,40}?))?';
 const READ: [RegExp, (m: RegExpMatchArray) => [string, string | undefined]][] = [
@@ -42,7 +40,6 @@ export function noticeAsk(said: string, linked = false): Ask | null {
 }
 
 const MOST = 5;
-const plain = (s: string) => s.toLowerCase().normalize('NFC').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim();
 /** Of that app or person: "ravi" is "Ravi Kumar", not "Travis". */
 const isOf = (n: Notice, name: string) => [n.app, n.who].some((x) => ` ${plain(x)} `.includes(` ${plain(name)} `));
 const short = (s: string, most: number) => (s.length > most ? `${s.slice(0, most).replace(/\s+\S*$/, '')}…` : s);
@@ -67,15 +64,6 @@ export function readOut(all: Notice[], ask: { chats: boolean; from: string }): s
 }
 
 const OFF = 'Allow Ultron on the page I opened, then ask me again. Android calls it notification access. I read them only when you ask, and no AI sees them.';
-const WAIT = 60_000;
-const YES = /^(?:yes|yeah|yep|sure|ok|okay|send|send it|yes send it|go ahead|हाँ|हां|भेजो|haan|sim|sí)$/;
-const NO = /^(?:no|nope|cancel|stop|don t(?: send(?: it)?)?|do not send(?: it)?|नहीं|नही|nahi|nahin|não)$/;
-/** The reply that waits for your yes. */
-let waiting: { key: string; to: string; text: string; until: number } | null = null;
-export const replyWaits = (): boolean => !!waiting;
-/** "Stop" and "cancel" silence Ultron before anything else hears them: they are a no as well. */
-export const dropReply = (): void => void (waiting = null);
-
 async function notices(): Promise<Notice[] | string> {
   for (let i = 0; ; i++) {
     const got = await invoke<{ state: string; items: Notice[] }>('plugin:ultronnotice|list');
@@ -91,25 +79,8 @@ async function notices(): Promise<Notice[] | string> {
   }
 }
 
-/** Your yes or no to a reply, or null when none waits. Anything else you say drops it. */
-async function decide(said: string): Promise<string | null> {
-  const r = waiting;
-  waiting = null;
-  if (!r) return null;
-  const word = plain(said.replace(START, '').replace(END, ''));
-  if (NO.test(word)) return 'Not sent.';
-  if (!YES.test(word)) return null;
-  if (Date.now() > r.until) return 'That was a while ago, so I didn’t send it. Tell me the reply again.';
-  return invoke('plugin:ultronnotice|reply', { key: r.key, text: r.text }).then(
-    () => `Sent to ${r.to}.`,
-    () => `I couldn't send it: the message from ${r.to} is no longer in your notifications.`,
-  );
-}
-
 /** Does it: what Ultron says, or null when it was about something else. */
 export async function noticeCommand(said: string, linked = false): Promise<string | null> {
-  const decided = await decide(said);
-  if (decided) return decided;
   const ask = noticeAsk(said, linked);
   if (!ask) return null;
   const got = await notices().catch(() => null);
@@ -120,6 +91,15 @@ export async function noticeCommand(said: string, linked = false): Promise<strin
   const people = [...new Set(from.map((n) => n.who))];
   if (people.length > 1) return `Which one: ${people.slice(0, 4).join(', or ')}? Say the reply again with the full name.`;
   const n = from[0];
-  waiting = { key: n.key, to: n.who, text: ask.text, until: Date.now() + WAIT };
+  askFirst({
+    yes: 'Send it',
+    no: 'Don’t send',
+    stopped: 'Not sent.',
+    go: () =>
+      invoke('plugin:ultronnotice|reply', { key: n.key, text: ask.text }).then(
+        () => `Sent to ${n.who}.`,
+        () => `I couldn't send it: the message from ${n.who} is no longer in your notifications.`,
+      ),
+  });
   return `To ${n.who}${n.app ? ` on ${n.app}` : ''}: “${ask.text}” Shall I send it?`;
 }

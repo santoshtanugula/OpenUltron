@@ -59,6 +59,17 @@ fn notice<R: Runtime>() -> TauriPlugin<R> {
         .build()
 }
 
+/// Calls and texts by name: your contacts stay on the phone.
+fn people<R: Runtime>() -> TauriPlugin<R> {
+    Builder::new("ultronpeople")
+        .setup(|_app, _api| {
+            #[cfg(target_os = "android")]
+            _api.register_android_plugin("com.ultron.phone", "PeoplePlugin")?;
+            Ok(())
+        })
+        .build()
+}
+
 /// Ultron's own updates: download a new version from this project's releases, open Android's installer.
 fn update<R: Runtime>() -> TauriPlugin<R> {
     Builder::new("ultronupdate")
@@ -78,6 +89,7 @@ pub fn run() {
         .plugin(pilot())
         .plugin(command())
         .plugin(notice())
+        .plugin(people())
         .plugin(update())
         .run(tauri::generate_context!())
         .expect("error while running Ultron");

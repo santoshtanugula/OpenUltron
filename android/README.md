@@ -79,6 +79,14 @@ Netflix". Later, "movie time" does all three. No AI key, internet or new permiss
 - A reply goes out only after "yes" or a tap on **Send it**, through the message's own Reply button. The question expires after a minute, and saying anything else drops it.
 - Login codes are not read aloud. Bank and password apps are left out, as with Pilot.
 
+## Call and text by name
+
+*"Call Mom"*, *"Call Ravi at work"* and *"Text Ravi that I'm late"* work without an AI (`PeoplePlugin.kt`, `frontend/src/lib/people.ts`).
+
+- Android asks for your contacts the first time you name someone. They are searched on the phone and not sent anywhere.
+- Ultron repeats the name and calls only after "yes" or a tap on **Call**. If you don't allow calls, your dialer opens with the number instead.
+- If two people fit, it asks which one. A text opens in your messages app: you press send.
+
 ## Without your PC
 
 The phone looks things up itself, with any AI, Gemma too: "weather in Pune", "what's in the news", "search for …",
