@@ -1,0 +1,19 @@
+tapped Network &amp; internet
+page: Internet / AndroidWifi / SIMs / T-Mobile / Airplane mode / Hotspot &amp; tethering / Off / Data Saver / Off / VPN
+airplane mode is 0
+clicked
+## s1-got: Someone sent you a task / You’ll say / and Ultron will do this: / Open Settings / Tap "Network & internet" / Switch "Airplane mode" on / Asks you first, every time / Nothing runs now. Is a caller telling you to do this? Don’t: hang up. Keep it only if you know who sent it. / No thanks / Keep it
+clicked
+## s2 "quiet plane" => Thinking / quiet plane || chips -
+bar: 2 of 3: Tap "Network & internet" > 3 of 3: Switch "Airplane mode" on > I can't find "Airplane mode", so I stopped at step 3 of 3. If the app has changed, teach me again.
+bar: 2 of 3: Tap "Network & internet" > 3 of 3: Switch "Airplane mode" on > I can't find "Airplane mode", so I stopped at step 3 of 3. If the app has changed, teach me again.
+airplane mode is 0
+## s2-end: Tap the core to talk / I can't find "Airplane mode", so I stopped at step 3 of 3. If the app has changed, teach me again. || ULTRON / Standalone / Tap the core to talk / I can't find "Airplane mode", so I stopped at step 3 of 3. If the app has changed, teach me again. / Message Ultron / Ultron 1.0.10 is here / You have 1.0.9. The download is 38 MB. / AI keys on older phones / Your settings, keys and memory stay. The first time, And
+app went away
+--------- beginning of crash
+12-28 20:26:00.231  1152  1152 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 20:26:00.231  1152  1152 E AndroidRuntime: Process: com.android.phone, PID: 1152
+12-28 20:26:00.231  1152  1152 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+
+airplane mode is 0
+script stopped
