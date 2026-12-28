@@ -32,6 +32,7 @@ class RingActivity : Activity() {
         else @Suppress("DEPRECATION") window.addFlags(WindowManager.LayoutParams.FLAG_SHOW_WHEN_LOCKED or WindowManager.LayoutParams.FLAG_TURN_SCREEN_ON)
         window.addFlags(WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON)
         window.decorView.setBackgroundColor(0xFF050102.toInt())
+        @Suppress("DEPRECATION") window.run { statusBarColor = 0xFF050102.toInt(); navigationBarColor = 0xFF050102.toInt() }
         setContentView(R.layout.activity_ring)
         findViewById<View>(R.id.ring_answer).setOnClickListener { answer() }
         findViewById<View>(R.id.ring_decline).setOnClickListener { rings.quiet(); finish() }
