@@ -1,10 +1,11 @@
 import { onBackButtonPress } from '@tauri-apps/api/app';
 import '@fontsource-variable/geist';
 import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
-import { ArrowUp, Camera, Crosshair, GraduationCap, MessageSquareText, Mic, Orbit, PersonStanding, Play, Settings2, Square, Trash2, X } from 'lucide-react';
+import { ArrowUp, Camera, Crosshair, GraduationCap, MessageSquareText, Mic, Orbit, PersonStanding, Play, Send, Settings2, Square, Trash2, X } from 'lucide-react';
 import { openKeyPage } from '../lib/brain';
 import { allowPilot } from '../lib/pilot';
 import { lessons, unlearn, type Lesson } from '../lib/teach';
+import { SendTask } from './PhoneTask';
 
 /**
  * The phone's face: one living core, one line of large text, one glass dock in thumb
@@ -38,22 +39,25 @@ const TEACH = 'Let me teach you to ';
 /** What you taught Ultron, with every step it will do. Nothing to show: nothing on the screen. */
 function Lessons({ onRun }: { onRun: (name: string) => void }) {
   const [list, setList] = useState<Lesson[]>([]);
+  const [send, setSend] = useState<Lesson | null>(null);
   const load = () => void lessons().then(setList);
   useEffect(load, []);
   if (!list.length) return null;
   return (
     <div className="ph-lessons">
-      <h3>Tasks you taught me</h3>
+      <h3>{list.some((l) => l.given) ? 'Your tasks' : 'Tasks you taught me'}</h3>
       {list.map((l) => (
         <details key={l.name}>
           <summary>{l.name}</summary>
           <ol>{l.steps.map((s, i) => <li key={i}>{s}</li>)}</ol>
           <div className="ph-give">
             <button onClick={() => onRun(l.name)}><Play size={16} aria-hidden /> Do it</button>
+            <button onClick={() => setSend(l)}><Send size={16} aria-hidden /> Send</button>
             <button onClick={() => window.confirm(`Forget “${l.name}”?`) && void unlearn(l.name).then(load)}><Trash2 size={16} aria-hidden /> Forget</button>
           </div>
         </details>
       ))}
+      {send && <SendTask task={send} onClose={() => setSend(null)} />}
     </div>
   );
 }

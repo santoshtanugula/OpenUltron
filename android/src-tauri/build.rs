@@ -30,7 +30,7 @@ fn main() {
                     "vaultset",
                 ]),
             )
-            .plugin("ultronpilot", plugin(&["state", "allow", "fly", "halt", "learn", "replay", "lessons", "unlearn"]))
+            .plugin("ultronpilot", plugin(&["state", "allow", "fly", "halt", "learn", "replay", "lessons", "unlearn", "send", "handed", "keep"]))
             .plugin("ultroncommand", plugin(&["run", "lookup"]))
             .plugin("ultronupdate", plugin(&["state", "get", "install"])),
     )

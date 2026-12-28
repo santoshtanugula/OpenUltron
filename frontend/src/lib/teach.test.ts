@@ -10,7 +10,7 @@ vi.mock('@tauri-apps/api/core', () => ({
   },
 }));
 
-import { parseTask, runTask } from './teach';
+import { handed, keepTask, parseTask, runTask, sendTask } from './teach';
 
 const known = ['send my report', 'open youtube and play lonely'];
 
@@ -32,7 +32,7 @@ it('lists and forgets', async () => {
   expect(parseTask('forget how to send my report', known)).toEqual({ do: 'unlearn', name: 'send my report' });
   const signal = new AbortController().signal;
   expect(await runTask({ do: 'list' }, [], signal)).toMatch(/Nothing yet/);
-  expect(await runTask({ do: 'list' }, [{ name: 'send my report', steps: [] }], signal)).toBe('You taught me: send my report.');
+  expect(await runTask({ do: 'list' }, [{ name: 'send my report', steps: [], given: false, types: [] }], signal)).toBe('You taught me: send my report.');
 });
 
 it('hands the task to the phone, and STOP too', async () => {
@@ -44,4 +44,22 @@ it('hands the task to the phone, and STOP too', async () => {
   expect(native.calls).toEqual([['plugin:ultronpilot|replay', { name: 'send my report' }], ['plugin:ultronpilot|halt', undefined]]);
   native.fail = 'off';
   expect(await runTask({ do: 'replay', name: 'x' }, [], new AbortController().signal)).toContain('switched off');
+});
+
+it('sends, takes and keeps a task as a link', async () => {
+  native.fail = '';
+  expect(await handed()).toBeNull(); // no link opened Ultron
+  expect(await sendTask('send my report', [2])).toBe('');
+  expect(await keepTask('Old songs', ['ghazals'])).toBe('');
+  expect(native.calls.slice(-3)).toEqual([
+    ['plugin:ultronpilot|handed', undefined],
+    ['plugin:ultronpilot|send', { name: 'send my report', own: [2] }],
+    ['plugin:ultronpilot|keep', { name: 'Old songs', texts: ['ghazals'] }],
+  ]);
+  native.fail = 'This task types a password, so it can’t be sent.';
+  expect(await sendTask('x', [])).toBe(native.fail);
+  native.fail = 'old';
+  expect(await sendTask('x', [])).toContain('didn’t work');
+  expect(await handed()).toBeNull();
+  native.fail = '';
 });

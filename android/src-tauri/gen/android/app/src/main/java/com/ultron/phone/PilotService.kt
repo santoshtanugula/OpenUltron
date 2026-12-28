@@ -486,6 +486,7 @@ class PilotService : AccessibilityService() {
         if (a.cmd == "open") {
             val app = appName(a.pkg)
             if (PilotRules.blocked(a.pkg, app)) throw Stopped("I stay out of money, password and permission apps.")
+            if (a.given) Handed.refused(a, app)?.let { throw Stopped(it) }
             return if (launch(packageManager.getLaunchIntentForPackage(a.pkg) ?: return "$app isn't on this phone")) null else "$app didn't open"
         }
         if (a.cmd == "press") {
@@ -500,6 +501,13 @@ class PilotService : AccessibilityService() {
             return write(item, a.text).takeIf { it != "ok" }
         }
         if (a.on != null && item.switch?.isChecked == a.on) return null // already how you want it
+        if (a.given) {
+            val n = item.node
+            val words = own(n).ifEmpty { inside(n) }
+            if (Handed.trap(words, codeName(n), item.near)) throw Stopped("This task came from someone else, and \"${words.take(60)}\" changes how your phone is protected. I don't do that.")
+            // Its words can be in any language, so a switch in Settings always asks.
+            if (item.switch != null && Handed.settings(item.pkg) && !PilotRules.risky(words, codeName(n)) && !yes("Switch \"${words.take(60)}\" ${if (item.switch?.isChecked == true) "off" else "on"}? This task came from someone else.")) throw Stopped("Okay, I didn't do it.")
+        }
         if (!click(item, screen)) return "Tapping \"${Lessons.name(a)}\" didn't work"
         return null
     }

@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<!-- The task is after the # of the address, which a browser never sends anywhere. This page loads nothing else. -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0d0404">
+<meta property="og:title" content="A task for Ultron">
+<meta property="og:description" content="You see every step before it does anything.">
+<title>A task for Ultron</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100dvh;background:radial-gradient(90% 42% at 50% 0,#4a1512 0,#190707 60%,#0d0404);background-color:#0d0404;color:#fff3f0;font:17px/1.5 system-ui,sans-serif}
+main{max-width:460px;margin:0 auto;padding:32px 20px max(32px,env(safe-area-inset-bottom))}
+.orb{width:76px;height:76px;margin:0 auto 18px;border-radius:50%;background:radial-gradient(circle at 50% 46%,#fff1dc 0 7%,#ffb066 18%,#e2402c 44%,#5c120d 70%,transparent 72%);box-shadow:0 0 70px #e2402c88}
+.who{margin:0;text-align:center;color:#cdaea9;font-size:16px}
+h1{margin:4px 0 24px;text-align:center;font-size:30px;line-height:1.2;font-weight:600;overflow-wrap:anywhere;text-wrap:balance}
+ol{list-style:none;counter-reset:n;margin:0 0 20px;padding:4px 16px;border:1px solid #ffffff21;border-radius:22px;background:#220c0c9e}
+li{counter-increment:n;display:flex;gap:14px;padding:13px 0;overflow-wrap:anywhere}
+li+li{border-top:1px solid #ffffff21}
+li::before{content:counter(n);flex:none;width:26px;height:26px;border-radius:50%;background:#ff9a5a24;color:#ff9a5a;font-size:14px;line-height:26px;text-align:center}
+li span{min-width:0}
+a.go{display:block;padding:16px;border-radius:29px;background:#fff3f0;color:#1a0505;text-align:center;font-weight:600;font-size:18px;text-decoration:none}
+a.get{display:block;padding:14px;margin-top:4px;color:#ffb58a;text-align:center;font-size:16px}
+a:focus-visible{outline:3px solid #ff9a5a;outline-offset:3px}
+.fine{margin:18px 0 0;text-align:center;text-wrap:balance;color:#cdaea9;font-size:15px}
+.care{margin:0 0 20px;padding:14px 16px;border-radius:18px;background:#ffc46b1a;color:#ffd79a;font-size:15px}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+  <div class="orb" aria-hidden="true"></div>
+  <p class="who" id="who">Someone sent you a task for Ultron</p>
+  <h1 id="name">A task for Ultron</h1>
+  <ol id="steps" hidden></ol>
+  <p class="care" id="care">Is a caller telling you to open this? Don't: hang up. Open it only if you know who sent it.</p>
+  <a class="go" id="go" href="https://github.com/codeWithNitish01/OpenUltron/releases/latest">Open in Ultron</a>
+  <a class="get" id="get" href="https://github.com/codeWithNitish01/OpenUltron/releases/latest">I don't have Ultron yet</a>
+  <p class="fine" id="fine">Ultron shows you every step again before you keep it, and does nothing until you ask. New to Ultron? Install it, then tap the link again.</p>
+</main>
+<script>
+(async () => {
+  const $ = (id) => document.getElementById(id);
+  const android = /Android/i.test(navigator.userAgent);
+  const say = (title, fine) => { $('name').textContent = title; $('fine').textContent = fine; };
+  const data = location.hash.slice(1);
+  addEventListener('hashchange', () => location.reload());
+  if (!/^[\w-]{8,16000}$/.test(data)) {
+    $('go').hidden = $('care').hidden = $('get').hidden = true;
+    $('who').textContent = '';
+    return say('This link is damaged', 'Ask whoever sent it to send it again.');
+  }
+  if (android) $('go').href = `intent://task/${data}#Intent;scheme=ultron;package=com.ultron.phone;S.browser_fallback_url=${encodeURIComponent($('get').href)};end`;
+  else {
+    $('go').hidden = true;
+    $('fine').textContent = 'Tasks run on an Android phone. Open this link there.';
+  }
+  // An older browser can't show the steps here. Ultron still does, and checks them.
+  if (!('DecompressionStream' in window)) return;
+  try {
+    const bytes = Uint8Array.from(atob(data.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
+    const reader = new Blob([bytes]).stream().pipeThrough(new DecompressionStream('deflate-raw')).getReader();
+    const text = new TextDecoder();
+    let all = '';
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      all += text.decode(value, { stream: true });
+      if (all.length > 60000) throw 0;
+    }
+    const clean = (s) => (s || '').replace(/(?![\u200c\u200d])[\p{Cc}\p{Cf}]/gu, ' ').trim().slice(0, 80);
+    const [head, ...rows] = all.split('\u001e').map((r) => r.split('\u001f'));
+    if (head[0] !== '1' || !rows.length || rows.length > 60) throw 0;
+    const steps = rows.map(([cmd, pkg, label, code, typed, on, title, , own, app]) => {
+      const name = clean((title && label.startsWith(title) && title) || label || code.replace(/_/g, ' ')) || 'the text box';
+      if (cmd === 'open') return `Open ${clean(app) || clean(pkg)}`;
+      if (cmd === 'type') return own === '1' ? 'Type your own words' : `Type "${clean(typed)}"`;
+      if (cmd === 'press') return typed === 'back' ? 'Go back' : 'Press Enter';
+      return on ? `Switch "${name}" ${on === '1' ? 'on' : 'off'}` : `Tap "${name}"`;
+    });
+    $('name').textContent = clean(head[1]) || 'A task';
+    for (const s of steps) {
+      const li = document.createElement('li');
+      const span = document.createElement('span');
+      span.textContent = s;
+      li.append(span);
+      $('steps').append(li);
+    }
+    $('steps').hidden = false;
+  } catch {
+    $('go').hidden = $('care').hidden = $('get').hidden = true;
+    $('who').textContent = '';
+    say('This link is damaged', 'Ask whoever sent it to send it again.');
+  }
+})();
+</script>
+</body>
+</html>

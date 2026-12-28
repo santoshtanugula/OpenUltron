@@ -22,6 +22,7 @@ import { notesSeen, unseenNotes, type Notes } from '../lib/releaseNotes';
 import { PhoneSettings, pageBefore, WhatsNew, type SettingsPage } from '../components/PhoneSettings';
 import { UpdateSheet, useUpdate } from '../components/PhoneUpdate';
 import { LinkQr, PhoneScan } from '../components/PhoneLink';
+import { HandedTask } from '../components/PhoneTask';
 import { PhoneSetup, type SetupStep } from '../components/PhoneSetup';
 import { Tip } from '../components/Tip';
 import { answer, cloudNames, errorText, forgetPcKeys, gemmaState, openKeyPage, pcKeys, routes as phoneRoutes, warmGemma, why } from '../lib/brain';
@@ -29,7 +30,7 @@ import { hydrateVault } from '../lib/vault';
 import { parseCommand, runCommand } from '../lib/commands';
 import { routineCommand } from '../lib/routines';
 import { fly, pilotState, whenPilotReady } from '../lib/pilot';
-import { lessons, parseTask, runTask } from '../lib/teach';
+import { handed, lessons, parseTask, runTask, type Handed } from '../lib/teach';
 import { facts, HANDS_NOTE, HANDS_SAID, memoryCommand, memoryNote, recitesHands } from '../lib/skills';
 import { PhoneVision } from '../components/PhoneVision';
 import { IN_APP, VisionMode, visionFrame } from '../components/VisionMode';
@@ -1568,7 +1569,17 @@ export function UltronPage() {
     window.addEventListener('offline', warm);
     return () => window.removeEventListener('offline', warm);
   }, [link, setup]);
-  const quiet = phase === 'idle' && !flying && !(pilotCard || support || vision || sheet || showSettings || scan || setup);
+  // A link someone sent you opened Ultron: show the task in it.
+  const [given, setGiven] = useState<Handed | { problem: string } | null>(null);
+  useEffect(() => {
+    if (!onPhone()) return;
+    const look = () => void (document.hidden || handed().then((h) => h && setGiven(h)));
+    look();
+    document.addEventListener('visibilitychange', look);
+    window.addEventListener('focus', look);
+    return () => (document.removeEventListener('visibilitychange', look), window.removeEventListener('focus', look));
+  }, []);
+  const quiet = phase === 'idle' && !flying && !(given || pilotCard || support || vision || sheet || showSettings || scan || setup);
   const [news, setNews] = useState<Notes | null>(null); // once after an update
   const updates = useUpdate(quiet && !news);
   useEffect(() => {
@@ -2649,6 +2660,16 @@ export function UltronPage() {
         </div>
       )}
       <UpdateSheet s={updates} />
+      {given && !setup && (
+        <HandedTask
+          key={JSON.stringify(given)}
+          task={given}
+          onClose={(kept) => {
+            setGiven(null);
+            if (kept) say({ role: 'system', text: `Kept. Say “${kept}” whenever you want it.` });
+          }}
+        />
+      )}
       {showNews && <WhatsNew notes={news} onClose={closeNews} />}
     </div>
   );

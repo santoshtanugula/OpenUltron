@@ -117,7 +117,10 @@ Say or type "let me teach you to turn on dark theme", open the app and do it onc
 - A button that is missing or could be two things stops the task. Ultron never guesses.
 - A number that says which one it is has to match: the 9:00 alarm is never taken for the 3:33 one. Only a count may change ("3 unread").
 - It asks before the same taps as Pilot. It never learns passwords, codes or card numbers.
-- Tasks stay on the phone. "What have I taught you" lists them, "forget how to ..." removes one.
+- **Send** (on the Pilot card, under your tasks) makes a link. The steps are in the link itself, after the `#`, so no server gets
+  them; `docs/task.html` shows them and opens Ultron. Whoever gets it sees every step before keeping it. `Handed.kt` treats a link as
+  untrusted: it refuses money, password and remote-control apps, protection settings, dial codes and secrets, and a switch in Settings always asks.
+- Tasks stay on the phone until you send one. "What have I taught you" lists them, "forget how to ..." removes one.
 
 It builds on [OpenPhoneUse](https://github.com/joungminsung/OpenPhoneUse) (MIT): see [CREDITS.md](CREDITS.md).
 

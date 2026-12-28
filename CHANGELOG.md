@@ -25,6 +25,10 @@ to the old one.
 **Morning brief on the phone.** Say "morning brief" for the day, the weather and three
 headlines, without an AI key or a PC. It can also be a step in a routine.
 
+**Send a task you taught (Android).** Show Ultron something once and send it as a link: it then
+works on their phone too. They see every step before keeping it, you choose whether what you typed
+goes along, and tasks that a scammer would want are refused.
+
 **Teach Ultron a task (Android).** Say "let me teach you to ...", do it once in any app,
 and Ultron repeats the same steps whenever you ask, without an AI. It stops when a button
 isn't there any more, asks before sending, buying or deleting, and never learns passwords.

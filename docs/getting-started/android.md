@@ -219,6 +219,20 @@ If Ultron misses a touch, press **Tap** on the bar and touch the button again. U
 
 Ultron never learns passwords, codes or card numbers.
 
+### Send a task to someone
+
+Show it once on your phone, and it works on your parents' phone too.
+
+1. Tap the Pilot button. Your tasks are at the bottom. Open one and press **Send**.
+2. Check the steps. For anything you typed, choose if they get your words or write their own.
+3. Press **Choose who gets it** and pick a chat.
+
+They tap the link, then **Open in Ultron**. Ultron shows them every step, and keeps the task only when they press **Keep it**. They need Ultron with [Pilot switched on](#4-switch-on-pilot), and the same app.
+
+- **Private:** the task is inside the link itself. It isn't stored on a server, but anyone who has the link can read it.
+- **Careful:** a task that opens a money, password or remote-control app, or that switches off your phone's protection, is refused. Every switch in Settings asks first.
+- If a button has another name on their phone, Ultron stops there. It doesn't guess.
+
 ## Change the voice and look
 
 - **Voice, speed and language:** Settings > Voice and language. You can speak English, Hindi, Brazilian Portuguese or Spanish. In Spanish, "yes", "no", "remember", "forget" and "remind me" still have to be in English. Linked to your PC? Set the voice engine to **Phone voice**, because the PC's voices read Spanish with an English accent.

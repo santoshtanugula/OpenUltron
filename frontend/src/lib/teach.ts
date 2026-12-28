@@ -2,12 +2,29 @@
 import { invoke } from '@tauri-apps/api/core';
 import { errorText } from './brain';
 
-export type Lesson = { name: string; steps: string[] };
+export type Lesson = {
+  name: string;
+  steps: string[];
+  given: boolean; // someone sent it to you
+  types: { step: number; search: boolean }[]; // the steps that type something
+};
+/** A task in a link you opened. own: that step's text is yours to write; into = the box it goes in. */
+export type Handed = { name: string; missing: string[]; steps: { say: string; note: '' | 'asks' | 'address'; own: boolean; into: string }[] };
 export type Task = { do: 'learn' | 'replay' | 'unlearn'; name: string } | { do: 'list' };
 
 export const lessons = (): Promise<Lesson[]> =>
   invoke<{ lessons: Lesson[] }>('plugin:ultronpilot|lessons').then((r) => r.lessons, () => []);
 export const unlearn = (name: string) => invoke('plugin:ultronpilot|unlearn', { name }).catch(() => undefined);
+
+
+/** Sends the task as a link, with Android's share sheet. own = the steps whose text the other one writes. Resolves to a problem, or ''. */
+export const sendTask = (name: string, own: number[]): Promise<string> =>
+  invoke('plugin:ultronpilot|send', { name, own }).then(() => '', (e) => ((s) => (s.includes(' ') ? s : 'That didn’t work. Please try again.'))(errorText(e)));
+/** The task in the link that opened Ultron, once. null: no link did. */
+export const handed = (): Promise<Handed | { problem: string } | null> =>
+  invoke<Handed | { problem: string } | Record<string, never>>('plugin:ultronpilot|handed').then((h) => ('name' in h || 'problem' in h ? (h as Handed) : null), () => null);
+/** Keeps it. Resolves to a problem, or ''. */
+export const keepTask = (name: string, texts: string[]): Promise<string> => invoke('plugin:ultronpilot|keep', { name, texts }).then(() => '', (e) => errorText(e));
 
 const CALL = /^[^\p{L}\p{M}\p{N}]*((hey|ok|okay)\s+)?(ultron[\s,.!]+)?((please|can you|could you)\s+)*|([\s,]+(please|ultron|sir))*[^\p{L}\p{M}\p{N}]*$/giu;
 const plain = (s: string) => s.replace(CALL, '').trim();

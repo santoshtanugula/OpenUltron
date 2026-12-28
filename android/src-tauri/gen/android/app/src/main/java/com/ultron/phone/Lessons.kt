@@ -8,9 +8,10 @@ import org.json.JSONObject
 /**
  * One thing you showed Ultron. cmd: open (an app), click, type, press (back or enter).
  * label = the control's words, code = the name its app gives it. title = the first line of a row ("Battery", then "98%").
+ * given = it came in a link from someone else (Handed.kt): it gets less, and asks more. own = you write that text before you keep it.
  * on = how a switch stood afterwards. near = the number its row goes by, when the button doesn't say it ("9:00 AM" for "Expand alarm").
  */
-data class Act(val cmd: String, val pkg: String, val label: String = "", val code: String = "", val text: String = "", val on: Boolean? = null, val title: String = "", val near: String = "")
+data class Act(val cmd: String, val pkg: String, val label: String = "", val code: String = "", val text: String = "", val on: Boolean? = null, val title: String = "", val near: String = "", val given: Boolean = false, val own: Boolean = false)
 
 /** A control on the screen now, as Lessons.find compares it. */
 class Spot(val pkg: String, val label: String, val code: String, val editable: Boolean, val title: String = "", val near: String = "")
@@ -105,7 +106,7 @@ class LessonStore(context: Context) {
         val all = JSONObject(file.readText())
         all.keys().asSequence().associateWith { name ->
             val steps = all.getJSONArray(name)
-            (0 until steps.length()).map { i -> steps.getJSONObject(i).run { Act(getString("cmd"), getString("pkg"), optString("label"), optString("code"), optString("text"), if (has("on")) getBoolean("on") else null, optString("title"), optString("near")) } }
+            (0 until steps.length()).map { i -> steps.getJSONObject(i).run { Act(getString("cmd"), getString("pkg"), optString("label"), optString("code"), optString("text"), if (has("on")) getBoolean("on") else null, optString("title"), optString("near"), optBoolean("given")) } }
         }
     } catch (_: Exception) { emptyMap() } // none yet
 
@@ -116,7 +117,7 @@ class LessonStore(context: Context) {
     private fun save(all: Map<String, List<Act>>) {
         val out = JSONObject()
         for ((name, steps) in all) out.put(name, JSONArray().apply {
-            for (a in steps) put(JSONObject().put("cmd", a.cmd).put("pkg", a.pkg).put("label", a.label).put("code", a.code).put("text", a.text).put("title", a.title).put("near", a.near).apply { a.on?.let { put("on", it) } })
+            for (a in steps) put(JSONObject().put("cmd", a.cmd).put("pkg", a.pkg).put("label", a.label).put("code", a.code).put("text", a.text).put("title", a.title).put("near", a.near).apply { a.on?.let { put("on", it) }; if (a.given) put("given", true) })
         })
         val next = File(file.path + ".new")
         next.writeText(out.toString())
