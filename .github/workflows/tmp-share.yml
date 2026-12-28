@@ -5,7 +5,7 @@ jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: notice, res: notice2, ref: 013e759895f0f3cae3c2a2ffffb15d8c220886b9 }, { name: screen, res: screen2, ref: 0b3e2c2721283e719a4f36adbabfca2462f4d7d8 } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: call, res: call1, ref: 49792147ef5a8ebc6f7329ae63ab2dee943fbda4 } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
