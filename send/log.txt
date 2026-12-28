@@ -1,0 +1,24 @@
+Text is at 40,348,280,396
+Big words is at 40,300,280,400
+big words: big true x1
+path [[160,372],[160,350]]
+big words: big true x1
+clicked
+missing: Later
+## 1-teach "Let me teach you to make the words bigger" => Thinking / Let me teach you to make the words bigger || chips -
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead.
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on
+Done at bar 12,40,308,135
+big words: big true x2
+{"lessons":[{"given":false,"name":"make the words bigger","steps":["Open Reader","Tap \"Text\"","Switch \"Big words\" on"],"types":[]}]}
+clicked
+missing: Send
+## 5-send: Tap the core to talk / Learned: make the words bigger. 3 steps: Open Reader, Tap "Text", Switch "Big words" on. || ULTRON / Standalone / Tap the core to talk / Learned: make the words bigger. 3 steps: Open Reader, Tap "Text", Switch "Big words" on. / Message Ultron / Pilot is a premium feature. You get it free. / One person builds this. If it helps you, please give something back: a star costs nothing, a chai is ₹50, a 
+missing: Choose
+on the share sheet: undefined
+no Chat with Mom on screen: Ultron / ULTRON / Standalone / Show the humanoid / Chat and activity / Settings, an update is ready / Start talking / Tap the core to talk / Open the camera / Switch Pilot on / Message Ultron / Talk / Pilot / Pilot is a premium feature. You get it free. / Close / One person builds this. If it helps you, please give something back: a star costs nothing, a chai is ₹50, a coffee ₹200. / ⭐ Give a star
+message: 
+STOPPED Error: nothing to send
+    at file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:74:224
+bar: Show me "make the words bigger": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Reader > 1. Open Reader. Go ahead. > 2. Tap "Text" > 3. Switch "Big words" on > Learned "make the words bigger"
