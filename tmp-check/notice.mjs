@@ -38,7 +38,7 @@ const msg = async (id, who, text) => { adb(`shell "am start -n com.example.chat/
 const back = async () => { adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(3); if (ws && ws.readyState !== 1) { await wait(20); await attach(); log(await click('Later')); await wait(2); } };
 const got = () => log('chat app got: ' + adb('logcat -d -s CHATGOT:I').split('\n').filter((l) => l.includes('to ')).join(' | '));
 try {
-  adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm density 280'); await wait(60);
+  adb('logcat -G 16M'); adb('logcat -c'); await wait(120);
   adb('install -r t/tmp-check/chat/o/chat.apk'); adb('shell pm grant com.example.chat android.permission.POST_NOTIFICATIONS');
   await msg(1, 'Ravi Kumar', 'Are you coming? I am at the gate'); await msg(2, 'Meera', 'Lunch tomorrow?'); await msg(3, 'VM-SIGNIN', 'Your login code is 482913');
   adb(`shell "cmd notification post -t 'City Power' bill 'Your bill for December is ready'"`);

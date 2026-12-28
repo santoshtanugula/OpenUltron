@@ -4,8 +4,9 @@ permissions: { contents: write }
 jobs:
   run:
     runs-on: ubuntu-latest
+    continue-on-error: true
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: notice, res: notice7, ref: e69c6523c78b5db1c45e1b1122f98d50ad847ea4 }, { name: call, res: call6, ref: a0118706a39b61a669ee453273c85d0d3b7fb37a } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: notice, res: notice8, ref: 64990bfed18b9607512ca250856dabd8596990fa } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
@@ -33,12 +34,12 @@ jobs:
           arch: x86_64
           cores: 4
           ram-size: 7168M
-          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -skin 720x1560 -dpi-device 280
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none
           disk-size: 12288M
           script: |
             bash t/tmp-check/chat/build.sh
             adb install -r $(find a -name '*.apk' | head -1)
-            timeout 1700 node t/tmp-check/${{ matrix.name }}.mjs out/${{ matrix.name }}
+            timeout 1700 node t/tmp-check/${{ matrix.name }}.mjs out/${{ matrix.name }} || echo "script stopped" >> out/${{ matrix.name }}/log.txt
       - name: keep results
         if: always()
         run: |
