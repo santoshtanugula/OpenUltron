@@ -1,0 +1,12 @@
+clicked
+## 1-first "Read my notifications" => Speaking / Allow Ultron on the page I opened, then ask me again. Android calls it notification access. I read them only when you ask, and no AI sees them. || chips -
+STOPPED Error: Command failed: adb shell cat /sdcard/u.xml
+cat: /sdcard/u.xml: No such file or directory
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:916:11)
+    at execSync (node:child_process:988:15)
+    at adb (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/notice.mjs:4:20)
+    at tap (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/notice.mjs:28:180)
+    at file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/notice.mjs:46:9
