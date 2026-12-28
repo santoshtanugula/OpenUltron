@@ -1,0 +1,34 @@
+clicked
+voices: en-US,hi-IN,te-IN,ta-IN,kn-IN,ml-IN,mr-IN,bn-IN,gu-IN,pa-IN,ur-PK,es-ES,fr-FR,ja-JP,zh-CN,ar-SA,sk-SK
+missing: Later
+ok
+ears on
+## 1-open "Hindi interpreter" => Tap the core to talk / Good afternoon, sir || chips -
+## 2-ready: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine : Tap and speak <Speak English> || note -
+clicked Speak English
+## 3-listening: pi-theirs : दबाकर बोलिए <Speak Hindi> || pi-mine on: Tap and speak <Stop> || note -
+## 4-thinking: pi-theirs :  <Speak Hindi> || pi-mine on: Two tickets to Jaipur, please. How much is it? <Stop> || note -
+## 5-talk: pi-theirs :  <Speak Hindi> || pi-mine on: Two tickets to Jaipur, please. How much is it? <Stop> || note -
+## 6-talk: pi-theirs :  <Speak Hindi> || pi-mine on: Two tickets to Jaipur, please. How much is it? <Stop> || note -
+AI 25.3s: <said>Two tickets to Jaipur, please. How much is it?</said> -> जयपुर के दो टिकट चाहिए। कितने का है?
+## 7-talk: pi-theirs on: जयपुर के दो टिकट चाहिए। कितने का है? <Speak Hindi> || pi-mine : Two tickets to Jaipur, please. How much is it? <Speak English> || note -
+AI 2.1s: <said>दो टिकट के आठ सौ चालीस रुपये हुए। गाड़ी प्लेटफार्म नंबर तीन से जाएगी।</said> -> Two tickets are eight hundred forty rupees. The train will leave from platform number three.
+## 8-talk: pi-theirs : दो टिकट के आठ सौ चालीस रुपये हुए। गाड़ी प्लेटफार्म नंबर तीन से जाएगी। <Speak Hindi> || pi-mine on: Two tickets are eight hundred forty rupees. The train will leave from platform number three. <Speak English> || note -
+AI 1.4s: <said>Thank you. Where can I get some tea?</said> -> धन्यवाद। मुझे चाय कहाँ मिलेगी?
+## 9-talk: pi-theirs on: धन्यवाद। मुझे चाय कहाँ मिलेगी? <Speak Hindi> || pi-mine : Thank you. Where can I get some tea? <Speak English> || note -
+## 10-talk: pi-theirs : धन्यवाद। मुझे चाय कहाँ मिलेगी? <Speak Hindi> || pi-mine : Thank you. Where can I get some tea? <Speak English> || note -
+## 11-talk: pi-theirs : धन्यवाद। मुझे चाय कहाँ मिलेगी? <Speak Hindi> || pi-mine : Thank you. Where can I get some tea? <Speak English> || note -
+phone: en-US names false | hi-IN names false | en-US names false | hi-IN names false | hi-IN names false
+## 12-quiet: pi-theirs : धन्यवाद। मुझे चाय कहाँ मिलेगी? <Speak Hindi> || pi-mine : Thank you. Where can I get some tea? <Speak English> || note -
+clicked Their language
+clicked தமிழ்
+## 14-tamil: pi-theirs : தட்டிப் பேசுங்கள் <Speak Tamil> || pi-mine : Tap and speak <Speak English> || note -
+clicked Speak English
+AI 2.9s: <said>My son is allergic to peanuts. Is there any in this dish?</said> -> என் மகனுக்கு நிலக்கடலை ஒவ்வாமை. இந்த உணவில் ஏதாவது இருக்கிறதா?
+## 15-tamil: pi-theirs : என் மகனுக்கு நிலக்கடலை ஒவ்வாமை. இந்த உணவில் ஏதாவது இருக்கிறதா? <Speak Tamil> || pi-mine : My son is allergic to peanuts. Is there any in this dish? <Speak English> || note -
+clicked Speak English
+## 16-came-back: pi-theirs : என் மகனுக்கு நிலக்கடலை ஒவ்வாமை. இந்த உணவில் ஏதாவது இருக்கிறதா? <Speak Tamil> || pi-mine : My son is allergic to peanuts. Is there any in this dish? <Speak English> || note -
+after back: 0 Tap the core to talk
+
+Good afternoon, sir
+phone: en-US names false | hi-IN names false | en-US names false | hi-IN names false | hi-IN names false | en-US names false | ta-IN names false | ta-IN names false | en-US names false
