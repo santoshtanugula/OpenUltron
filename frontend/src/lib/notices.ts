@@ -66,7 +66,7 @@ export function readOut(all: Notice[], ask: { chats: boolean; from: string }): s
   return [count, ...of.slice(0, MOST).map(line), more > 0 ? `And ${more} more. Say an app or a name to hear those.` : ''].filter(Boolean).join(' ');
 }
 
-const OFF = 'Allow Ultron on the page I opened, then ask me again. Android calls it notification access. I read them only when you ask, and no AI sees them.';
+export const OFF = 'Allow Ultron on the page I opened, then ask me again. Android calls it notification access. I read them only when you ask, and no AI sees them.';
 const WAIT = 60_000;
 const YES = /^(?:yes|yeah|yep|sure|ok|okay|send|send it|yes send it|go ahead|हाँ|हां|भेजो|haan|sim|sí)$/;
 const NO = /^(?:no|nope|cancel|stop|don t(?: send(?: it)?)?|do not send(?: it)?|नहीं|नही|nahi|nahin|não)$/;

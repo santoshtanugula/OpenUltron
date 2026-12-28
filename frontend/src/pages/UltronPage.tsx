@@ -26,7 +26,7 @@ import { Tip } from '../components/Tip';
 import { answer, cloudNames, errorText, forgetPcKeys, gemmaState, openKeyPage, pcKeys, routes as phoneRoutes, saveQr, warmGemma, why } from '../lib/brain';
 import { hydrateVault } from '../lib/vault';
 import { parseCommand, runCommand } from '../lib/commands';
-import { dropReply, noticeCommand, notices, replyWaits, type Notice } from '../lib/notices';
+import { dropReply, noticeCommand, notices, OFF, replyWaits, type Notice } from '../lib/notices';
 import { pile, pileCommand, reader } from '../lib/pile';
 import { PhonePile } from '../components/PhonePile';
 import { routineCommand } from '../lib/routines';
@@ -1561,6 +1561,7 @@ export function UltronPage() {
   /** Opens the pile, or resolves to why not. */
   const openPile = async (): Promise<string> => {
     const got = await notices().catch(() => 'I can’t read notifications on this phone.');
+    if (got === OFF) return 'Allow Ultron on the page I opened, then say it again. Android calls it notification access.';
     if (typeof got === 'string') return got;
     const all = pile(got);
     if (!all.length) return 'No messages wait for an answer.';

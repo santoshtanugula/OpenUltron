@@ -36,10 +36,16 @@ it('takes what can be answered, once per chat', () => {
 
 it('reads the four kinds of answer', () => {
   expect(readDraft('```json\n{"kind":"reply","text":"Thank you!"}\n```', n())).toEqual({ kind: 'reply', text: 'Thank you!' });
-  expect(readDraft('{"kind":"none"}', n())).toEqual({ kind: 'none' });
+  expect(readDraft('{"kind":"none"}', n({ text: 'Ok thanks' }))).toEqual({ kind: 'none' });
+  expect(readDraft('{"kind":"none"}', n()).kind).toBe('ask'); // a question to you
+  expect(readDraft('{"kind":"none"}', n({ group: true })).kind).toBe('none');
   expect(readDraft('{"kind":"ask","question":"Which day?"}', n())).toEqual({ kind: 'ask', question: 'Which day?' });
   const pick = { kind: 'choose', options: [{ label: 'Yes', text: 'Yes, see you at 6!' }, { label: 'No', text: 'Sorry, not today.' }] };
   expect(readDraft(JSON.stringify(pick), n())).toEqual(pick);
+  expect(readDraft('{"kind":"choose","options":["Haan, pakka!",{"label":"Nahi, kal bahut kaam hai mujhe yaar"}]}', n())).toEqual({
+    kind: 'choose',
+    options: [{ label: 'Haan, pakka!', text: 'Haan, pakka!' }, { label: 'Nahi, kal bahut kaam…', text: 'Nahi, kal bahut kaam hai mujhe yaar' }],
+  });
 });
 
 it('asks you instead of making something up', () => {
