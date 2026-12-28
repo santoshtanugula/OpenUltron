@@ -1,0 +1,90 @@
+clicked
+## 1-first "Read my notifications" => Speaking / Allow Ultron on the page I opened, then ask me again. Android calls it notification access. I read them only when you ask, and no AI sees them. || chips -
+not responding: Pixel Launcher isn't responding
+no Allow notification access on screen: Pixel Launcher isn't responding / Close app / Wait
+not responding: Pixel Launcher isn't responding
+not responding: Pixel Launcher isn't responding
+not responding: Pixel Launcher isn't responding
+app went away
+--------- beginning of crash
+12-28 06:48:38.408  1801  1801 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 06:48:38.408  1801  1801 E AndroidRuntime: Process: com.google.android.googlequicksearchbox:search, PID: 1801
+12-28 06:48:38.408  1801  1801 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-28 06:48:38.427  5424  5424 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 06:48:38.427  5424  5424 E AndroidRuntime: Process: com.google.android.gms.persistent, PID: 5424
+12-28 06:48:38.427  5424  5424 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-28 06:48:38.443  1801  2253 E AndroidRuntime: FATAL EXCEPTION: GoogleApiHandler
+12-28 06:48:38.443  1801  2253 E AndroidRuntime: Process: com.google.android.googlequicksearchbox:search, PID: 1801
+12-28 06:48:38.443  1801  2253 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+
+no Allow on screen: Mon, Dec 28 / Mon, Dec 28 / Analog / 06:49 / 6:49 AM / 6:49 AM / Folder: Google, 4 or more items / Google / Settings / Settings / Home / Gmail / Gmail / Chrome / Chrome / YouTube / YouTube / Photos / Photos / Search / Google app / Voice search / Google Lens
+listeners: com.google.android.as/com.google.android.apps.miphone.aiai.common.notification.service.AiAiNotificationListenerService:com.google.android.apps.nexuslauncher/com.android.launcher3.notification.NotificationListener
+FALLBACK cmd allow
+missing: Later
+## 3-all "Read my notifications" => Tap the core to talk / No new notifications. || chips -
+raw {"items":[],"state":"ready"}
+## 4-ravi "Any messages from Ravi?" => Tap the core to talk / No new messages from Ravi. || chips -
+## 5-app "read my Chat messages" => Tap the core to talk / No new messages from Chat. || chips -
+## 6-reply "Reply to Ravi that I'm on my way" => Tap the core to talk / I can only answer a message that is still in your notifications, and I see none from Ravi. || chips -
+chat app got: 
+missing: Don
+chat app got: 
+## 8-again "Reply to Ravi that I'm on my way" => Tap the core to talk / I can only answer a message that is still in your notifications, and I see none from Ravi. || chips -
+missing: Send it
+Tap the core to talk
+
+I can only answer a message that is still in your notifications, and I see none from Ravi.
+chat app got: 
+## 10-gone "Reply to Ravi: hello again" => Tap the core to talk / I can only answer a message that is still in your notifications, and I see none from Ravi. || chips -
+## 11-meera "Reply to Meera: yes, 1 pm" => Tap the core to talk / I can only answer a message that is still in your notifications, and I see none from Meera. || chips -
+## 12-other "volume 40" => Tap the core to talk / Volume 40 percent. || chips -
+## 13-yes "yes" => Tap the core to talk / Volume 40 percent. / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+chat app got: 
+## 14-typed "Reply to Meera: yes, 1 pm" => Tap the core to talk / I can only answer a message that is still in your notifications, and I see none from Meera. || chips -
+## 15-yes "Yes" => Tap the core to talk / I can only answer a message that is still in your notifications, and I see none from Meera. / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+chat app got: 
+app went away
+--------- beginning of crash
+12-28 06:48:38.408  1801  1801 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 06:48:38.408  1801  1801 E AndroidRuntime: Process: com.google.android.googlequicksearchbox:search, PID: 1801
+12-28 06:48:38.408  1801  1801 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-28 06:48:38.427  5424  5424 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 06:48:38.427  5424  5424 E AndroidRuntime: Process: com.google.android.gms.persistent, PID: 5424
+12-28 06:48:38.427  5424  5424 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-28 06:48:38.443  1801  2253 E AndroidRuntime: FATAL EXCEPTION: GoogleApiHandler
+12-28 06:48:38.443  1801  2253 E AndroidRuntime: Process: com.google.android.googlequicksearchbox:search, PID: 1801
+12-28 06:48:38.443  1801  2253 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: PID: 7353
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: java.lang.NullPointerException: Attempt to invoke interface method 'void android.view.accessibility.IAccessibilityManager.registerUiTestAutomationService(android.os.IBinder, android.accessibilityservice.IAccessibilityServiceClient, android.accessibilityservice.AccessibilityServiceInfo, int, int)' on a null object reference
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.app.UiAutomationConnection.registerUiTestAutomationServiceLocked(UiAutomationConnection.java:576)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.app.UiAutomationConnection.connect(UiAutomationConnection.java:121)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.app.UiAutomation.connectWithTimeout(UiAutomation.java:381)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.app.UiAutomation.connect(UiAutomation.java:326)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at com.android.uiautomator.core.UiAutomationShellWrapper.connect(UiAutomationShellWrapper.java:31)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:78)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:359)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: Error reporting crash
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.os.IServiceManager$Stub$Proxy.checkService(IServiceManager.java:443)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:63)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.os.ServiceManager.rawGetService(ServiceManager.java:378)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.os.ServiceManager.getService(ServiceManager.java:147)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.app.ActivityManager$3.create(ActivityManager.java:5214)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.app.ActivityManager$3.create(ActivityManager.java:5211)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.util.Singleton.get(Singleton.java:43)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at android.app.ActivityManager.getService(ActivityManager.java:5202)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:160)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1071)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1066)
+12-28 06:48:41.265  7353  7353 E AndroidRuntime: 	at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-28 06:51:53.192  7419  8795 I am_kill : [0,11355,com.ultron.phone,0,stop com.ultron.phone due to from pid 11767]
+missing: Later
+missing: Later
+## 16-restart "What did I miss?" => Tap the core to talk / No new notifications. || chips -
+slow: 12-28 06:44:39.763   545  3272 I am_anr  : [0,1185,com.google.android.apps.nexuslauncher,885767749,Input dispatching timed out (Application does not have a focused window)]
+12-28 06:47:36.514   545  6810 I am_anr  : [0,545,system,818462217,Input dispatching timed out (c30c93d Application Not Responding: com.google.android.apps.nexuslauncher (server) is not responding. Waited 5001ms for MotionEvent(deviceId=-1, eventTime=209138000000, source=TOUCHSCREEN, displayId=0, action=DOWN, actionButton=0x00000000, flags=0x00000000, metaState=0x00000000, buttonState=0x00000000, classification=NONE, edgeFlags=0x00000000, xPrecision=1.0, yPrecision=1.0, xCursorPosition=nan, yCursorPosition=nan, pointers=[0: (359.0, 851.0)]), policyFlags=0x6b000000)]
