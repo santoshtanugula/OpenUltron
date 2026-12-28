@@ -1,0 +1,94 @@
+ok
+missing: Later
+## 1-not-allowed "Handle my messages" => Speaking / Allow Ultron on the page I opened, then say it again. Android calls it notification access. || chips -
+## 2-none "Handle my messages" => Tap the core to talk / No messages wait for an answer. || chips -
+## 3-start "Handle my messages" => Tap the core to talk / No messages wait for an answer. || chips -
+## 3-start: Your messages / 5 / 5 chats wait for you / I write a reply to each. Right sends it, left skips it. If only you know the answer, I ask. / To write them, OpenRouter reads these messages. Never your codes or bank apps. Nothing is sent without your swipe. / Write my replies || text -
+clicked
+## 4-writing: Your messages / P / Priya / Chat / Bhai kal movie ka plan hai kya, raat ka show? / Writing a reply / SEND / SKIP / 1 of 5 || text -
+AI 16.2s: <chat>
+Priya: Bhai kal movie ka plan hai kya, raat ka show?
+</chat> -> ```json
+{
+  "kind": "reply",
+  "text": "Haan, kal raat ka show hai. Tum aana chahte ho?"
+}
+```
+## 5-first: Your messages / P / Priya / Chat / Bhai kal movie ka plan hai kya, raat ka show? / Haan, kal raat ka… / Something else / Only you know that. Pick one. / SEND / SKIP / 1 of 5 || text -
+AI 1.7s: <chat>
+Dev: Ok thanks
+</chat> -> {
+"kind": "none"
+}
+chat app got: 
+a swipe without an answer sent nothing: undefined
+pick: Haan, kal raat ka…
+told: no question
+## 6-card-0: Your messages / P / Priya / Chat / Bhai kal movie ka plan hai kya, raat ka show? / Haan, kal raat ka… / Something else / SEND / SKIP / 1 of 4 || text Haan, kal raat ka show hai. Tum aana chahte ho?
+AI 3.1s: <chat>
+Meera: What time will you reach the station?
+</chat> -> ```json
+{
+  "kind": "ask",
+  "question": "What time will you reach the station?"
+}
+```
+## 7-undo: Your messages / M / Meera / Chat / What time will you reach the station? / What time will you reach the station? / SEND / SKIP / Sending to Priya / Undo / 2 of 4 || text -
+undo: clicked
+AI 3.1s: <chat>
+Ravi Kumar: Are we still on for Sunday? Bring the kids!
+</chat> -> ```json
+{
+  "kind": "reply",
+  "text": "Yes, we are still on for Sunday! Looking forward to it."
+}
+```
+AI 2.7s: <chat>
+Asha: We got the house!!
+</chat> -> ```json
+{
+  "kind": "reply",
+  "text": "That's wonderful news! Congratulations!"
+}
+```
+chat app got: 
+chat app got: 
+a swipe without an answer sent nothing: undefined
+pick: no choice
+told: told
+AI 0.9s: <chat>
+Meera: What time will you reach the station?
+</chat>
+My note: around 6 in the evening -> Haan, around 6 in the evening.
+## 6-card-1: Your messages / M / Meera / Chat / What time will you reach the station? / SEND / SKIP / 2 of 4 || text Haan, around 6 in the evening.
+chat app got: 12-28 15:22:36.056  6322  6322 I CHATGOT : to Priya: Haan, kal raat ka show hai. Tum aana chahte ho?
+a swipe without an answer sent nothing: undefined
+pick: Yes, we are still on…
+told: no question
+## 6-card-2: Your messages / R / Ravi Kumar / Chat / Are we still on for Sunday? Bring the kids! / Yes, we are still on… / Something else / SEND / SKIP / 3 of 4 || text Yes, we are still on for Sunday! Looking forward to it.
+pick: no choice
+told: no question
+## 6-card-3: Your messages / All caught up / 3 sent, 1 skipped / No answer needed / Dev Ok thanks / Forget how I write / Sending to Asha / Undo / Done || text -
+STOPPED Error: Command failed: adb shell input swipe   10
+
+Exception occurred while executing 'swipe':
+java.lang.IllegalArgumentException: Argument expected after "10"
+	at com.android.modules.utils.BasicShellCommandHandler.getNextArgRequired(BasicShellCommandHandler.java:295)
+	at com.android.server.input.InputShellCommand.sendSwipe(InputShellCommand.java:401)
+	at com.android.server.input.InputShellCommand.runSwipe(InputShellCommand.java:395)
+	at com.android.server.input.InputShellCommand.onCommand(InputShellCommand.java:238)
+	at com.android.modules.utils.BasicShellCommandHandler.exec(BasicShellCommandHandler.java:97)
+	at android.os.ShellCommand.exec(ShellCommand.java:38)
+	at com.android.server.input.InputManagerService.onShellCommand(InputManagerService.java:3297)
+	at android.os.Binder.shellCommand(Binder.java:1068)
+	at android.os.Binder.onTransact(Binder.java:888)
+	at android.hardware.input.IInputManager$Stub.onTransact(IInputManager.java:1339)
+	at android.os.Binder.execTransactInternal(Binder.java:1344)
+	at android.os.Binder.execTransact(Binder.java:1275)
+
+    at genericNodeError (node:internal/errors:983:15)
+    at wrappedFn (node:internal/errors:537:14)
+    at checkExecSyncError (node:child_process:916:11)
+    at execSync (node:child_process:988:15)
+    at adb (file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/pile.mjs:4:20)
+    at file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/pile.mjs:61:50
