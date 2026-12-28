@@ -189,7 +189,8 @@ class CommandPlugin(private val activity: Activity) : Plugin(activity) {
         val e = UsageEvents.Event()
         while (events.getNextEvent(e)) seen += ScreenTime.Seen(e.eventType, e.packageName.orEmpty(), e.timeStamp)
         val pm = activity.packageManager
-        val home = pm.queryIntentActivities(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME), 0).map { it.activityInfo.packageName }.toSet()
+        // Not the home screen. Only the one in use: Android's Settings app also calls itself a home screen.
+        val home = pm.resolveActivity(Intent(Intent.ACTION_MAIN).addCategory(Intent.CATEGORY_HOME), PackageManager.MATCH_DEFAULT_ONLY)?.activityInfo?.packageName.orEmpty()
         val time = ScreenTime.count(seen, from.timeInMillis, to) - home
         val label = { id: String -> try { pm.getApplicationLabel(pm.getApplicationInfo(id, 0)).toString() } catch (_: PackageManager.NameNotFoundException) { null } }
         val day = if (daysAgo == 0) "today" else "yesterday"
