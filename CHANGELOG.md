@@ -10,6 +10,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Added
 
+**Handle my messages (Android).** An AI writes a reply to each chat in your notifications, and
+you swipe: right sends, left skips. It asks when only you know the answer, picks up how you write,
+and nothing goes out without your swipe.
+
 **Faster voice.** Hands-free with the local ears writes your sentence down while you
 pause, and answers as soon as it reads as finished instead of always waiting the full
 pause. The first words are spoken sooner.

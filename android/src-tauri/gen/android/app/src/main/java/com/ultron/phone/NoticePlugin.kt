@@ -28,7 +28,8 @@ class ReplyArgs {
 
 /**
  * Your notifications, for frontend/src/lib/notices.ts: read when you ask, answered after your yes.
- * Android shows its own page to allow it, the first time you ask. Nothing is stored and no AI sees them.
+ * Android shows its own page to allow it, the first time you ask. Nothing is stored here, and no AI sees them
+ * unless you ask for drafts (frontend/src/lib/pile.ts).
  */
 @TauriPlugin
 class NoticePlugin(private val activity: Activity) : Plugin(activity) {
@@ -94,14 +95,19 @@ class NoticePlugin(private val activity: Activity) : Plugin(activity) {
         val who = (e.getCharSequence(Notification.EXTRA_TITLE) ?: talk?.conversationTitle)?.toString().orEmpty()
         if (who.isBlank() && text.isBlank()) return null
         val app = label(n.packageName)
+        // The talk so far, for a draft: what they wrote and what you answered.
+        val said = talk?.messages.orEmpty().takeLast(8).mapNotNull { m -> m.text?.toString()?.takeIf(String::isNotBlank)?.let { t -> JSObject().apply { put("who", m.person?.name?.toString().orEmpty().take(80)); put("text", t.take(600)) } } }
+        val code = NoticeRules.hasCode("$who $text") || said.any { m -> NoticeRules.hasCode(m.getString("text").orEmpty()) }
         return JSObject().apply {
             put("key", n.key)
             put("app", app)
             put("who", who.take(80))
-            put("text", if (NoticeRules.hasCode("$who $text")) "" else text.take(600))
-            put("code", NoticeRules.hasCode("$who $text"))
+            put("text", if (code) "" else text.take(600))
+            put("code", code)
             put("chat", talk != null || it.category == Notification.CATEGORY_MESSAGE)
             put("canReply", answer(it) != null)
+            put("group", talk?.isGroupConversation == true)
+            put("said", JSArray().apply { if (!code) said.forEach { m -> put(m) } })
         }
     }
 

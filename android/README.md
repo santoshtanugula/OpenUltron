@@ -79,6 +79,13 @@ Netflix". Later, "movie time" does all three. No AI key, internet or new permiss
 - A reply goes out only after "yes" or a tap on **Send it**, through the message's own Reply button. The question expires after a minute, and saying anything else drops it.
 - Login codes are not read aloud. Bank and password apps are left out, as with Pilot.
 
+*"Handle my messages"* has an AI write a reply to each chat; you swipe right to send, left to skip (`frontend/src/lib/pile.ts`).
+
+- The AI you connected reads those messages, and Ultron says which one before the first time. Only this phone's own AIs
+  are asked, never the PC's agent: strangers write these messages, so nothing with tools may read them.
+- A yes or no, a time, a place: Ultron asks you. A number or link in a draft that nobody said turns it into a question.
+- A reply leaves four seconds after your swipe, so you can undo it. Your last 12 are kept on the phone, to match how you write.
+
 ## Without your PC
 
 The phone looks things up itself, with any AI, Gemma too: "weather in Pune", "what's in the news", "search for …",

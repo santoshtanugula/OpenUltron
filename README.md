@@ -104,6 +104,7 @@ You can use either one alone. If you have both, [link them](#pc-and-phone-togeth
 
 - **Instant commands.** Alarms, timers, reminders, flashlight, volume, battery, music, calls, opening apps and settings pages. They need no AI key, and all but playing a new song work without internet.
 - **Your notifications, read aloud.** *"Any messages from Ravi?"*, then *"Reply to Ravi that I'm on my way."* It asks before it sends, and no AI sees them.
+- **Your messages, handled.** *"Handle my messages."* An AI writes a reply to each chat. Swipe right to send, left to skip.
 - **Routines.** *"When I say movie time, volume 40, turn off the flashlight and open Netflix."* Then just say *"Movie time."*
 - **Morning brief.** *"Morning brief"* tells you the day, the weather and the news, with no AI key. Put it in a routine and just say *"Good morning."*
 - **Pilot.** It reads the buttons on the screen, then taps, scrolls and types for you. A **STOP** button stays on top. It refuses banking, payment and password apps, and never types into password boxes.

@@ -26,7 +26,9 @@ import { Tip } from '../components/Tip';
 import { answer, cloudNames, errorText, forgetPcKeys, gemmaState, openKeyPage, pcKeys, routes as phoneRoutes, saveQr, warmGemma, why } from '../lib/brain';
 import { hydrateVault } from '../lib/vault';
 import { parseCommand, runCommand } from '../lib/commands';
-import { dropReply, noticeCommand, replyWaits } from '../lib/notices';
+import { dropReply, noticeCommand, notices, replyWaits, type Notice } from '../lib/notices';
+import { pile, pileCommand, reader } from '../lib/pile';
+import { PhonePile } from '../components/PhonePile';
 import { routineCommand } from '../lib/routines';
 import { fly, pilotState, whenPilotReady } from '../lib/pilot';
 import { lessons, parseTask, runTask } from '../lib/teach';
@@ -314,6 +316,7 @@ export function UltronPage() {
   const voiceSetupSeen = useRef(-1); // -1: not polled yet
   // Vision mode: the webcam fills the screen and each question carries one frame.
   const [vision, setVision] = useState(false);
+  const [cards, setCards] = useState<{ all: Notice[]; reads: string } | null>(null); // the messages you're swiping through
   // Pilot mode: Ultron drives the PC; the server owns it, so this only mirrors and switches it.
   const [pilot, setPilot] = useState('');
   // On a phone, Pilot works in other apps (lib/pilot.ts). It asks for support at every switch-on.
@@ -339,7 +342,7 @@ export function UltronPage() {
   const [scan, setScan] = useState(false); // reading the PC's link code
   const [sheet, setSheet] = useState<Sheet | null>(null);
   // Phone: something covers the whole screen, so the orb or humanoid behind it stops drawing (GPU, battery).
-  const covered = onPhone() && (vision || scan || showSettings || !!setup);
+  const covered = onPhone() && (vision || !!cards || scan || showSettings || !!setup);
   const coveredRef = useRef(covered);
   coveredRef.current = covered;
   const visionRef = useRef(false);
@@ -1046,6 +1049,16 @@ export function UltronPage() {
         abortRef.current = null;
         return go('idle');
       }
+      if (onPhone() && !visionRef.current && !replyWaits() && pileCommand(text)) {
+        const said = await openPile();
+        if (runId !== runIdRef.current) return;
+        abortRef.current = null;
+        if (!said) return go('idle');
+        say({ role: 'ultron', text: said });
+        go('speaking');
+        await playBrowser(said, runId);
+        return runId === runIdRef.current ? resume() : undefined;
+      }
       // Your notifications; also the yes or no to a reply, so before anything else.
       const noticed = onPhone() && !visionRef.current ? await noticeCommand(text, isSynced()) : null;
       // A task you taught comes first: its name may read like a command ("open YouTube and…").
@@ -1545,6 +1558,22 @@ export function UltronPage() {
     else void startMic();
   }, [interrupt, resume, startMic, stopMic]);
 
+  /** Opens the pile, or resolves to why not. */
+  const openPile = async (): Promise<string> => {
+    const got = await notices().catch(() => 'I can’t read notifications on this phone.');
+    if (typeof got === 'string') return got;
+    const all = pile(got);
+    if (!all.length) return 'No messages wait for an answer.';
+    const reads = await reader();
+    if (!reads) {
+      setSetup('start');
+      return 'To write replies I need an AI: add a free key, or use Gemma on this phone.';
+    }
+    phoneEarsRef.current = false;
+    setSheet(null);
+    setCards({ all, reads });
+    return '';
+  };
   const ask = (t: string) => {
     interrupt();
     stopEars();
@@ -1571,7 +1600,7 @@ export function UltronPage() {
     window.addEventListener('offline', warm);
     return () => window.removeEventListener('offline', warm);
   }, [link, setup]);
-  const quiet = phase === 'idle' && !flying && !(pilotCard || support || vision || sheet || showSettings || scan || setup);
+  const quiet = phase === 'idle' && !flying && !(cards || pilotCard || support || vision || sheet || showSettings || scan || setup);
   const [news, setNews] = useState<Notes | null>(null); // once after an update
   const updates = useUpdate(quiet && !news);
   useEffect(() => {
@@ -1580,8 +1609,8 @@ export function UltronPage() {
   const showNews = !!news && quiet && !updates.open;
   const closeNews = () => (notesSeen(updates.mine), setNews(null));
   const goSettings = (page: SettingsPage | null) => (page ? setSettingsPage(page) : setShowSettings(false));
-  useBack(onPhone() && (updates.open || showNews || !!pilotCard || support || vision || !!sheet || showSettings || scan || !!setup), () =>
-    updates.open ? updates.close() : showNews ? closeNews() : support ? closeSupport() : pilotCard ? setPilotCard(null) : scan ? setScan(false) : setup === 'start' ? closeSetup() : setup ? setSetup('start') : showSettings ? goSettings(pageBefore(settingsPage)) : sheet ? setSheet(null) : setVision(false),
+  useBack(onPhone() && (!!cards || updates.open || showNews || !!pilotCard || support || vision || !!sheet || showSettings || scan || !!setup), () =>
+    cards ? setCards(null) : updates.open ? updates.close() : showNews ? closeNews() : support ? closeSupport() : pilotCard ? setPilotCard(null) : scan ? setScan(false) : setup === 'start' ? closeSetup() : setup ? setSetup('start') : showSettings ? goSettings(pageBefore(settingsPage)) : sheet ? setSheet(null) : setVision(false),
   );
 
   useEffect(() => {
@@ -2720,6 +2749,16 @@ export function UltronPage() {
         </div>
       )}
       <UpdateSheet s={updates} />
+      {cards && (
+        <PhonePile
+          all={cards.all}
+          reads={cards.reads}
+          me={settings.callMe}
+          lang={settings.lang}
+          onNoBrain={() => (setCards(null), setSetup('start'))}
+          onExit={() => setCards(null)}
+        />
+      )}
       {showNews && <WhatsNew notes={news} onClose={closeNews} />}
     </div>
   );

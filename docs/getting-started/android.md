@@ -198,6 +198,16 @@ When your PC is linked, it gets the commands. Add "on my phone" to do them on th
 2. Ultron reads the newest five. Say "Any messages from Ravi?" or "Read my WhatsApp messages" to hear only those.
 3. Say "Reply to Ravi that I'm on my way". Ultron repeats the message and the name. Say "Yes" or tap **Send it**, and only then it is sent.
 
+### Answer them all
+
+Say "Handle my messages". An AI writes a reply to each chat, and you swipe:
+
+- **Right** sends it. You have four seconds to press **Undo**.
+- **Left** skips it.
+- Tap the reply to change it.
+
+If only you know the answer, Ultron asks. Say it in a few words and it writes the message.
+
 You can answer a message as long as it is still in your notifications. Login codes, and anything from bank and password apps, are never read aloud.
 
 If Android says "Restricted setting": open Android's **Settings > Apps > Ultron**, tap the three dots at the top right, then **Allow restricted settings**.
@@ -242,7 +252,7 @@ Ultron never learns passwords, codes or card numbers.
 - What you ask goes only to the AI you chose. With Gemma it stays on the phone.
 - Web searches go to DuckDuckGo or Wikipedia, news to Google News, and your city to Open-Meteo.
 - Pilot sends the words on your screen to your AI. Card numbers and one-time codes are hidden first.
-- Your notifications are read by the phone itself, only when you ask. No AI sees them and nothing is stored.
+- Your notifications are read by the phone itself, only when you ask. No AI sees them and nothing is stored, unless you say "Handle my messages": then the AI you connected reads those messages to write the replies.
 - Speech is turned into text by your phone's own speech service.
 - Your keys are stored encrypted on the phone and go only to their own AI service.
 

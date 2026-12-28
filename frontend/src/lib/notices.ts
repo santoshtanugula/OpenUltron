@@ -4,7 +4,7 @@
  */
 import { invoke } from '@tauri-apps/api/core';
 
-type Notice = { key: string; app: string; who: string; text: string; code: boolean; chat: boolean; canReply: boolean };
+export type Notice = { key: string; app: string; who: string; text: string; code: boolean; chat: boolean; canReply: boolean; group?: boolean; said?: { who: string; text: string }[] };
 type Ask = { do: 'read'; chats: boolean; from: string } | { do: 'reply'; to: string; text: string };
 
 // Not \W: that also strips Hindi letters.
@@ -76,7 +76,7 @@ export const replyWaits = (): boolean => !!waiting;
 /** "Stop" and "cancel" silence Ultron before anything else hears them: they are a no as well. */
 export const dropReply = (): void => void (waiting = null);
 
-async function notices(): Promise<Notice[] | string> {
+export async function notices(): Promise<Notice[] | string> {
   for (let i = 0; ; i++) {
     const got = await invoke<{ state: string; items: Notice[] }>('plugin:ultronnotice|list');
     if (got.state === 'ready') return got.items;
