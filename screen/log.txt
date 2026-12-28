@@ -1,0 +1,14 @@
+clicked
+## 1-first "How long was I on Clock today?" => Speaking / Android has to allow that first. Choose Ultron on the page I opened, switch it on, then ask me again. || chips -
+tapped Ultron
+no Permit usage access on screen: Usage access / Navigate up / Search / More options / Digital Wellbeing / Digital Wellbeing / Allowed / Google / Google / Allowed / Google Play services / Google Play services / Allowed / Ultron / Ultron / Not allowed
+appop: No operations.
+Default mode: default
+FALLBACK
+## 3-clock "How long was I on Clock today?" => Speaking / You were on Clock for 1 minute today. || chips -
+## 4-settings "how much time did I spend on Settings" => Tap the core to talk / You were on Settings for 2 minutes today. || chips -
+## 5-all "What's my screen time?" => Speaking / Your screen time today is 5 minutes. The most: Settings 2 minutes, Clock 1 minute. || chips -
+## 6-yesterday "What's my screen time yesterday?" => Tap the core to talk / I see no screen time yesterday. || chips -
+## 7-never "how long was I on Chrome today" => Tap the core to talk / You didn't use Chrome today. || chips -
+## 8-none "how long was I on Nosuchapp" => Tap the core to talk / You didn't use Chrome today. / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+## 9-dark "What's my screen time?" => Speaking / Your screen time today is 5 minutes. The most: Settings 2 minutes, Clock 1 minute, Ultron 1 minute. || chips -
