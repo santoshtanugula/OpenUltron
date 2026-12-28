@@ -74,7 +74,15 @@ try {
   const text = Buffer.from(adb('logcat -d -s CHATGOT:I').match(/shared (\S+)/g)?.at(-1)?.slice(7) ?? '', 'base64').toString(); log('message: ' + text); const data = text.split('#')[1]?.trim() || sheetText; if (!data) throw new Error('nothing to send');
   // the other phone: nothing taught, words not bold, Ultron closed
   await pilot(true); await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronpilot|unlearn', { name: 'make the words bigger' })`); fresh(); adb('shell input keyevent 3'); adb('shell am force-stop com.ultron.phone'); await wait(3); bold();
-  adb(`shell "am start -a android.intent.action.VIEW -d 'http://10.0.2.2:8000/task.html#${data}' com.android.chrome"`); await wait(15); shot('8-page'); await tap('No thanks'); await wait(3); shot('8-page'); await tap('Open in Ultron'); await wait(25); ws = null; await attach(); log(await click('Later')); await sheet('9-got'); log(await click('Keep it')); await wait(2); await sheet('10-kept');
+  const page = async (code, tap) => { // Chrome's own page, touched like a finger does
+    adb('forward tcp:9333 localabstract:chrome_devtools_remote'); const t = (await (await fetch('http://127.0.0.1:9333/json')).json()).find((x) => x.url.includes('task.html')); if (!t) throw new Error('page not open');
+    const w = new WebSocket(t.webSocketDebuggerUrl); await new Promise((r) => (w.onopen = r)); let n = 0; const ask = (method, params) => new Promise((r) => { const i = ++n; const f = (m) => { const j = JSON.parse(m.data); if (j.id === i) { w.removeEventListener('message', f); r(j.result); } }; w.addEventListener('message', f); w.send(JSON.stringify({ id: i, method, params })); });
+    const v = (await ask('Runtime.evaluate', { expression: code, returnByValue: true })).result?.value; await wait(2); if (tap) shot('8-page-end');
+    if (tap) { const [x, y] = (await ask('Runtime.evaluate', { expression: tap, returnByValue: true })).result.value; for (const type of ['touchStart', 'touchEnd']) void ask('Input.dispatchTouchEvent', { type, touchPoints: type === 'touchStart' ? [{ x, y }] : [] }); await wait(1); }
+    w.close(); return v; };
+  for (let i = 0; i < 6; i++) { adb(`shell "am start -a android.intent.action.VIEW -d 'http://10.0.2.2:8000/task.html#${data}' com.android.chrome"`); await wait(20); if (i === 0) await tap('No thanks'); try { log('page says: ' + String(await page('document.body.innerText')).replace(/\n+/g, ' / ')); break; } catch (e) { log('chrome: ' + e.message); } }
+  shot('8-page'); await page(`document.getElementById('go').scrollIntoView({ block: 'center' })`, `(() => { const r = document.getElementById('go').getBoundingClientRect(); return [r.x + r.width / 2, r.y + r.height / 2]; })()`); await wait(3); shot('8-after');
+  await wait(25); ws = null; await attach(); log(await click('Later')); await sheet('9-got'); log(await click('Keep it')); await wait(2); await sheet('10-kept');
   await pilot(true); await wait(3); teaching = true; await say('11-do', 'make the words bigger', 14); bars(8); shot('12-asks'); await bar('Yes'); await wait(6); shot('13-done'); bars(4); bold(); await wait(6); await again(); await sheet('14-back');
   // again: already bold. And no to the question
   await say('15-again', 'make the words bigger', 16); bars(3); fresh(); await wait(4); await again(); await say('16-no', 'make the words bigger', 45); bars(3); bold();
