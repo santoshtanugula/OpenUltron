@@ -47,16 +47,11 @@ const head = async () => log('says: ' + String(await ev(`document.querySelector(
 const again = async () => { if (ws && ws.readyState !== 1) await attach(); };
 const until = async (t, s) => { for (let i = 0; i < s; i++) { if (adb('shell dumpsys activity activities').includes('RingActivity')) break; await wait(1); } };
 try {
-  adb('logcat -G 16M'); adb('logcat -c'); adb('shell settings put secure voice_recognition_service com.example.chat/.Ears'); adb('shell pm grant com.ultron.phone android.permission.RECORD_AUDIO'); await wait(60);
+  adb('logcat -G 16M'); adb('logcat -c'); adb('shell pm grant com.ultron.phone android.permission.RECORD_AUDIO'); await wait(60);
   adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); await wait(2);
-  // the first time: Android asks
-  await say('1-first', 'Ring me in 40 seconds to call the bank', 4); await press('Allow'); await wait(2); await head(); shot('2-set'); alarms();
-  adb('shell locksettings set-pin 1234'); adb('shell input keyevent 26'); await wait(3); log('awake: ' + adb('shell dumpsys power').match(/mWakefulness=\w+/)?.[0]);
-  await until('', 60); await wait(4); shot('3-locked'); front(); notes(); sound(); log('awake: ' + adb('shell dumpsys power').match(/mWakefulness=\w+/)?.[0]);
-  hear('bye'); await tap('Answer'); await wait(3); shot('4-pin'); front(); adb('shell input text 1234'); adb('shell input keyevent 66'); await wait(8); await again(); await head(); shot('5-talking'); front(); sound(); await wait(12); await head(); shot('6-over');
+  await say('1-first', 'Ring me in 40 seconds to call the bank', 4); await press('Allow'); await wait(3); await head(); shot('2-set'); alarms(); await say('2-cancel', 'cancel all my calls', 4); alarms();
   // while another app is open
-  adb('shell locksettings clear --old 1234');
-  await say('7-in-use', 'Call me in 30 seconds', 3); adb('shell am start -a android.settings.SETTINGS'); await wait(34); shot('8-strip'); front(); notes(); await tap('Answer'); await wait(6); await again(); await head(); shot('9-talking'); log(await click('Hang up')); await wait(2); await head();
+  await say('7-in-use', 'Call me in 30 seconds', 3); adb('shell am start -a android.settings.SETTINGS'); await wait(31); shot('8-strip'); front(); notes(); await tap('Answer'); await wait(6); await again(); await head(); shot('9-talking'); log(await click('Hang up')); await wait(2); await head();
   // decline, and nobody there
   await say('10-decline', 'ring me in 30 seconds', 3); adb('shell input keyevent 26'); await until('', 45); await wait(4); shot('11-ring'); await tap('Decline'); await wait(3); notes(); sound(); front();
   adb('shell input keyevent 224'); adb('shell wm dismiss-keyguard'); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(4); await again();
@@ -69,5 +64,11 @@ try {
   // Ultron closed; and after a restart
   adb('root'); await wait(3); alarms(); log(adb('shell am broadcast -a android.intent.action.BOOT_COMPLETED -p com.ultron.phone').trim()); await wait(3); alarms();
   adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(3); await again(); await say('19-closed', 'ring me in 40 seconds to check the oven', 3); adb('shell input keyevent 3'); await wait(1); adb('shell am kill com.ultron.phone'); await wait(2); try { log('running: ' + adb('shell pidof com.ultron.phone')); } catch { log('app is closed'); } adb('shell input keyevent 26'); await until('', 60); await wait(5); shot('20-closed-ring'); await tap('Answer'); await wait(25); await attach(); await head(); shot('21-closed-talk'); await wait(10); await head();
+  adb('shell input keyevent 3'); await wait(1); ws = null; await wait(10); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(5); await attach(); log(await click('Hang up')); await wait(2);
+  // locked with a PIN
+  await say('30-lock', 'ring me in 60 seconds to call the bank', 4);
+  adb('shell locksettings set-pin 1234'); adb('shell input keyevent 26'); await wait(3); log('awake: ' + adb('shell dumpsys power').match(/mWakefulness=\w+/)?.[0]);
+  await until('', 90); await wait(4); shot('31-locked'); front(); notes(); sound(); log('awake: ' + adb('shell dumpsys power').match(/mWakefulness=\w+/)?.[0]);
+  await tap('Answer'); await wait(12); shot('32-pin'); front(); adb('shell input text 1234'); adb('shell input keyevent 66'); await wait(15); await again(); await head(); shot('33-talking'); front(); sound(); await wait(12); await head(); shot('34-over');
 } catch (e) { log('STOPPED ' + e.stack); try { shot('99-stopped'); } catch {} }
 logcat(); process.exit(0);

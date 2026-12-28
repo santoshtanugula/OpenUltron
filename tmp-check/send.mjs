@@ -56,13 +56,15 @@ try {
   adb('logcat -G 16M'); adb('logcat -c'); adb('shell "echo \'chrome --disable-fre --no-default-browser-check --no-first-run\' > /data/local/tmp/chrome-command-line"'); adb('shell am set-debug-app --persistent com.android.chrome'); await wait(60);
   // where the buttons are, before Pilot is on
   adb('shell am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.android.settings'); await wait(6); 
-  const size = adb('shell wm size').match(/(\d+)x(\d+)/).slice(1).map(Number); const flick = async () => { adb(`shell input swipe ${size[0] / 2} ${size[1] * 0.75} ${size[0] / 2} ${size[1] * 0.35} 900`); await wait(3); };
-  await flick(); const a = await at('Display'); adb(`shell input tap ${a.join(' ')}`); await wait(5); const b = await at('Display size and text'); adb(`shell input tap ${b.join(' ')}`); await wait(5); const c = await at('Bold text'); shot('0-settings');
+  const [W, H] = adb('shell wm size').match(/(\d+)x(\d+)/).slice(1).map(Number); const path = []; // what a finger does, to do it again while Pilot watches
+  const flick = async () => { adb(`shell input swipe ${W / 2} ${Math.round(H * 0.7)} ${W / 2} ${Math.round(H * 0.45)} 1200`); await wait(3); };
+  const go = async (t) => { for (let i = 0; i < 9; i++) { const p = await at(t); if (p && p[1] > H * 0.2 && p[1] < H * 0.85) { path.push(p); adb(`shell input tap ${p.join(' ')}`); await wait(5); return; } path.push('flick'); await flick(); } throw new Error('no ' + t); };
+  await go('Display'); shot('0-display'); await go('Display size and text'); await go('Bold text'); shot('0-settings'); bold(); log('path ' + JSON.stringify(path)); adb('shell settings put secure font_weight_adjustment 0'); await wait(3);
   adb('shell am force-stop com.android.settings'); adb('shell input keyevent 3'); bold();
   await pilot(true); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); await wait(2);
   // teach it
   await say('1-teach', 'Let me teach you to make the words bold', 5); bars(); adb('shell am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.android.settings'); await wait(9); shot('2-ready'); bars();
-  await flick(); adb(`shell input tap ${a.join(' ')}`); await wait(6); adb(`shell input tap ${b.join(' ')}`); await wait(6); adb(`shell input tap ${c.join(' ')}`); await wait(6); shot('3-steps'); bars(); await bar('Done'); await wait(6); await again(); bold();
+  for (const p of path) { if (p === 'flick') await flick(); else { adb(`shell input tap ${p.join(' ')}`); await wait(6); } } shot('3-steps'); bars(); await bar('Done'); await wait(6); await again(); bold();
   log(String(await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronpilot|lessons').then(JSON.stringify)`)));
   // send it
   log(await click('Pilot')); await wait(2); await ev(`document.querySelector('.ph-lessons summary')?.click()`); await wait(1); await ev(`document.querySelector('.ph-pilot')?.scrollTo(0, 9999)`); await wait(2); shot('4-list'); log(await click('Send')); await wait(2); await sheet('5-send'); log(await click('Choose')); await wait(5); shot('6-share'); await tap('Chat with Mom'); await wait(4); shot('7-chat');

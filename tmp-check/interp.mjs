@@ -39,8 +39,9 @@ const back = async () => { adb('shell am start -n com.ultron.phone/.MainActivity
 const got = () => log('chat app got: ' + adb('logcat -d -s CHATGOT:I').split('\n').filter((l) => l.includes('to ')).join(' | '));
 
 import { spawnSync } from 'node:child_process';
-const hear = (t) => adb(`shell am broadcast -n 'com.example.chat/.Ears\\$Hear' --es b ${Buffer.from(t).toString('base64')}`);
-const heardLog = () => log('phone: ' + adb('logcat -d -s CHATGOT:I').split('\n').filter((l) => l.includes('ears ')).map((l) => l.split('CHATGOT')[1]).join(' | '));
+const EARS = `(() => { window.__lines ??= []; window.__heard = []; const real = window.ipc; if (window.__earsOn) return 'ears on'; window.__earsOn = 1; const mine = { postMessage: (d) => { let m; try { m = JSON.parse(d); } catch {} if (m?.cmd !== 'plugin:ultronvoice|listen') return real.postMessage(d); window.__heard.push(m.payload?.lang + ' names ' + m.payload?.names); setTimeout(() => window.__TAURI_INTERNALS__.runCallback(m.callback, { text: window.__lines.shift() ?? '' }), 2500); } }; try { window.ipc = mine; } catch {} return window.ipc === mine ? 'ears on' : 'ears not on'; })()`;
+const hear = (t) => ev(`(window.__lines ??= []).push(${JSON.stringify(t)})`);
+const heardLog = async () => log('phone: ' + await ev(`(window.__heard ?? []).join(' | ')`));
 // The AI: Google's Gemma on the test machine, asked by this script for the page.
 const MODEL = process.env.MODEL;
 const ASK = `window.__q = []; window.__real ??= window.fetch; window.fetch = (u, o) => { if (!String(u.url ?? u).includes('openrouter.ai')) return window.__real(u, o); return new Promise((r) => window.__q.push({ b: o.body, r: (t) => r(new Response('data: ' + JSON.stringify({ choices: [{ delta: { content: t } }] }) + '\\n\\ndata: [DONE]\\n')) })); }; 'ok'`;
@@ -49,20 +50,20 @@ const serve = setInterval(async () => { if (busy || !ws) return; busy = true; tr
 const halves = async (n) => { log(`## ${n}: ` + String(await ev(`[...document.querySelectorAll('.pi-half')].map((h) => h.className.replace('pi-half ', '') + ': ' + h.querySelector('.pi-text').innerText + ' <' + (h.querySelector('.pi-mic').ariaLabel) + '>').join(' || ') + ' || note ' + (document.querySelector('.pi-note')?.innerText ?? '-')`)).replace(/\n+/g, ' / ')); shot(n); };
 const by = (label) => ev(`(() => { const b = [...document.querySelectorAll('.pi button')].find((b) => (b.ariaLabel || b.innerText).startsWith(${JSON.stringify(label)})); b?.click(); return b ? 'clicked ${label}' : 'missing ${label}'; })()`);
 try {
-  adb('logcat -G 16M'); adb('logcat -c'); adb('shell settings put secure voice_recognition_service com.example.chat/.Ears'); adb('shell pm grant com.ultron.phone android.permission.RECORD_AUDIO'); await wait(60);
+  adb('logcat -G 16M'); adb('logcat -c'); adb('shell pm grant com.ultron.phone android.permission.RECORD_AUDIO'); await wait(60);
   adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); await wait(2);
   log('voices: ' + await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronvoice|voices', { langs: ['en-US','hi-IN','te-IN','ta-IN','kn-IN','ml-IN','mr-IN','bn-IN','gu-IN','pa-IN','ur-PK','es-ES','fr-FR','ja-JP','zh-CN','ar-SA','sk-SK'] }).then((r) => r.langs.join(), String)`));
   await ev(`(() => { const l = JSON.parse(localStorage.getItem('ultron.phone') || '{}'); localStorage.setItem('ultron.phone', JSON.stringify({ ...l, openrouter: 'sk-or-made-up-key-for-a-test-0000000000' })); return 'ok'; })()`);
-  adb('shell am force-stop com.ultron.phone'); await wait(2); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); log(await ev(ASK)); await wait(1); shot('0-home');
+  adb('shell am force-stop com.ultron.phone'); await wait(2); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); log(await ev(ASK)); log(await ev(EARS)); await wait(1); shot('0-home');
   await say('1-open', 'Hindi interpreter', 6); await halves('2-ready');
-  hear('Two tickets to Jaipur, please. How much is it?'); hear('दो टिकट के आठ सौ चालीस रुपये हुए। गाड़ी प्लेटफार्म नंबर तीन से जाएगी।'); hear('Thank you. Where can I get some tea?');
+  await hear('Two tickets to Jaipur, please. How much is it?'); await hear('दो टिकट के आठ सौ चालीस रुपये हुए। गाड़ी प्लेटफार्म नंबर तीन से जाएगी।'); await hear('Thank you. Where can I get some tea?');
   log(await by('Speak English')); await wait(1.5); await halves('3-listening'); await wait(3); await halves('4-thinking');
   for (let i = 5; i < 12; i++) { await wait(8); await halves(i + '-talk'); }
-  heardLog(); await wait(10); await halves('12-quiet');
+  await heardLog(); await wait(10); await halves('12-quiet');
   log(await by('Their language')); await wait(2); shot('13-pick'); log(await by('தமிழ்')); await wait(2); await halves('14-tamil');
-  hear('My son is allergic to peanuts. Is there any in this dish?'); log(await by('Speak English')); await wait(25); await halves('15-tamil'); await wait(10);
-  adb('shell am broadcast -n com.example.chat/.Ears\\\\$Hear --es b x || true'); log(await by('Speak English')); await wait(1); adb('shell input keyevent 3'); await wait(4); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(3); await halves('16-came-back');
+  await hear('My son is allergic to peanuts. Is there any in this dish?'); log(await by('Speak English')); await wait(25); await halves('15-tamil'); await wait(10);
+  log(await by('Speak English')); await wait(1); adb('shell input keyevent 3'); await wait(4); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(3); await halves('16-came-back');
   adb('shell input keyevent 4'); await wait(3); log('after back: ' + await ev(`document.querySelectorAll('.pi').length + ' ' + document.querySelector('.ph-say')?.innerText`)); shot('17-closed');
-  adb('shell settings put secure voice_recognition_service com.example.chat/.Nothing'); heardLog();
+  await heardLog();
 } catch (e) { log('STOPPED ' + e.stack); try { shot('99-stopped'); } catch {} }
 clearInterval(serve); logcat(); process.exit(0);
