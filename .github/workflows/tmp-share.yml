@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: true
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: interp, res: interp3, q: quality, ref: 5406363efa410f4e65ac50ac6718ed41613fbdc8 }, { name: ring, res: ring2, ref: e9960f6b8132cc9f8f44ecc1616357ae084867df }, { name: send, res: send4, ref: ce9cc44d1beede847c6e37fcf837eabb5aaf1789 }, { name: pile, res: pile3, q: quality-pile, ref: ceed19330d082a8e0f344b5e463e1bf53207421c } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: interp, res: interp4, q: quality, ref: 5406363efa410f4e65ac50ac6718ed41613fbdc8 }, { name: send, res: send5, ref: c128a7516baad071af5cc3aca9e8a53c8f4379a9 }, { name: pile, res: pile4, q: quality-pile, ref: 171d5c29cfc05ea77ce7883d9a2401118283d03b } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }

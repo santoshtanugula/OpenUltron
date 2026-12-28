@@ -53,7 +53,7 @@ const again = async () => { if (!ws || ws.readyState !== 1) { await attach(); } 
 const pack = (name, rows) => deflateRawSync(Buffer.from([['1', name].join('\u001f'), ...rows.map((r) => Array.from({ length: 10 }, (_, i) => r[i] ?? '').join('\u001f'))].join('\u001e'))).toString('base64url');
 const link = async (data) => { adb(`shell "am start -a android.intent.action.VIEW -d 'ultron://task/${data}'"`); await wait(5); await again(); };
 try {
-  adb('logcat -G 16M'); adb('logcat -c'); adb('shell "echo \'chrome --disable-fre --no-default-browser-check --no-first-run\' > /data/local/tmp/chrome-command-line"'); adb('shell am set-debug-app --persistent com.android.chrome'); await wait(60);
+  adb('logcat -G 16M'); adb('logcat -c'); adb('shell "echo \'chrome --disable-fre --no-default-browser-check --no-first-run\' > /data/local/tmp/chrome-command-line"'); adb('shell am set-debug-app --persistent com.android.chrome'); adb('shell wm density 120'); await wait(60);
   // where the buttons are, before Pilot is on
   adb('shell am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.android.settings'); await wait(6); 
   const [W, H] = adb('shell wm size').match(/(\d+)x(\d+)/).slice(1).map(Number); const path = []; // what a finger does, to do it again while Pilot watches
@@ -63,7 +63,7 @@ try {
   adb('shell am force-stop com.android.settings'); adb('shell input keyevent 3'); bold();
   await pilot(true); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); await wait(2);
   // teach it
-  await say('1-teach', 'Let me teach you to make the words bold', 5); bars(); adb('shell am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.android.settings'); await wait(9); shot('2-ready'); bars();
+  log(await click('Later')); await say('1-teach', 'Let me teach you to make the words bold', 5); bars(); adb('shell am start -a android.intent.action.MAIN -c android.intent.category.LAUNCHER com.android.settings'); await wait(9); shot('2-ready'); bars();
   for (const p of path) { if (p === 'flick') await flick(); else { adb(`shell input tap ${p.join(' ')}`); await wait(6); } } shot('3-steps'); bars(); await bar('Done'); await wait(6); await again(); bold();
   log(String(await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronpilot|lessons').then(JSON.stringify)`)));
   // send it
@@ -71,7 +71,7 @@ try {
   const text = Buffer.from(adb('logcat -d -s CHATGOT:I').match(/shared (\S+)/g)?.at(-1)?.slice(7) ?? '', 'base64').toString(); log('message: ' + text); const data = text.split('#')[1];
   // the other phone: nothing taught, words not bold, Ultron closed
   await pilot(true); await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronpilot|unlearn', { name: 'make the words bold' })`); adb('shell settings put secure font_weight_adjustment 0'); adb('shell am force-stop com.android.settings'); adb('shell am force-stop com.ultron.phone'); await wait(3); bold();
-  adb(`shell "am start -a android.intent.action.VIEW -d 'http://10.0.2.2:8000/task.html#${data}' com.android.chrome"`); await wait(15); shot('8-page'); await tap('Open in Ultron'); await wait(25); ws = null; await attach(); log(await click('Later')); await sheet('9-got'); log(await click('Keep it')); await wait(2); await sheet('10-kept');
+  adb(`shell "am start -a android.intent.action.VIEW -d 'http://10.0.2.2:8000/task.html#${data}' com.android.chrome"`); await wait(15); shot('8-page'); await tap('No thanks'); await wait(3); shot('8-page'); await tap('Open in Ultron'); await wait(25); ws = null; await attach(); log(await click('Later')); await sheet('9-got'); log(await click('Keep it')); await wait(2); await sheet('10-kept');
   await pilot(true); await wait(3); await say('11-do', 'make the words bold', 14); bars(8); shot('12-asks'); await bar('Yes'); await wait(6); shot('13-done'); bars(4); bold(); await wait(6); await again(); await sheet('14-back');
   // again: already bold. And no to the question
   await say('15-again', 'make the words bold', 16); bars(3); adb('shell settings put secure font_weight_adjustment 0'); await wait(4); await again(); await say('16-no', 'make the words bold', 45); bars(3); bold();

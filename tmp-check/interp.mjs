@@ -53,8 +53,7 @@ try {
   adb('logcat -G 16M'); adb('logcat -c'); adb('shell pm grant com.ultron.phone android.permission.RECORD_AUDIO'); await wait(60);
   adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); await wait(2);
   log('voices: ' + await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronvoice|voices', { langs: ['en-US','hi-IN','te-IN','ta-IN','kn-IN','ml-IN','mr-IN','bn-IN','gu-IN','pa-IN','ur-PK','es-ES','fr-FR','ja-JP','zh-CN','ar-SA','sk-SK'] }).then((r) => r.langs.join(), String)`));
-  await ev(`(() => { const l = JSON.parse(localStorage.getItem('ultron.phone') || '{}'); localStorage.setItem('ultron.phone', JSON.stringify({ ...l, openrouter: 'sk-or-made-up-key-for-a-test-0000000000' })); return 'ok'; })()`);
-  adb('shell am force-stop com.ultron.phone'); await wait(2); adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach(); log(await click('Later')); log(await ev(ASK)); log(await ev(EARS)); await wait(1); shot('0-home');
+  await ev(`localStorage.setItem('ultron.phone', JSON.stringify({ ...JSON.parse(localStorage.getItem('ultron.phone') ?? '{}'), openrouter: 'sk-or-made-up' })); location.reload()`); await wait(12); log(await click('Later')); log(await ev(ASK)); log(await ev(EARS)); await wait(1); shot('0-home');
   await say('1-open', 'Hindi interpreter', 6); await halves('2-ready');
   await hear('Two tickets to Jaipur, please. How much is it?'); await hear('दो टिकट के आठ सौ चालीस रुपये हुए। गाड़ी प्लेटफार्म नंबर तीन से जाएगी।'); await hear('Thank you. Where can I get some tea?');
   log(await by('Speak English')); await wait(1.5); await halves('3-listening'); await wait(3); await halves('4-thinking');
