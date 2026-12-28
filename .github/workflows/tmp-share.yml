@@ -5,7 +5,7 @@ jobs:
   run:
     runs-on: ubuntu-latest
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: notice, res: notice5, ref: e69c6523c78b5db1c45e1b1122f98d50ad847ea4 }, { name: call, res: call4, ref: a0118706a39b61a669ee453273c85d0d3b7fb37a } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: notice, res: notice6, ref: e69c6523c78b5db1c45e1b1122f98d50ad847ea4 }, { name: call, res: call5, ref: a0118706a39b61a669ee453273c85d0d3b7fb37a } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
@@ -31,7 +31,9 @@ jobs:
           api-level: 34
           target: google_apis
           arch: x86_64
+          cores: 4
           ram-size: 7168M
+          emulator-options: -no-window -gpu swiftshader_indirect -noaudio -no-boot-anim -camera-back none -skin 720x1560 -dpi-device 280
           disk-size: 12288M
           script: |
             bash t/tmp-check/chat/build.sh

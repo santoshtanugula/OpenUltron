@@ -37,7 +37,7 @@ const msg = async (id, who, text) => { adb(`shell "am start -n com.example.chat/
 const back = async () => { adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(3); };
 const got = () => log('chat app got: ' + adb('logcat -d -s CHATGOT:I').split('\n').filter((l) => l.includes('to ')).join(' | '));
 try {
-  adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm size 720x1560'); adb('shell wm density 280'); await wait(75);
+  adb('logcat -G 16M'); adb('logcat -c'); await wait(60);
   let raw = 0;
   const contact = (who, nums) => { adb('shell content insert --uri content://com.android.contacts/raw_contacts --bind account_type:n: --bind account_name:n:'); raw++;
     adb(`shell "content insert --uri content://com.android.contacts/data --bind raw_contact_id:i:${raw} --bind mimetype:s:vnd.android.cursor.item/name --bind data1:s:'${who}'"`);
@@ -55,5 +55,6 @@ try {
   await home(); await say('10-mom', 'Call Mom'); await say('11-yes', 'yes', 4); await press('Allow'); await wait(12); shot('12-calling'); front(); calls();
   adb('shell input keyevent 6'); await wait(3); await home(); await say('13-text', "Text Mom that I'm late, are you home?"); await wait(8); shot('14-text'); front();
 } catch (e) { log('STOPPED ' + e.stack); try { shot('99-stopped'); } catch {} }
+try { log('slow: ' + adb('logcat -d -b events').split('\n').filter((l) => /am_anr/.test(l)).join('\n')); } catch {}
 logcat();
 process.exit(0);
