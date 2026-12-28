@@ -1,0 +1,25 @@
+Display is at 60,546,164,567
+Display is at 60,386,164,407
+Display size and text is at 18,581,155,602
+Display size and text is at 18,420,155,441
+Bold text is at 18,620,77,622
+Bold text is at 18,462,77,483
+bold text is 300
+path ["flick",[112,396],"flick",[86,430],"flick",[47,472]]
+bold text is 0
+clicked
+missing: Later
+## 1-teach "Let me teach you to make the words bold" => Thinking / Let me teach you to make the words bold || chips -
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Settings > 1. Open Settings. Go ahead.
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again. > 1. Open Settings > 1. Open Settings. Go ahead. > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > I missed that tap. If it did something, undo it. Then press Tap and touch it again. > 2. Tap "Notifications, Notification history, conversations"
+Done at bar 9,30,311,101
+bold text is 0
+app went away
+--------- beginning of crash
+12-28 16:51:25.990  1742  1742 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 16:51:25.990  1742  1742 E AndroidRuntime: Process: com.google.android.googlequicksearchbox:interactor, PID: 1742
+12-28 16:51:25.990  1742  1742 E AndroidRuntime: DeadSystemException: The system died; earlier logs will point to the root cause
+
+"gone"
+script stopped
