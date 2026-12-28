@@ -1,0 +1,206 @@
+Display is at undefined
+Display is at 54,519,103,540
+Display size and text is at 18,581,155,602
+Display size and text is at 18,420,155,441
+Bold text is at 18,594,77,615
+Bold text is at 18,480,77,501
+bold text is 300
+path ["flick",[78,529],"flick",[86,430],"flick",[47,490]]
+bold text is 0
+clicked
+missing: Later
+## 1-teach "Let me teach you to make the words bold" => Thinking / Let me teach you to make the words bold || chips -
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+not responding: undefined
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+Done: no bar
+app went away
+--------- beginning of crash
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: FATAL EXCEPTION: ultron-hand
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: Process: com.ultron.phone, PID: 6305
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.accessibilityservice.AccessibilityServiceInfo.eventTypes' on a null object reference in method 'void com.ultron.phone.PilotService.listen(boolean)'
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at com.ultron.phone.PilotService.listen(PilotService.kt:205)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at com.ultron.phone.PilotService.learn$lambda$1(PilotService.kt:181)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at com.ultron.phone.PilotService$$ExternalSyntheticLambda11.run(D8$$SyntheticClass:0)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-28 15:23:12.302  6305  6351 F libc    : FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x704a979f7018)
+12-28 15:23:12.697  6305  6355 F libc    : FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x704d9f55f9e8)
+12-28 15:23:12.708  6305  6356 F libc    : FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x704d9f55f9e8)
+12-28 15:23:12.711  6305  6351 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6351 (Thread-2), pid 6305 (om.ultron.phone)
+12-28 15:23:14.276  6961  6961 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-28 15:23:14.276  6961  6961 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-28 15:23:14.277  6961  6961 F DEBUG   : Revision: '0'
+12-28 15:23:14.277  6961  6961 F DEBUG   : ABI: 'x86_64'
+12-28 15:23:14.277  6961  6961 F DEBUG   : Timestamp: 2026-12-28 15:23:13.131476515+0000
+12-28 15:23:14.277  6961  6961 F DEBUG   : Process uptime: 116s
+12-28 15:23:14.277  6961  6961 F DEBUG   : Cmdline: com.ultron.phone
+12-28 15:23:14.277  6961  6961 F DEBUG   : pid: 6305, tid: 6351, name: Thread-2  >>> com.ultron.phone <<<
+12-28 15:23:14.277  6961  6961 F DEBUG   : uid: 10192
+12-28 15:23:14.277  6961  6961 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-28 15:23:14.277  6961  6961 F DEBUG   : Abort message: 'FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x704a979f7018)'
+12-28 15:23:14.277  6961  6961 F DEBUG   :     rax 0000000000000000  rbx 0000704a92ced478  rcx 0000704db149a610  rdx 0000000000000006
+12-28 15:23:14.277  6961  6961 F DEBUG   :     r8  0000000000000000  r9  0000000000000000  r10 0000704a92ced480  r11 0000000000000217
+12-28 15:23:14.277  6961  6961 F DEBUG   :     r12 0000000000001000  r13 00000000000005c3  r14 00000000000018a1  r15 00000000000018cf
+12-28 15:23:14.277  6961  6961 F DEBUG   :     rdi 00000000000018a1  rsi 00000000000018cf
+12-28 15:23:14.277  6961  6961 F DEBUG   :     rbp 0000000000008a48  rsp 0000704a92ced470  rip 0000704db149a610
+12-28 15:23:14.277  6961  6961 F DEBUG   : 37 total frames
+12-28 15:23:14.277  6961  6961 F DEBUG   : backtrace:
+12-28 15:23:14.277  6961  6961 F DEBUG   :       #00 pc 0000000000061610  /apex/com.android.runtime/lib64/bionic/libc.so (abort+192) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.277  6961  6961 F DEBUG   :       #01 pc 00000000000633a0  /apex/com.android.runtime/lib64/bionic/libc.so (__fortify_fatal(char const*, ...)+160) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.277  6961  6961 F DEBUG   :       #02 pc 00000000000cdf4f  /apex/com.android.runtime/lib64/bionic/libc.so (HandleUsingDestroyedMutex(pthread_mutex_t*, char const*)+47) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.277  6961  6961 F DEBUG   :       #03 pc 00000000000cde14  /apex/com.android.runtime/lib64/bionic/libc.so (pthread_mutex_lock+132) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.277  6961  6961 F DEBUG   :       #04 pc 0000000000050115  /apex/com.android.vndk.v34/lib64/libc++.so (std::__1::mutex::lock()+5) (BuildId: 218ca89059ed1ba8c6bd1e3ac382f788)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #05 pc 000000000000d372  /vendor/lib64/egl/libEGL_emulation.so (EGLContext_t::deleteOnce(EGLContext_t*)+18) (BuildId: e943fbd05b8cb17a1a24a192657ba91f)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #06 pc 0000000000010f70  /vendor/lib64/egl/libEGL_emulation.so (eglDestroyContext+224) (BuildId: e943fbd05b8cb17a1a24a192657ba91f)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #07 pc 000000000000af4e  /vendor/lib64/egl/libEGL_emulation.so (eglDisplay::terminate()+62) (BuildId: e943fbd05b8cb17a1a24a192657ba91f)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #08 pc 000000000000ae4b  /vendor/lib64/egl/libEGL_emulation.so (eglDisplay::~eglDisplay()+11) (BuildId: e943fbd05b8cb17a1a24a192657ba91f)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #09 pc 00000000000d01d8  /apex/com.android.runtime/lib64/bionic/libc.so (__cxa_finalize+280) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #10 pc 00000000000c334e  /apex/com.android.runtime/lib64/bionic/libc.so (exit+14) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #11 pc 0000000000f5d639  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvNtNtCskCaQwJgfr5k_3std3sys4exit4exit+9)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #12 pc 0000000000f5c993  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvNtCskCaQwJgfr5k_3std7process4exit+19)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #13 pc 00000000008e7296  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvMs4_NtNtCslFucROq5a0B_3tao13platform_impl8platformINtB6_9EventLoopINtCs6CroUZeM9Tw_17tauri_runtime_wry7MessageNtCsjg6YauZfWH6_5tauri16EventLoopMessageEE3runNCINvB19_18make_event_handlerB1O_NCINvMse_NtB1Q_3appNtB3e_3App28make_run_event_loop_callbackNCNvMsh_B3e_INtB3e_7BuilderINtB19_3WryB1O_EE3run0E0E0ECs8pqgNbCsr9g_16ultron_phone_lib+118)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #14 pc 00000000009084ba  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvMs6_NtCslFucROq5a0B_3tao10event_loopINtB6_9EventLoopINtCs6CroUZeM9Tw_17tauri_runtime_wry7MessageNtCsjg6YauZfWH6_5tauri16EventLoopMessageEE3runNCINvBV_18make_event_handlerB1A_NCINvMse_NtB1C_3appNtB2Z_3App28make_run_event_loop_callbackNCNvMsh_B2Z_INtB2Z_7BuilderINtBV_3WryB1A_EE3run0E0E0ECs8pqgNbCsr9g_16ultron_phone_lib+74)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #15 pc 00000000008f0628  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvXsA_Cs6CroUZeM9Tw_17tauri_runtime_wryINtB6_3WryNtCsjg6YauZfWH6_5tauri16EventLoopMessageEINtCseK9rGj2LjZ2_13tauri_runtime7RuntimeBN_E3runNCINvMse_NtBP_3appNtB2n_3App28make_run_event_loop_callbackNCNvMsh_B2n_INtB2n_7BuilderBD_E3run0E0ECs8pqgNbCsr9g_16ultron_phone_lib+312)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #16 pc 000000000081a3a1  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvMse_NtCsjg6YauZfWH6_5tauri3appNtB6_3App3runNCNvMsh_B6_INtB6_7BuilderINtCs6CroUZeM9Tw_17tauri_runtime_wry3WryNtB8_16EventLoopMessageEE3run0ECs8pqgNbCsr9g_16ultron_phone_lib+817)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #17 pc 0000000000834f15  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvMsh_NtCsjg6YauZfWH6_5tauri3appINtB5_7BuilderINtCs6CroUZeM9Tw_17tauri_runtime_wry3WryNtB7_16EventLoopMessageEE3runCs8pqgNbCsr9g_16ultron_phone_lib+293)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #18 pc 000000000074ef4b  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvCs8pqgNbCsr9g_16ultron_phone_lib3run+971)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #19 pc 00000000007777f6  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvYNvCs8pqgNbCsr9g_16ultron_phone_lib3runINtNtNtCs1gUzm4VSGui_4core3ops8function6FnOnceuE9call_onceB4_+6)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #20 pc 0000000000903e66  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvXsl_NtNtCs1gUzm4VSGui_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNvCs8pqgNbCsr9g_16ultron_phone_lib3runEINtNtNtB9_3ops8function6FnOnceuE9call_onceB1b_+6)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #21 pc 000000000078514e  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvNvNtCskCaQwJgfr5k_3std9panicking12catch_unwind7do_callINtNtNtCs1gUzm4VSGui_4core5panic11unwind_safe16AssertUnwindSafeNvCs8pqgNbCsr9g_16ultron_phone_lib3runEuEB1X_+14)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #22 pc 00000000009b06aa  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (__rust_try+26)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #23 pc 000000000098ff6b  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvNtCskCaQwJgfr5k_3std5panic12catch_unwindINtNtNtCs1gUzm4VSGui_4core5panic11unwind_safe16AssertUnwindSafeNvCs8pqgNbCsr9g_16ultron_phone_lib3runEuEB1J_+27)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #24 pc 0000000000693519  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvCs8pqgNbCsr9g_16ultron_phone_lib11stop_unwindNvB2_3runuEB2_+9)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #25 pc 000000000074eb75  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvCs8pqgNbCsr9g_16ultron_phone_lib10__start_app+5)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #26 pc 0000000000bc4c4b  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0B9_+907)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #27 pc 0000000000be3332  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvNtNtCskCaQwJgfr5k_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEB1h_+18)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #28 pc 0000000000c15922  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNCNCINvNtNtCskCaQwJgfr5k_3std6thread9lifecycle15spawn_uncheckedNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEs_00B1a_+98)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #29 pc 0000000000bf0e90  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvXsl_NtNtCs1gUzm4VSGui_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNCINvNtNtCskCaQwJgfr5k_3std6thread9lifecycle15spawn_uncheckedNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEs_00EINtNtNtB9_3ops8function6FnOnceuE9call_onceB2k_+32)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #30 pc 0000000000c287c5  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvNvNtCskCaQwJgfr5k_3std9panicking12catch_unwind7do_callINtNtNtCs1gUzm4VSGui_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB6_6thread9lifecycle15spawn_uncheckedNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEs_00EuEB2R_+37)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #31 pc 0000000000c1834a  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (__rust_try+26)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #32 pc 0000000000c15298  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNCINvNtNtCskCaQwJgfr5k_3std6thread9lifecycle15spawn_uncheckedNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEs_0B18_+184)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #33 pc 0000000000befeee  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNSNvYNCINvNtNtCskCaQwJgfr5k_3std6thread9lifecycle15spawn_uncheckedNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEs_0INtNtNtCs1gUzm4VSGui_4core3ops8function6FnOnceuE9call_once6vtableB1d_+14)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #34 pc 0000000000f61a57  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvNvMs0_NtNtNtCskCaQwJgfr5k_3std3sys6thread4unixNtB7_6Thread3new12thread_start+439)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #35 pc 00000000000cd06a  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+58) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #36 pc 0000000000062d88  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+56) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:08.686   549  2541 I am_crash: [6305,0,com.ultron.phone,682114630,java.lang.NullPointerException,Attempt to read from field 'int android.accessibilityservice.AccessibilityServiceInfo.eventTypes' on a null object reference in method 'void com.ultron.phone.PilotService.listen(boolean)',PilotService.kt,205,0]
+12-28 15:23:14.311   549  6974 I am_crash: [549,0,com.ultron.phone,682114630,Native crash,Aborted,unknown,0,0]
+12-28 15:23:14.361   549  2697 I am_proc_died: [0,6305,com.ultron.phone,0,2]
+bold text is 0
+{"lessons":[]}
+clicked
+missing: Send
+## 5-send: Tap the core to talk / Good afternoon, sir || ULTRON / Standalone / Tap the core to talk / Good afternoon, sir / Ask about what you see / Pilot: I use your phone for you / Teach me a task / Plan my day / What’s in the news today? / Explain something new to me / Message Ultron / Pilot is a premium feature. You get it free. / One person builds this. If it helps you,
+missing: Choose
+no Chat with Mom on screen: Ultron keeps stopping / App info / Close app
+message: 
+app went away
+--------- beginning of crash
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: FATAL EXCEPTION: ultron-hand
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: Process: com.ultron.phone, PID: 6305
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: java.lang.NullPointerException: Attempt to read from field 'int android.accessibilityservice.AccessibilityServiceInfo.eventTypes' on a null object reference in method 'void com.ultron.phone.PilotService.listen(boolean)'
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at com.ultron.phone.PilotService.listen(PilotService.kt:205)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at com.ultron.phone.PilotService.learn$lambda$1(PilotService.kt:181)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at com.ultron.phone.PilotService$$ExternalSyntheticLambda11.run(D8$$SyntheticClass:0)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:958)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:99)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:205)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:294)
+12-28 15:23:08.665  6305  6500 E AndroidRuntime: 	at android.os.HandlerThread.run(HandlerThread.java:67)
+12-28 15:23:12.302  6305  6351 F libc    : FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x704a979f7018)
+12-28 15:23:12.697  6305  6355 F libc    : FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x704d9f55f9e8)
+12-28 15:23:12.708  6305  6356 F libc    : FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x704d9f55f9e8)
+12-28 15:23:12.711  6305  6351 F libc    : Fatal signal 6 (SIGABRT), code -1 (SI_QUEUE) in tid 6351 (Thread-2), pid 6305 (om.ultron.phone)
+12-28 15:23:14.276  6961  6961 F DEBUG   : *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-28 15:23:14.276  6961  6961 F DEBUG   : Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-28 15:23:14.277  6961  6961 F DEBUG   : Revision: '0'
+12-28 15:23:14.277  6961  6961 F DEBUG   : ABI: 'x86_64'
+12-28 15:23:14.277  6961  6961 F DEBUG   : Timestamp: 2026-12-28 15:23:13.131476515+0000
+12-28 15:23:14.277  6961  6961 F DEBUG   : Process uptime: 116s
+12-28 15:23:14.277  6961  6961 F DEBUG   : Cmdline: com.ultron.phone
+12-28 15:23:14.277  6961  6961 F DEBUG   : pid: 6305, tid: 6351, name: Thread-2  >>> com.ultron.phone <<<
+12-28 15:23:14.277  6961  6961 F DEBUG   : uid: 10192
+12-28 15:23:14.277  6961  6961 F DEBUG   : signal 6 (SIGABRT), code -1 (SI_QUEUE), fault addr --------
+12-28 15:23:14.277  6961  6961 F DEBUG   : Abort message: 'FORTIFY: pthread_mutex_lock called on a destroyed mutex (0x704a979f7018)'
+12-28 15:23:14.277  6961  6961 F DEBUG   :     rax 0000000000000000  rbx 0000704a92ced478  rcx 0000704db149a610  rdx 0000000000000006
+12-28 15:23:14.277  6961  6961 F DEBUG   :     r8  0000000000000000  r9  0000000000000000  r10 0000704a92ced480  r11 0000000000000217
+12-28 15:23:14.277  6961  6961 F DEBUG   :     r12 0000000000001000  r13 00000000000005c3  r14 00000000000018a1  r15 00000000000018cf
+12-28 15:23:14.277  6961  6961 F DEBUG   :     rdi 00000000000018a1  rsi 00000000000018cf
+12-28 15:23:14.277  6961  6961 F DEBUG   :     rbp 0000000000008a48  rsp 0000704a92ced470  rip 0000704db149a610
+12-28 15:23:14.277  6961  6961 F DEBUG   : 37 total frames
+12-28 15:23:14.277  6961  6961 F DEBUG   : backtrace:
+12-28 15:23:14.277  6961  6961 F DEBUG   :       #00 pc 0000000000061610  /apex/com.android.runtime/lib64/bionic/libc.so (abort+192) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.277  6961  6961 F DEBUG   :       #01 pc 00000000000633a0  /apex/com.android.runtime/lib64/bionic/libc.so (__fortify_fatal(char const*, ...)+160) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.277  6961  6961 F DEBUG   :       #02 pc 00000000000cdf4f  /apex/com.android.runtime/lib64/bionic/libc.so (HandleUsingDestroyedMutex(pthread_mutex_t*, char const*)+47) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.277  6961  6961 F DEBUG   :       #03 pc 00000000000cde14  /apex/com.android.runtime/lib64/bionic/libc.so (pthread_mutex_lock+132) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.277  6961  6961 F DEBUG   :       #04 pc 0000000000050115  /apex/com.android.vndk.v34/lib64/libc++.so (std::__1::mutex::lock()+5) (BuildId: 218ca89059ed1ba8c6bd1e3ac382f788)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #05 pc 000000000000d372  /vendor/lib64/egl/libEGL_emulation.so (EGLContext_t::deleteOnce(EGLContext_t*)+18) (BuildId: e943fbd05b8cb17a1a24a192657ba91f)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #06 pc 0000000000010f70  /vendor/lib64/egl/libEGL_emulation.so (eglDestroyContext+224) (BuildId: e943fbd05b8cb17a1a24a192657ba91f)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #07 pc 000000000000af4e  /vendor/lib64/egl/libEGL_emulation.so (eglDisplay::terminate()+62) (BuildId: e943fbd05b8cb17a1a24a192657ba91f)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #08 pc 000000000000ae4b  /vendor/lib64/egl/libEGL_emulation.so (eglDisplay::~eglDisplay()+11) (BuildId: e943fbd05b8cb17a1a24a192657ba91f)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #09 pc 00000000000d01d8  /apex/com.android.runtime/lib64/bionic/libc.so (__cxa_finalize+280) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #10 pc 00000000000c334e  /apex/com.android.runtime/lib64/bionic/libc.so (exit+14) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #11 pc 0000000000f5d639  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvNtNtCskCaQwJgfr5k_3std3sys4exit4exit+9)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #12 pc 0000000000f5c993  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvNtCskCaQwJgfr5k_3std7process4exit+19)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #13 pc 00000000008e7296  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvMs4_NtNtCslFucROq5a0B_3tao13platform_impl8platformINtB6_9EventLoopINtCs6CroUZeM9Tw_17tauri_runtime_wry7MessageNtCsjg6YauZfWH6_5tauri16EventLoopMessageEE3runNCINvB19_18make_event_handlerB1O_NCINvMse_NtB1Q_3appNtB3e_3App28make_run_event_loop_callbackNCNvMsh_B3e_INtB3e_7BuilderINtB19_3WryB1O_EE3run0E0E0ECs8pqgNbCsr9g_16ultron_phone_lib+118)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #14 pc 00000000009084ba  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvMs6_NtCslFucROq5a0B_3tao10event_loopINtB6_9EventLoopINtCs6CroUZeM9Tw_17tauri_runtime_wry7MessageNtCsjg6YauZfWH6_5tauri16EventLoopMessageEE3runNCINvBV_18make_event_handlerB1A_NCINvMse_NtB1C_3appNtB2Z_3App28make_run_event_loop_callbackNCNvMsh_B2Z_INtB2Z_7BuilderINtBV_3WryB1A_EE3run0E0E0ECs8pqgNbCsr9g_16ultron_phone_lib+74)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #15 pc 00000000008f0628  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvXsA_Cs6CroUZeM9Tw_17tauri_runtime_wryINtB6_3WryNtCsjg6YauZfWH6_5tauri16EventLoopMessageEINtCseK9rGj2LjZ2_13tauri_runtime7RuntimeBN_E3runNCINvMse_NtBP_3appNtB2n_3App28make_run_event_loop_callbackNCNvMsh_B2n_INtB2n_7BuilderBD_E3run0E0ECs8pqgNbCsr9g_16ultron_phone_lib+312)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #16 pc 000000000081a3a1  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvMse_NtCsjg6YauZfWH6_5tauri3appNtB6_3App3runNCNvMsh_B6_INtB6_7BuilderINtCs6CroUZeM9Tw_17tauri_runtime_wry3WryNtB8_16EventLoopMessageEE3run0ECs8pqgNbCsr9g_16ultron_phone_lib+817)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #17 pc 0000000000834f15  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvMsh_NtCsjg6YauZfWH6_5tauri3appINtB5_7BuilderINtCs6CroUZeM9Tw_17tauri_runtime_wry3WryNtB7_16EventLoopMessageEE3runCs8pqgNbCsr9g_16ultron_phone_lib+293)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #18 pc 000000000074ef4b  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvCs8pqgNbCsr9g_16ultron_phone_lib3run+971)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #19 pc 00000000007777f6  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvYNvCs8pqgNbCsr9g_16ultron_phone_lib3runINtNtNtCs1gUzm4VSGui_4core3ops8function6FnOnceuE9call_onceB4_+6)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #20 pc 0000000000903e66  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvXsl_NtNtCs1gUzm4VSGui_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNvCs8pqgNbCsr9g_16ultron_phone_lib3runEINtNtNtB9_3ops8function6FnOnceuE9call_onceB1b_+6)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #21 pc 000000000078514e  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvNvNtCskCaQwJgfr5k_3std9panicking12catch_unwind7do_callINtNtNtCs1gUzm4VSGui_4core5panic11unwind_safe16AssertUnwindSafeNvCs8pqgNbCsr9g_16ultron_phone_lib3runEuEB1X_+14)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #22 pc 00000000009b06aa  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (__rust_try+26)
+12-28 15:23:14.278  6961  6961 F DEBUG   :       #23 pc 000000000098ff6b  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvNtCskCaQwJgfr5k_3std5panic12catch_unwindINtNtNtCs1gUzm4VSGui_4core5panic11unwind_safe16AssertUnwindSafeNvCs8pqgNbCsr9g_16ultron_phone_lib3runEuEB1J_+27)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #24 pc 0000000000693519  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvCs8pqgNbCsr9g_16ultron_phone_lib11stop_unwindNvB2_3runuEB2_+9)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #25 pc 000000000074eb75  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvCs8pqgNbCsr9g_16ultron_phone_lib10__start_app+5)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #26 pc 0000000000bc4c4b  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0B9_+907)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #27 pc 0000000000be3332  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvNtNtCskCaQwJgfr5k_3std3sys9backtrace28___rust_begin_short_backtraceNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEB1h_+18)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #28 pc 0000000000c15922  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNCNCINvNtNtCskCaQwJgfr5k_3std6thread9lifecycle15spawn_uncheckedNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEs_00B1a_+98)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #29 pc 0000000000bf0e90  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvXsl_NtNtCs1gUzm4VSGui_4core5panic11unwind_safeINtB5_16AssertUnwindSafeNCNCINvNtNtCskCaQwJgfr5k_3std6thread9lifecycle15spawn_uncheckedNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEs_00EINtNtNtB9_3ops8function6FnOnceuE9call_onceB2k_+32)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #30 pc 0000000000c287c5  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RINvNvNtCskCaQwJgfr5k_3std9panicking12catch_unwind7do_callINtNtNtCs1gUzm4VSGui_4core5panic11unwind_safe16AssertUnwindSafeNCNCINvNtNtB6_6thread9lifecycle15spawn_uncheckedNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEs_00EuEB2R_+37)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #31 pc 0000000000c1834a  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (__rust_try+26)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #32 pc 0000000000c15298  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNCINvNtNtCskCaQwJgfr5k_3std6thread9lifecycle15spawn_uncheckedNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEs_0B18_+184)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #33 pc 0000000000befeee  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNSNvYNCINvNtNtCskCaQwJgfr5k_3std6thread9lifecycle15spawn_uncheckedNCNvNtNtNtCslFucROq5a0B_3tao13platform_impl8platform8ndk_glue21onFirstActivityCreates0_0uEs_0INtNtNtCs1gUzm4VSGui_4core3ops8function6FnOnceuE9call_once6vtableB1d_+14)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #34 pc 0000000000f61a57  /data/app/~~g6vTzvB454nN8StOL0AZ2A==/com.ultron.phone-PgLfAx900RMKf5jdXRUWRA==/base.apk (offset 0x2470000) (_RNvNvMs0_NtNtNtCskCaQwJgfr5k_3std3sys6thread4unixNtB7_6Thread3new12thread_start+439)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #35 pc 00000000000cd06a  /apex/com.android.runtime/lib64/bionic/libc.so (__pthread_start(void*)+58) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:14.281  6961  6961 F DEBUG   :       #36 pc 0000000000062d88  /apex/com.android.runtime/lib64/bionic/libc.so (__start_thread+56) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-28 15:23:08.686   549  2541 I am_crash: [6305,0,com.ultron.phone,682114630,java.lang.NullPointerException,Attempt to read from field 'int android.accessibilityservice.AccessibilityServiceInfo.eventTypes' on a null object reference in method 'void com.ultron.phone.PilotService.listen(boolean)',PilotService.kt,205,0]
+12-28 15:23:14.311   549  6974 I am_crash: [549,0,com.ultron.phone,682114630,Native crash,Aborted,unknown,0,0]
+12-28 15:23:14.361   549  2697 I am_proc_died: [0,6305,com.ultron.phone,0,2]
+12-28 15:23:47.901   549  1975 I am_kill : [0,7005,com.ultron.phone,0,stop com.ultron.phone due to from pid 7286]
+bold text is 0
+no No thanks on screen: Ultron keeps stopping / App info / Close app
+no Open in Ultron on screen: Ultron keeps stopping / App info / Close app
+not running yet
+not running yet
+not running yet
+not running yet
+not running yet
+missing: Later
+## 9-got: Tap the core to talk / Good afternoon, sir || ULTRON / Standalone / Tap the core to talk / Good afternoon, sir / Ask about what you see / Pilot: I use your phone for you / Teach me a task / Plan my day / What’s in the news today? / Explain something new to me / Message Ultron
+missing: Keep it
+## 10-kept: Tap the core to talk / Good afternoon, sir || ULTRON / Standalone / Tap the core to talk / Good afternoon, sir / Ask about what you see / Pilot: I use your phone for you / Teach me a task / Plan my day / What’s in the news today? / Explain something new to me / Message Ultron
+## 11-do "make the words bold" => Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+Yes: no bar
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bold text is 0
+## 14-back: Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || ULTRON / Standalone / Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. / Message Ultron / How should I think? / Pick one. Each has a free way, and you can add the others later. / Link my PC / Already use Ultron there? Scan its code. 
+## 15-again "make the words bold" => Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+## 16-no "make the words bold" => Tap the core to talk / Good afternoon, sir / I need a brain first: link your PC, add a free AI key, or use Gemma on this phone. || chips -
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
+bold text is 0
+## 17-scam: Ultron won’t take this task / This task changes how your phone is protected (“Accessibility”). Scammers ask for that, so it can't be kept. / OK
+clicked
+## 18-remote: Ultron won’t take this task / This task opens an app that lets someone else control your phone. Scammers ask for that, so it can't be kept. / OK
+clicked
+STOPPED TypeError: Cannot read properties of undefined (reading 'slice')
+    at file:///home/runner/work/OpenUltron/OpenUltron/t/tmp-check/send.mjs:82:19
+bar: Show me "make the words bold": open the app, wait until I say "go ahead", then do it once. If I miss a tap, I'll ask for it again.
