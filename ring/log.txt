@@ -1,0 +1,124 @@
+clicked
+## 1-first "Ring me in 40 seconds to call the bank" => Thinking / Ring me in 40 seconds to call the bank || chips -
+tapped Allow
+says: Speaking / I’ll ring you at 2:22 PM to call the bank. || no call
+alarms: Alarm{925d1be type 0 origWhen 1798467772535 whenElapsed 180863 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 14:22:52.535 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{925d1be type 0 origWhen 1798467772535 whenElapsed 180863 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 14:22:52.535 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+awake: mWakefulness=Asleep
+front: topResumedActivity=ActivityRecord{95be0ef u0 com.ultron.phone/.RingActivity t9}
+notes: 71 android.title=String (Ultron) android.text=String (is calling you)flags=0x2086 color=0x00000000 category=call actions=2 vis=PUBLIC))
+sound:   AudioPlaybackConfiguration piid:135 deviceId:2 type:android.media.MediaPlayer u/pid:10168/913 state:started attr:AudioAttributes: usage=USAGE_ALARM content=CONTENT_TYPE_SONIFICATION flags=0x800 tags= bundle=null sessionId:161 mutedState:none  For
+awake: mWakefulness=Awake
+tapped Answer
+front: topResumedActivity=ActivityRecord{95be0ef u0 com.ultron.phone/.RingActivity t9}
+says: Tap the core to talk / I’ll ring you at 2:22 PM to call the bank. || no call
+front: topResumedActivity=ActivityRecord{95be0ef u0 com.ultron.phone/.RingActivity t9}
+sound: 
+says: Tap the core to talk / I’ll ring you at 2:22 PM to call the bank. || no call
+not responding: Process system isn't responding
+## 7-in-use "Call me in 30 seconds" => Tap the core to talk / I’ll ring you at 2:25 PM. || chips -
+not responding: Process system isn't responding
+front: 
+notes: 71 android.title=String (Ultron) android.text=String (is calling you)flags=0x2086 color=0x00000000 category=call actions=2 vis=PUBLIC)) | 72 android.title=String (Missed call from Ultron) android.text=String (Tap to talk.)flags=0x10 color=0x00000000 category=missed_call vis=PRIVATE))
+no Answer on screen: Missed call from Ultron / • / now / Tap to talk. / Expand / Ultron / • / now / is calling you / Expand / 2:25 / 2:25 / Mon, Dec 28 / Mon, Dec 28 / T-Mobile / Wifi signal full. / Phone three bars. / Battery charging, 100 percent. / 100% / Charged / Unlocked
+says: Tap the core to talk / I’ll ring you at 2:25 PM. || no call
+missing: Hang up
+says: Tap the core to talk / I’ll ring you at 2:25 PM. || no call
+## 10-decline "ring me in 30 seconds" => Tap the core to talk / I’ll ring you at 2:26 PM. || chips -
+tapped Decline
+notes: 
+sound: 
+front: 
+app went away
+--------- beginning of crash
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: PID: 6776
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: java.lang.RuntimeException: java.util.concurrent.TimeoutException: Timeout while connecting UiAutomation@f0fc991[id=-1, displayId=0, flags=0]
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at android.app.UiAutomation.connect(UiAutomation.java:328)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at com.android.uiautomator.core.UiAutomationShellWrapper.connect(UiAutomationShellWrapper.java:31)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:78)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:359)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: Caused by: java.util.concurrent.TimeoutException: Timeout while connecting UiAutomation@f0fc991[id=-1, displayId=0, flags=0]
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at android.app.UiAutomation.connectWithTimeout(UiAutomation.java:405)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at android.app.UiAutomation.connect(UiAutomation.java:326)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	... 5 more
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: Error reporting crash
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.IServiceManager$Stub$Proxy.checkService(IServiceManager.java:443)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:63)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.ServiceManager.rawGetService(ServiceManager.java:378)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.ServiceManager.getService(ServiceManager.java:147)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.app.ActivityManager$3.create(ActivityManager.java:5214)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.app.ActivityManager$3.create(ActivityManager.java:5211)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.util.Singleton.get(Singleton.java:43)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.app.ActivityManager.getService(ActivityManager.java:5202)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:160)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1071)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1066)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-28 14:23:16.494   547  6354 I am_anr  : [0,5664,com.ultron.phone,682114630,Input dispatching timed out (de144a6 com.ultron.phone/com.ultron.phone.RingActivity (server) is not responding. Waited 5004ms for FocusEvent(hasFocus=false))]
+12-28 14:24:14.392   547  6458 I am_anr  : [0,547,system,818462217,Input dispatching timed out (ff08d29 Application Not Responding: com.ultron.phone (server) is not responding. Waited 5000ms for TouchModeEvent(inTouchMode=false))]
+12-28 14:27:01.231   547  7152 I am_anr  : [0,5664,com.ultron.phone,682114630,Input dispatching timed out (2eeb1 com.ultron.phone/com.ultron.phone.RingActivity (server) is not responding. Waited 5004ms for FocusEvent(hasFocus=false))]
+12-28 14:27:01.998   547  7152 I am_kill : [0,5664,com.ultron.phone,0,bg anr]
+12-28 14:27:02.054   547  1330 I am_proc_died: [0,5664,com.ultron.phone,0,12]
+## 12-missed "ring me in 20 seconds about my keys" => Speaking / I’ll ring you at 2:27 PM about your keys. || chips -
+notes: 72 android.title=String (Missed call from Ultron) android.text=String (You asked me to ring you about my keys.)flags=0x10 color=0x00000000 category=missed_call vis=PRIVATE))
+sound: 
+front: topResumedActivity=ActivityRecord{a3ed134 u0 com.ultron.phone/.MainActivity t8}
+## 14-later "ring me in 20 seconds" => Speaking / I’ll ring you at 2:28 PM. || chips -
+tapped Ring again in 10 minutes
+alarms: Alarm{937e88d type 0 origWhen 1798468740323 whenElapsed 1148651 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 14:39:00.323 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{937e88d type 0 origWhen 1798468740323 whenElapsed 1148651 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 14:39:00.323 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+notes: 
+## 15-weekdays "ring me at 7:30 am every weekday" => Thinking / ring me at 7:30 am every weekday || chips -
+## 16-list "when will you ring me?" => Speaking / I’ll ring you at 2:39 PM, and at 7:30 AM every weekday. || chips -
+## 17-drop "cancel my call at 7:30" => Speaking / OK, I won’t ring you at 7:30 AM every weekday. || chips -
+## 18-weekdays "ring me at 6 am every day" => Tap the core to talk / I’ll ring you at 6:00 AM every day. || chips -
+app went away
+--------- beginning of crash
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: FATAL EXCEPTION: main
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: PID: 6776
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: java.lang.RuntimeException: java.util.concurrent.TimeoutException: Timeout while connecting UiAutomation@f0fc991[id=-1, displayId=0, flags=0]
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at android.app.UiAutomation.connect(UiAutomation.java:328)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at com.android.uiautomator.core.UiAutomationShellWrapper.connect(UiAutomationShellWrapper.java:31)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:78)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:359)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: Caused by: java.util.concurrent.TimeoutException: Timeout while connecting UiAutomation@f0fc991[id=-1, displayId=0, flags=0]
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at android.app.UiAutomation.connectWithTimeout(UiAutomation.java:405)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	at android.app.UiAutomation.connect(UiAutomation.java:326)
+12-28 14:25:52.115  6776  6776 E AndroidRuntime: 	... 5 more
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: Error reporting crash
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: java.lang.RuntimeException: Bad file descriptor
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.BinderProxy.transactNative(Native Method)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.IServiceManager$Stub$Proxy.checkService(IServiceManager.java:443)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:63)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.ServiceManager.rawGetService(ServiceManager.java:378)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.os.ServiceManager.getService(ServiceManager.java:147)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.app.ActivityManager$3.create(ActivityManager.java:5214)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.app.ActivityManager$3.create(ActivityManager.java:5211)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.util.Singleton.get(Singleton.java:43)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at android.app.ActivityManager.getService(ActivityManager.java:5202)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:160)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1071)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1066)
+12-28 14:25:52.116  6776  6776 E AndroidRuntime: 	at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-28 14:23:16.494   547  6354 I am_anr  : [0,5664,com.ultron.phone,682114630,Input dispatching timed out (de144a6 com.ultron.phone/com.ultron.phone.RingActivity (server) is not responding. Waited 5004ms for FocusEvent(hasFocus=false))]
+12-28 14:24:14.392   547  6458 I am_anr  : [0,547,system,818462217,Input dispatching timed out (ff08d29 Application Not Responding: com.ultron.phone (server) is not responding. Waited 5000ms for TouchModeEvent(inTouchMode=false))]
+12-28 14:27:01.231   547  7152 I am_anr  : [0,5664,com.ultron.phone,682114630,Input dispatching timed out (2eeb1 com.ultron.phone/com.ultron.phone.RingActivity (server) is not responding. Waited 5004ms for FocusEvent(hasFocus=false))]
+12-28 14:27:01.998   547  7152 I am_kill : [0,5664,com.ultron.phone,0,bg anr]
+12-28 14:27:02.054   547  1330 I am_proc_died: [0,5664,com.ultron.phone,0,12]
+alarms: Alarm{937e88d type 0 origWhen 1798468740323 whenElapsed 1148651 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 14:39:00.323 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{318e02f type 0 origWhen 1798524000000 whenElapsed 56408328 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-29 06:00:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{937e88d type 0 origWhen 1798468740323 whenElapsed 1148651 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 14:39:00.323 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+Broadcasting: Intent { act=android.intent.action.BOOT_COMPLETED flg=0x400000 pkg=com.ultron.phone }
+Broadcast completed: result=0
+alarms: Alarm{9ef1af7 type 0 origWhen 1798468740323 whenElapsed 1148651 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 14:39:00.323 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{d907bd0 type 0 origWhen 1798524000000 whenElapsed 56408329 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-29 06:00:00.000 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3 ## Alarm{9ef1af7 type 0 origWhen 1798468740323 whenElapsed 1148651 com.ultron.phone} tag=*walarm*:com.ultron.phone.RING_DUE type=RTC_WAKEUP origWhen=2026-12-28 14:39:00.323 window=0 exactAllowReason=policy_permission repeatInterval=0 count=0 flags=0x3
+## 19-closed "ring me in 40 seconds to check the oven" => Speaking / I’ll ring you at 2:30 PM to check the oven. || chips -
+running: 7196
+
+tapped Answer
+says: Listening / Hello, sir. It’s 2:31 PM. You asked me to ring you to check the oven. || On a call / 0:23 / Hang up
+says: Listening / Hello, sir. It’s 2:31 PM. You asked me to ring you to check the oven. || On a call / 0:34 / Hang up
