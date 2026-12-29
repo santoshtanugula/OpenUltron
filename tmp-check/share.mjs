@@ -34,7 +34,7 @@ const key = `(() => { const l = JSON.parse(localStorage.getItem('ultron.phone') 
 
 const answer = async (n, q) => { log(await click(q)); await wait(5); let b = ''; const t = Date.now(); for (let i = 0; i < 30; i++) { await wait(8); const now = await card(); if (now === b && !/Thinking/.test(now)) break; b = now; } log(`${Math.round((Date.now() - t) / 1000)} s`); await look(n); };
 try {
-  adb('logcat -G 16M'); adb('logcat -c'); adb('shell wm size 1080x2340'); adb('shell wm density 420'); await wait(5);
+  adb('logcat -G 16M'); adb('logcat -c');
   adb('push t/tmp-check/files/menu.jpg /sdcard/Download/menu.jpg');
   adb('shell am start -n com.ultron.phone/.MainActivity'); await wait(25); await attach();
   log(await ev(`window.__TAURI_INTERNALS__.invoke('plugin:ultronbrain|gemmaget').then(() => 'started', String)`));

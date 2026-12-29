@@ -1,12 +1,12 @@
 name: tmp share emulator
-on: { push: { branches: [tmp/share-emulator] } }
+on: { push: { branches: [tmp/share-emulator], paths: [tmp-check/RUN] } }
 permissions: { contents: write }
 jobs:
   run:
     runs-on: ubuntu-latest
     continue-on-error: true
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: hidden, res: hid35, api: 35, ref: 6fe8029c66be7815ebdf828c6f2109a4a240651b }, { name: hidden, res: hid34, api: 34, ref: 6fe8029c66be7815ebdf828c6f2109a4a240651b } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: hidden, res: hid35, api: 35, ref: 6fe8029c66be7815ebdf828c6f2109a4a240651b }, { name: share, res: share441, api: 34, ref: 7c9859c656f466cd2ed9a9d9a1040842b6f5d049 } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }

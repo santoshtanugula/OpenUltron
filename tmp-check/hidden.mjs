@@ -48,7 +48,7 @@ try {
   await raw('all'); await say('1-all', 'Read my notifications', 10);
   await say('2-messages', 'Read my messages'); await say('3-meera', 'Any messages from Meera?'); await say('4-ravi', 'Any messages from Ravi?');
   await say('5-reply', 'Reply to Meera: hello'); await say('6-reply', "Reply to Ravi that I'm on my way"); log(await click('Send it')); await wait(4); got();
-  log('sensitive: ' + adb('shell dumpsys notification --noredact').split('\n').filter((l) => /sensitive|mTrustedListenerUids/i.test(l)).slice(0, 12).join(' | '));
+  try { log('sensitive: ' + adb(`shell "dumpsys notification --noredact | grep -i sensitive | head -12"`)); } catch (e) { log('no dump ' + e.message); }
   // The phone in Hindi: the placeholder is another text there.
   adb('root'); await wait(5); adb('shell setprop persist.sys.locale hi-IN'); adb('shell stop'); await wait(4); adb('shell start'); await wait(20);
   for (let i = 0; i < 40; i++) { try { if (adb('shell getprop init.svc.bootanim').includes('stopped')) break; } catch {} await wait(5); }
