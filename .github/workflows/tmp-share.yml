@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: true
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: sendset, res: set2, api: 34, ref: c41658b5bd63fdd26e5a9db137361393bb88c9f6 }, { name: sendset, res: set2b, api: 35, ref: c41658b5bd63fdd26e5a9db137361393bb88c9f6 } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: hidden, res: hid35, api: 35, ref: 6fe8029c66be7815ebdf828c6f2109a4a240651b }, { name: hidden, res: hid34, api: 34, ref: 6fe8029c66be7815ebdf828c6f2109a4a240651b }, { name: hidden, res: hid35old, api: 35, ref: 64990bfed18b9607512ca250856dabd8596990fa } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
