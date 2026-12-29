@@ -1,5 +1,5 @@
 name: tmp share emulator
-on: { push: { branches: [tmp/share-emulator] } }
+on: { push: { branches: [tmp/share-emulator, tmp/hidden] } }
 permissions: { contents: write }
 jobs:
   run:
