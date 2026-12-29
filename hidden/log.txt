@@ -1,0 +1,26 @@
+sms OK
+clicked
+raw all {"items":[{"app":"Messages","canReply":false,"chat":true,"code":false,"hidden":true,"key":"0|com.google.android.apps.messaging|2|com.google.android.apps.messaging:incoming_message:1|10136","text":"","who":""},{"app":"Chat","canReply":false,"chat":true,"code":false,"hidden":true,"key":"0|com.example.chat|3|null|10211","text":"","who":""},{"app":"Chat","canReply":true,"chat":true,"code":false,"hidden":false,"key":"0|com.example.chat|1|null|10211","text":"Are you coming? I am at the gate","who":"Ravi Kumar"}],"state":"ready"}
+## 1-all "Read my notifications" => Speaking / 3 notifications. Messages: Android hides this message from me. Open Messages to read it. Chat: Android hides this message from me. Open Chat to read it. Chat: Ravi Kumar says, Are you coming? I am at the gate. || chips -
+## 2-messages "Read my messages" => Speaking / 3 messages. Messages: Android hides this message from me. Open Messages to read it. Chat: Android hides this message from me. Open Chat to read it. Chat: Ravi Kumar says, Are you coming? I am at the gate. || chips -
+## 3-meera "Any messages from Meera?" => Tap the core to talk / No new messages from Meera. But Android hides a message in Messages and Chat from me, and who sent it. Open them to see. || chips -
+## 4-ravi "Any messages from Ravi?" => Tap the core to talk / One message. Chat: Ravi Kumar says, Are you coming? I am at the gate. || chips -
+## 5-reply "Reply to Meera: hello" => Speaking / I can only answer a message that is still in your notifications, and I see none from Meera. But Android hides a message in Messages and Chat from me, and who sent it. Open them to see. || chips -
+## 6-reply "Reply to Ravi that I'm on my way" => Tap the core to talk / To Ravi Kumar on Chat: “I'm on my way” Shall I send it? || chips Send it / Don’t send
+clicked
+chat app got: 12-29 15:17:17.934  4327  4327 I CHATGOT : to Ravi Kumar: I'm on my way
+sensitive:       mSensitiveContent=true
+      mSensitiveContent=false
+      mSensitiveContent=true
+      mSensitiveContent=false
+      mSensitiveContent=false
+      mSensitiveContent=false
+      ComponentInfo{android/com.android.server.SensitiveContentProtectionManagerService$NotificationListener} (user -1): android.service.notification.NotificationListenerService$NotificationListenerWrapper@a4f56b SYSTEM
+
+app went away
+
+locale hi-IN
+missing: Later
+raw hindi {"items":[{"app":"Chat","canReply":true,"chat":true,"code":false,"hidden":false,"key":"0|com.example.chat|4|null|10211","text":"Lunch tomorrow?","who":"Asha"},{"app":"Chat","canReply":false,"chat":true,"code":false,"hidden":true,"key":"0|com.example.chat|3|null|10211","text":"","who":""},{"app":"Messages","canReply":false,"chat":true,"code":false,"hidden":true,"key":"0|com.google.android.apps.messaging|2|com.google.android.apps.messaging:incoming_message:1|10136","text":"","who":""}],"state":"ready"}
+## 7-hindi "Read my notifications" => Speaking / 3 notifications. Chat: Asha says, Lunch tomorrow? Chat: Android hides this message from me. Open Chat to read it. Messages: Android hides this message from me. Open Messages to read it. || chips -
+## 8-hindi-meera "Any messages from Meera?" => Speaking / No new messages from Meera. But Android hides a message in Chat and Messages from me, and who sent it. Open them to see. || chips -
