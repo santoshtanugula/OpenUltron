@@ -42,8 +42,8 @@ try {
   log('gemma ' + st);
   share(`${ME} -t text/plain --es android.intent.extra.SUBJECT 'OpenUltron' --es android.intent.extra.TEXT '${LINK}'`); await wait(6);
   await answer('1-link', 'Sum it up');   share(`${ME} -t text/plain --es android.intent.extra.TEXT 'https://www.bbc.com/hindi'`); await wait(6); await reads('hindi'); await answer('3-hindi', 'Sum it up');
-  await files('menu.jpg', '4-photo'); await answer('5-photo', 'Translate'); await answer('6-read', 'Read the text');
-  share(`${ME} -t text/plain --es android.intent.extra.TEXT 'Hi! Are you free for dinner on Friday at 8? Ravi'`); await wait(6); await answer('7-reply', 'Write a reply');
+  await files('menu.jpg', '4-photo'); for (let i = 0; i < 8 && !/Read the text/.test(await card()); i++) await wait(5); await answer('5-photo', 'Translate'); await answer('6-read', 'Read the text');
+  share(`${ME} -t text/plain --es android.intent.extra.TEXT 'Hi! Are you free for dinner on Friday at 8? Ravi'`); await wait(6); await answer('7-reply', 'Write a reply'); await answer('8-explain', 'Explain it'); await answer('9-sum', 'Sum it up');
 } catch (e) { log('STOPPED ' + e.stack); try { shot('99-stopped'); } catch {} }
 logcat();
 process.exit(0);
