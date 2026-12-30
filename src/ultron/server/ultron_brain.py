@@ -13,6 +13,7 @@ import email
 import imaplib
 import json
 import logging
+import math
 import os
 import re
 import smtplib
@@ -91,10 +92,14 @@ SPARE_MODELS = {"gemini-3.8-flash": "gemini-3.5-flash-lite"}
 
 
 def _spare_model(url: str, model_id: str, exc: Exception) -> str:
-    """Google's lighter model when this one can't answer right now, else ""."""
+    """Google's lighter model when this one can't answer right now, else "".
+    An empty answer counts as busy: the lighter model may still answer, and many
+    people have no local model to fall back on."""
     if urlparse(url).hostname != "generativelanguage.googleapis.com":
         return ""
-    if isinstance(exc, httpx.HTTPStatusError):
+    if isinstance(exc, EmptyAnswer):
+        busy = True
+    elif isinstance(exc, httpx.HTTPStatusError):
         busy = exc.response.status_code in (429, 500, 502, 503, 504)
     else:
         busy = isinstance(
@@ -103,15 +108,50 @@ def _spare_model(url: str, model_id: str, exc: Exception) -> str:
     return SPARE_MODELS.get(model_id, "") if busy else ""
 
 
-def _accepts_reasoning_effort(url: str, headers: dict[str, str]) -> bool:
+# Direct providers that take reasoning_effort (tested 2026-12-21: without "none",
+# NVIDIA's Nemotron thought for 17 s, used the whole token limit and said nothing).
+_ACCEPT_REASONING_EFFORT = ("integrate.api.nvidia.com", "openrouter.ai")
+
+
+# OpenRouter models that answered 400 to reasoning_effort: asked again without it,
+# and not sent it again while Ultron runs, so later messages cost one request.
+_REASONING_EFFORT_REFUSED_MODELS: set[str] = set()
+
+
+def _accepts_reasoning_effort(
+    url: str, headers: dict[str, str], model: str = ""
+) -> bool:
     """Whether the endpoint understands ``reasoning_effort: "none"``.
 
     OmniRoute's combos accept it. Among direct providers, NVIDIA's hosted
     Nemotron models need it: without it they spend the token budget on hidden
-    reasoning and return empty content. Other providers differ, so keep
+    reasoning and return empty content. OpenRouter passes it on to its models,
+    except those that already refused it. Other providers differ, so keep
     omitting it there.
     """
-    return not headers or "integrate.api.nvidia.com" in url
+    if model in _REASONING_EFFORT_REFUSED_MODELS:
+        return False
+    return not headers or any(host in url for host in _ACCEPT_REASONING_EFFORT)
+
+
+def _refuses_reasoning_effort(url: str, response: httpx.Response) -> bool:
+    """Whether OpenRouter answered 400 because the model won't take reasoning_effort.
+    A streamed response must be read first."""
+    return (
+        "openrouter.ai" in url
+        and response.status_code == 400
+        and "reasoning" in response.text.lower()
+    )
+
+
+def _mark_reasoning_effort_refused(model: str) -> None:
+    """Send *model* no reasoning_effort from now on."""
+    _REASONING_EFFORT_REFUSED_MODELS.add(model)
+    logger.warning("%s refused reasoning_effort; asking again without it", model)
+
+
+class _ReasoningEffortRefused(Exception):
+    """A stream was refused for reasoning_effort: ask again without it."""
 
 
 def _endpoint(model: str) -> tuple[str, dict[str, str], str]:
@@ -819,6 +859,12 @@ def _local_payload(messages: list[dict[str, Any]], *, stream: bool) -> dict[str,
 _UNREACHABLE = (httpx.ConnectError, httpx.ConnectTimeout)
 
 
+def _connect_s(url: str) -> float:
+    """Seconds to wait for a connection: short for OmniRoute on this PC, but a provider
+    on the internet needs longer on a slow line (#528)."""
+    return 2.0 if url.startswith(f"{OMNIROUTE}/") else 10.0
+
+
 def _skip_dead_omniroute(url: str, headers: dict[str, str]) -> bool:
     return (
         not headers
@@ -828,11 +874,22 @@ def _skip_dead_omniroute(url: str, headers: dict[str, str]) -> bool:
 
 
 class _NoBrain(httpx.ConnectError):
-    """Neither the cloud nor the local model answered; the text is for the user."""
+    """Neither the cloud nor the local model answered; the text is for the user.
+
+    setup: only the setup command fixes it, so a bug report would not help."""
+
+    setup = False
 
 
 class _NoLocalModel(_NoBrain):
     """Ollama is running, but LOCAL_MODEL was never pulled."""
+
+    setup = True
+
+
+class EmptyAnswer(Exception):
+    """The model ended without text or a tool call (e.g. it spent every token
+    thinking): a failure, so the next model or the local one takes over."""
 
 
 # Which ear answered last, and why it changed. A mode that quietly moves — a dead key,
@@ -970,22 +1027,28 @@ def _chat(
         "messages": _signed(url, _unsigned(messages)),
         "max_tokens": 700,
     }
-    if _accepts_reasoning_effort(url, headers):
+    if _accepts_reasoning_effort(url, headers, model):
         body["reasoning_effort"] = "none"
     if tools:
         body["tools"] = _tools()
     try:
         t = time.time()
-        r = httpx.post(
-            url, json=body, headers=headers, timeout=httpx.Timeout(60, connect=2.0)
-        )
+        timeout = httpx.Timeout(60, connect=_connect_s(url))
+        r = httpx.post(url, json=body, headers=headers, timeout=timeout)
+        if "reasoning_effort" in body and _refuses_reasoning_effort(url, r):
+            _mark_reasoning_effort_refused(model)
+            del body["reasoning_effort"]
+            r = httpx.post(url, json=body, headers=headers, timeout=timeout)
         r.raise_for_status()
         if not headers and url == f"{OMNIROUTE}/v1/chat/completions":
             _OMNIROUTE_DOWN_UNTIL = 0.0
         data = r.json()
         _BRAIN.update(model=data.get("model", ""), ms=int((time.time() - t) * 1000))
+        message = data["choices"][0]["message"]
+        if not (message.get("content") or "").strip() and not message.get("tool_calls"):
+            raise EmptyAnswer(model)
         _say_route("cloud")
-        return data["choices"][0]["message"]
+        return message
     except Exception as exc:
         if (
             not headers
@@ -1068,6 +1131,8 @@ def _why_no_brain(
             f"My AI provider {who} didn't accept the key. Check it in "
             "cloud-keys.env and restart me."
         )
+    if isinstance(exc, EmptyAnswer):
+        return f"My AI provider {who} sent an empty answer. Try asking again."
     if status == 429:
         return f"I've reached my AI provider's usage limit on {who}. Try again later."
     if status >= 500:
@@ -1076,9 +1141,10 @@ def _why_no_brain(
         # A fresh OmniRoute answers 400: it doesn't know "ultron-free" yet.
         problem = "may have no AI set up yet" if status else "isn't running"
         return (
-            f"OmniRoute, which connects me to an AI, {problem}. To pick an AI with a "
-            f"free key instead, close me and run {SETUP_HINT}."
-            + (f" {local}" if isinstance(local, _NoBrain) else "")
+            f"OmniRoute, which connects me to an AI, {problem}. "
+            + (f"{local} " if isinstance(local, _NoBrain) else "")
+            + "To pick an AI with a free key instead, close me and run this in my "
+            f"folder: {SETUP_HINT}"
         )
     why = ""
     if status:
@@ -1091,6 +1157,24 @@ def _why_no_brain(
         f"I can't reach my AI brain ({who}) right now.{why} Details are in "
         "desktop-services.log."
     )
+
+
+def _no_brain(
+    exc: Exception, headers: dict[str, str], local: Exception | None = None
+) -> _NoBrain:
+    """The _NoBrain for a cloud failure, marked when only setup can fix it: no key,
+    a refused key, or an OmniRoute with no AI set up (see _why_no_brain)."""
+    status = exc.response.status_code if isinstance(exc, httpx.HTTPStatusError) else 0
+    out = _NoBrain(_why_no_brain(exc, headers, local))
+    out.setup = (
+        headers.get("Authorization", "").strip() == "Bearer"
+        or bool(status and key_refused(exc.response))
+        or (
+            _provider_label() == "OmniRoute"
+            and (status in (400, 404) or isinstance(exc, _UNREACHABLE))
+        )
+    )
+    return out
 
 
 def _chat_stream(  # -> Generator[str, None, dict]
@@ -1111,7 +1195,12 @@ def _chat_stream(  # -> Generator[str, None, dict]
     url, headers, model_id = _endpoint(model)
     if _skip_dead_omniroute(url, headers):
         _say_route("local", "cloud refused a moment ago; not asking it again yet")
-        return (yield from _local_stream(messages))
+        try:
+            return (yield from _local_stream(messages))
+        except _NoLocalModel:
+            raise
+        except _NoBrain as exc:  # the same advice as when OmniRoute was asked (#509)
+            raise _no_brain(httpx.ConnectError("not asked"), headers, exc) from exc
     body = {
         "model": model_id,
         "messages": _signed(url, messages),
@@ -1123,7 +1212,7 @@ def _chat_stream(  # -> Generator[str, None, dict]
         "stream": True,
         "tools": _tools(own_browser),
     }
-    if not _accepts_reasoning_effort(url, headers):
+    if not _accepts_reasoning_effort(url, headers, model_id):
         # a provider directly: some reject reasoning_effort
         body.pop("reasoning_effort")
         # OpenAI's GPT-6 and Claude's new models refuse a temperature
@@ -1137,13 +1226,17 @@ def _chat_stream(  # -> Generator[str, None, dict]
             json=body,
             headers=headers,
             # a stalled or down model server hands over sooner
-            timeout=httpx.Timeout(60, connect=2.0, read=20),
+            timeout=httpx.Timeout(60, connect=_connect_s(url), read=20),
         ) as r:
             try:
                 r.raise_for_status()
             except httpx.HTTPStatusError as bad:
                 if bad.response.status_code == 400:  # what was wrong with the request
-                    logger.warning("%s: %s", model_id, redact(r.read().decode()[:400]))
+                    error_text = r.read().decode()
+                    if "reasoning_effort" in body and _refuses_reasoning_effort(url, r):
+                        _mark_reasoning_effort_refused(model_id)
+                        raise _ReasoningEffortRefused(model_id) from bad
+                    logger.warning("%s: %s", model_id, redact(error_text[:400]))
                 raise
             if not headers and url == f"{OMNIROUTE}/v1/chat/completions":
                 _OMNIROUTE_DOWN_UNTIL = 0.0
@@ -1185,7 +1278,15 @@ def _chat_stream(  # -> Generator[str, None, dict]
                         slot["function"]["name"] or fn.get("name") or ""
                     )
                     slot["function"]["arguments"] += fn.get("arguments") or ""
+        if not content.strip() and not calls:
+            raise EmptyAnswer(model_id)  # nothing was sent: another model may answer
     except Exception as exc:
+        if isinstance(exc, _ReasoningEffortRefused):  # nothing sent yet: once more
+            return (
+                yield from _chat_stream(
+                    messages, own_browser, model, effort, waits, local_down, spare=spare
+                )
+            )
         if content or calls:
             raise
         if model != CLOUD_MODEL and not spare:
@@ -1254,7 +1355,7 @@ def _chat_stream(  # -> Generator[str, None, dict]
                     spare=spare,
                 )
             )
-        raise _NoBrain(_why_no_brain(exc, headers, local_exc)) from exc
+        raise _no_brain(exc, headers, local_exc) from exc
     return {
         "role": "assistant",
         "content": content,
@@ -1692,10 +1793,13 @@ _INSTANT: list[tuple[re.Pattern[str], Any]] = [
     ),
     (
         # "what tests would you run on yourself?": describe them, don't start them
+        # "what regression tests do you run?", "list your self tests"
         re.compile(
             r"(?!.*\b(progress|status|result|done|report|percent)\b)"
             r"(?=.*\b(what|which|list|explain|describe)\b)"
-            r"(?=.*\b(regression|tests?|checks?)\b).{5,300}",
+            r"(?=.*\b(regression|self.?test|tests?|checks?)\b)"
+            r"(?=.*\b(yourself|upon you|on you|your( own)?|you (run|check|would)|self.?test)\b)"
+            r".{5,300}",
             re.I | re.S,
         ),
         lambda m: ("self_dev", {"action": "list"}),
@@ -1735,7 +1839,7 @@ _INSTANT: list[tuple[re.Pattern[str], Any]] = [
         re.compile(
             r"(?=.*\b(inside( of)? you|into you|(to|in|for) (yourself|you)|your( own)? code"
             r"|(modify|upgrade|improve) yourself|((the|your|ultron('s)?) )?(desktop app|hud"
-            r"|browser (ui|app|version))|(the|your|ultron('s)?) (ui|interface|app))\b)"
+            r"|browser (ui|app|version))|(your|ultron('s)?) (ui|interface|app))\b)"
             r"(?=.*\b(want|add|build|make|give|implement|feature|change)\b).{10,500}",
             re.I | re.S,
         ),
@@ -1879,11 +1983,15 @@ _INSTANT: list[tuple[re.Pattern[str], Any]] = [
         lambda m: ("read_screen", {"question": "What is on this screen?"}),
     ),
     (
-        # Any short request naming the humanoid look ("change to humanoid", "humanoid version please",
-        # "turn off sentinel", "back to the orb"); questions about it go to the model.
+        # A short request for the humanoid look ("change to humanoid", "humanoid mode", "turn off
+        # sentinel", "back to the orb"); questions and "a human version of this email" go to the model.
         re.compile(
             r"(?!.*\b(what|why|how|who|when|is|are|does|do|can|explain|tell me about)\b)"
-            r"(?=.*\b(sentinel|humanoid|hologram|human (form|version|mode|look|avatar)|orb)\b).{0,70}",
+            r"(?=.*\b(sentinel|humanoid|hologram|orb|human (form|version(?! (of|for)\b)|mode|look|avatar))\b)"
+            r"(?=.*(\b(switch|change|show|turn|go|be|become|back|activate|enable|disable|use|bring|swap|toggle|hide)\b"
+            r"|\b(sentinel|humanoid|hologram|orb) (mode|look|form|version|avatar)\b"
+            r"|\bhuman (mode|look|form|avatar)\b"
+            r"|^\W*((ultron|please) )*(the )?(sentinel|humanoid|hologram|orb)\W*$)).{0,70}",
             re.I,
         ),
         lambda m: (
@@ -2558,15 +2666,23 @@ def _check(request: Request, json_body: bool = False) -> None:
     GETs carry no Origin, so this is what keeps it from reading the action
     log, reminders or app usage.
     """
-    origin = request.headers.get("origin")
-    if origin is not None and origin not in _ALLOWED_ORIGINS:
-        raise HTTPException(status_code=403, detail="Origin not allowed")
     from ultron import owner_lock, phone_link
 
+    origin = request.headers.get("origin")
+    local = phone_link.is_local(request.headers)
+    phone = not local and phone_link.verify(request.headers.get(phone_link.HEADER))
+    # The phone's web app comes from this PC's own ts.net address.
+    web_app = phone and phone_link.phone_origin_allowed(
+        origin,
+        request.headers.get("host"),
+        relayed=phone_link.host_of(request.headers.get("host"))
+        in phone_link.LOCAL_HOSTS,
+    )
+    if origin is not None and origin not in _ALLOWED_ORIGINS and not web_app:
+        raise HTTPException(status_code=403, detail="Origin not allowed")
+
     # Off this PC: only the paired phone (Tailscale), carrying its key.
-    if not phone_link.is_local(request.headers) and not phone_link.verify(
-        request.headers.get(phone_link.HEADER)
-    ):
+    if not local and not phone:
         raise HTTPException(status_code=403, detail="Host not allowed")
 
     owner_lock.owner_ok.set(owner_lock.verify(request.headers.get("x-ultron-owner")))
@@ -2707,39 +2823,39 @@ def _explain_brain_error(exc: Exception) -> dict[str, Any]:
         "Sorry, something went wrong there. The details are in the error report "
         "and in desktop-services.log."
     )
-    steps = ["ultron doctor --try", "Desktop Services log: desktop-services.log"]
+    steps = ["uv run ultron doctor --try", "Desktop Services log: desktop-services.log"]
     if isinstance(exc, _NoBrain):
-        cause = "no-brain"
+        cause = "setup" if exc.setup else "no-brain"
         message = str(exc)
-        steps = [SETUP_HINT, "ultron doctor"]
+        steps = [SETUP_HINT, "uv run ultron doctor"]
     elif status in (401, 403):
-        cause = "auth"
+        cause = "setup"
         message = (
             "My AI provider didn't accept the key. Check it in cloud-keys.env "
             "and restart me."
         )
-        steps = [SETUP_HINT, "ultron doctor"]
+        steps = [SETUP_HINT, "uv run ultron doctor"]
     elif status == 429:
         cause = "rate-limit"
         message = (
             "I've reached my AI provider's usage limit. Wait a few minutes, then "
             "try again."
         )
-        steps = ["Wait a few minutes, then try again", "ultron doctor --try"]
+        steps = ["Wait a few minutes, then try again", "uv run ultron doctor --try"]
     elif status == 404:
         cause = "not-found"
         message = (
             f"My AI provider doesn't have the model I'm set to use ({model}). "
             "Check ULTRON_BRAIN_MODEL and ULTRON_API_BASE in cloud-keys.env."
         )
-        steps = [SETUP_HINT, "ultron doctor"]
+        steps = [SETUP_HINT, "uv run ultron doctor"]
     elif status >= 500:
         cause = "overloaded"
         message = (
             f"My AI provider is overloaded right now (HTTP {status}). Try again in "
             "a moment."
         )
-        steps = ["Wait a moment, then try again", "ultron doctor"]
+        steps = ["Wait a moment, then try again", "uv run ultron doctor"]
     elif isinstance(exc, httpx.InvalidURL):
         cause = "bad-url"
         message = (
@@ -2748,7 +2864,7 @@ def _explain_brain_error(exc: Exception) -> dict[str, Any]:
         )
         steps = [
             "Set OLLAMA_HOST=http://localhost:11434 in ~/.openjarvis/cloud-keys.env",
-            "ultron doctor",
+            "uv run ultron doctor",
         ]
     elif isinstance(exc, (*_UNREACHABLE, TimeoutError)):
         cause = "connection"
@@ -2758,7 +2874,10 @@ def _explain_brain_error(exc: Exception) -> dict[str, Any]:
             f"I can't reach my AI brain ({provider}). Check the network, or start "
             f"Ollama at {LOCAL_URL} to use the offline model."
         )
-        steps = ["ultron doctor --try", f"Check Ollama is running at {LOCAL_URL}"]
+        steps = [
+            "uv run ultron doctor --try",
+            f"Check Ollama is running at {LOCAL_URL}",
+        ]
     return {
         "cause": cause,
         "message": message,
@@ -3404,13 +3523,32 @@ def _history_file():  # noqa: ANN202
     return get_config_dir() / "ultron_history.jsonl"
 
 
-def _history_tail(limit: int) -> list[dict[str, Any]]:
+def _history_lines() -> list[dict[str, Any]]:
+    """Every readable entry in file (= upload) order; a torn line is skipped, not fixed."""
     path = _history_file()
     if not path.exists():
         return []
     # ponytail: reads the whole file; fine for years of chat at a few KB/day.
-    lines = path.read_text(encoding="utf-8").splitlines()[-limit:]
-    return [json.loads(x) for x in lines if x.strip()]
+    out = []
+    for x in path.read_text(encoding="utf-8", errors="replace").splitlines():
+        try:
+            e = json.loads(x)
+        except ValueError:
+            continue
+        if isinstance(e, dict):
+            out.append(e)
+    return out
+
+
+def _ts(e: dict[str, Any]) -> float:
+    t = e.get("ts")
+    ok = isinstance(t, (int, float)) and not isinstance(t, bool) and math.isfinite(t)
+    return float(t) if ok else 0.0
+
+
+def _history_tail(limit: int) -> list[dict[str, Any]]:
+    # A phone's late upload lands after newer PC lines: order by time, then cut.
+    return sorted(_history_lines(), key=_ts)[-limit:]
 
 
 @ultron_router.get("/v1/ultron/history")
@@ -3420,12 +3558,21 @@ def ultron_history(request: Request, limit: int = 60) -> dict[str, Any]:
     return {"entries": _history_tail(max(1, min(limit, 500)))}
 
 
+def _upload_ts(t: Any) -> float:
+    try:
+        t = float(t or time.time())
+    except (TypeError, ValueError):
+        return time.time()
+    return t if math.isfinite(t) else time.time()
+
+
 @ultron_router.post("/v1/ultron/history")
 def ultron_history_add(request: Request, body: dict[str, Any]) -> dict[str, int]:
     """Append chat lines (the PC after each reply, the phone when it reconnects).
     Each line has a client-made id, so a retried upload is not stored twice."""
     _check(request, json_body=True)
-    seen = {e.get("id") for e in _history_tail(2000)}
+    # Last 2000 uploaded (file order), not newest by time: retries repeat recent uploads.
+    seen = {e.get("id") for e in _history_lines()[-2000:]}
     added = []
     for e in (body.get("entries") or [])[:200]:
         if not isinstance(e, dict) or e.get("role") not in ("user", "ultron"):
@@ -3437,7 +3584,7 @@ def ultron_history_add(request: Request, body: dict[str, Any]) -> dict[str, int]
         added.append(
             {
                 "id": eid,
-                "ts": float(e.get("ts") or time.time()),
+                "ts": _upload_ts(e.get("ts")),
                 "role": e["role"],
                 "text": text[:4000],
                 "from": "phone" if e.get("from") == "phone" else "pc",
@@ -3446,7 +3593,15 @@ def ultron_history_add(request: Request, body: dict[str, Any]) -> dict[str, int]
     if added:
         path = _history_file()
         path.parent.mkdir(parents=True, exist_ok=True)
+        # A torn last line has no newline: start on a fresh line.
+        torn = (
+            path.exists()
+            and path.stat().st_size
+            and not path.read_bytes().endswith(b"\n")
+        )
         with path.open("a", encoding="utf-8") as f:
+            if torn:
+                f.write("\n")
             f.writelines(json.dumps(a, ensure_ascii=False) + "\n" for a in added)
     return {"added": len(added)}
 
