@@ -1,0 +1,1523 @@
+12-30 03:52:59.907 W/ActivityTaskManager(  550): callingPackage for (uid=2000, pid=4709) has no WPC
+12-30 03:52:59.915 I/ActivityTaskManager(  550): START u0 {flg=0x10000000 cmp=com.ultron.phone/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-30 03:52:59.924 I/ActivityManager(  550): Start proc 4712:com.ultron.phone/u0a193 for next-top-activity {com.ultron.phone/com.ultron.phone.MainActivity}
+12-30 03:52:59.936 V/WindowManagerShell(  911): Transition requested: android.os.BinderProxy@55b7778 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.ultron.phone/.MainActivity } baseActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} topActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} origActivity=null realActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} numActivities=1 lastActiveTime=54706 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@5289e51} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{62e46b6 com.ultron.phone.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-30 03:52:59.955 D/CoreBackPreview(  550): Window{e23af5b u0 Splash Screen com.ultron.phone}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c06aed3, mPriority=0, mIsAnimationCallback=false}
+12-30 03:52:59.977 I/om.ultron.phone( 4712): Late-enabling -Xcheck:jni
+12-30 03:52:59.998 V/WindowManager(  550): Sent Transition #6 createdAt=12-30 03:52:59.911 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.ultron.phone/.MainActivity } baseActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} topActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} origActivity=null realActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} numActivities=1 lastActiveTime=54706 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{683652f Task{fd3b0 #8 type=standard A=10193:com.ultron.phone}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{20973c com.ultron.phone.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-30 03:53:00.000 V/WindowManager(  550):     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{683652f Task{fd3b0 #8 type=standard A=10193:com.ultron.phone}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0xf4ab909 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{56b254b Task{d8bf0f5 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xaad7df3 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-30 03:53:00.002 I/om.ultron.phone( 4712): Using CollectorTypeCC GC.
+12-30 03:53:00.003 V/WindowManagerShell(  911):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a463391, appThread = android.app.IApplicationThread$Stub$Proxy@6c052f6, debugName = LauncherToDream }}
+12-30 03:53:00.003 V/WindowManagerShell(  911):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@96e76f7, appThread = android.app.IApplicationThread$Stub$Proxy@6521964, debugName = QuickstepLaunchHome }}
+12-30 03:53:00.003 W/om.ultron.phone( 4712): Unexpected CPU variant for x86: x86_64.
+12-30 03:53:00.003 W/om.ultron.phone( 4712): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-30 03:53:00.052 E/AppHibernationService(  550): Package com.ultron.phone is not installed for user 0
+12-30 03:53:00.052 E/AppHibernationService(  550): Package com.ultron.phone is not installed for any user
+12-30 03:53:00.052 E/AppHibernationService(  550): Package com.ultron.phone is not installed for user 0
+12-30 03:53:00.052 E/AppHibernationService(  550): Package com.ultron.phone is not installed for any user
+12-30 03:53:00.058 W/ziparchive( 4712): Unable to open '/data/app/~~HFfuVIaIeA78V-p7ujkxww==/com.ultron.phone-Og2IdKZnhNRVEwKIPOgvkw==/base.dm': No such file or directory
+12-30 03:53:00.058 W/ziparchive( 4712): Unable to open '/data/app/~~HFfuVIaIeA78V-p7ujkxww==/com.ultron.phone-Og2IdKZnhNRVEwKIPOgvkw==/base.dm': No such file or directory
+12-30 03:53:00.203 D/nativeloader( 4712): Configuring clns-6 for other apk /data/app/~~HFfuVIaIeA78V-p7ujkxww==/com.ultron.phone-Og2IdKZnhNRVEwKIPOgvkw==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~HFfuVIaIeA78V-p7ujkxww==/com.ultron.phone-Og2IdKZnhNRVEwKIPOgvkw==/lib/x86_64:/data/app/~~HFfuVIaIeA78V-p7ujkxww==/com.ultron.phone-Og2IdKZnhNRVEwKIPOgvkw==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.ultron.phone
+12-30 03:53:00.208 V/GraphicsEnvironment( 4712): ANGLE GameManagerService for com.ultron.phone: false
+12-30 03:53:00.208 V/GraphicsEnvironment( 4712): com.ultron.phone is not listed in per-application setting
+12-30 03:53:00.222 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10193. pid: 4712
+12-30 03:53:00.374 W/om.ultron.phone( 4712): Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+12-30 03:53:00.407 D/CoreBackPreview(  550): Window{ee03294 u0 com.ultron.phone/com.ultron.phone.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9d7402c, mPriority=0, mIsAnimationCallback=false}
+12-30 03:53:00.645 W/ziparchive(  550): Unable to open '/data/app/~~HFfuVIaIeA78V-p7ujkxww==/com.ultron.phone-Og2IdKZnhNRVEwKIPOgvkw==/base.dm': No such file or directory
+12-30 03:53:00.648 I/ActivityTaskManager(  550): Displayed com.ultron.phone/.MainActivity for user 0: +737ms
+12-30 03:53:00.669 W/InputManager-JNI(  550): Input channel object 'e23af5b Splash Screen com.ultron.phone (client)' was disposed without first being removed with the input manager!
+12-30 03:53:00.715 I/ImeTracker(  550): com.ultron.phone:7b5070f2: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-30 03:53:00.715 I/ImeTracker(  550): com.ultron.phone:7b5070f2: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-30 03:53:00.742 I/GoogleInputMethodService( 1668): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ultron.phone fieldId=0 fieldName=null extras=null}, false)
+12-30 03:53:00.756 E/om.ultron.phone( 4712): Failed to open APK '/data/resource-cache/com.android.systemui-neutral-cE61.frro': Invalid file
+12-30 03:53:00.756 E/om.ultron.phone( 4712): Failed to open APK '/data/resource-cache/com.android.systemui-accent-3UUV.frro': Invalid file
+12-30 03:53:00.756 E/om.ultron.phone( 4712): Failed to open APK '/data/resource-cache/com.android.systemui-dynamic-K0jC.frro': Invalid file
+12-30 03:53:00.759 W/om.ultron.phone( 4712): Entry not found
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{68e448c com.android.cts.priv.ctsshim/10180} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{3be07d5 com.android.internal.display.cutout.emulation.corner/10023} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{20a6bea com.android.internal.display.cutout.emulation.double/10048} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{c4d6edb com.google.android.onetimeinitializer/10125} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{d211d78 com.google.android.ext.shared/10100} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{e44c51 com.android.internal.systemui.navbar.gestural_wide_back/10006} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{81b5cb6 com.android.virtualmachine.res/10171} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{4aa1db7 com.google.android.federatedcompute/10178} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{4069924 com.android.managedprovisioning.auto_generated_rro_product__/10024} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{f505c8d com.android.carrierconfig.auto_generated_rro_vendor__/10081} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{3788e42 com.android.systemui.emulation.pixel_3_xl/10031} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{eb8de53 com.android.systemui.emulation.pixel_4_xl/10059} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{fa62390 com.android.systemui.emulation.pixel_fold/10007} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{9f33489 com.android.simappdialog.auto_generated_rro_product__/10038} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{1854c8e com.android.htmlviewer/10114} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{6e90caf com.google.android.health.connect.backuprestore/10190} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{171e8bc com.android.systemui.auto_generated_rro_product__/10036} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{fd19045 com.google.android.soundpicker/10135} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{8da39a com.google.android.marvin.talkbackoverlay/10076} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{743c4cb com.google.android.configupdater/10129} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{dd2d4a8 com.android.internal.emulation.pixel_3a_xl/10044} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{17febc1 com.android.internal.emulation.pixel_6_pro/10015} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{5925f66 com.android.internal.emulation.pixel_7_pro/10003} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{747e2a7 com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{4d49354 com.android.internal.emulation.pixel_3a/10053} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{a5e82fd com.android.internal.emulation.pixel_4a/10009} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{2d50bf2 com.android.internal.emulation.pixel_6a/10020} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{d860243 com.android.internal.emulation.pixel_7a/10030} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{99190c0 com.google.android.overlay.googlewebview/10049} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{19551f9 com.google.android.hotspot2.osulogin/10184} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{b23f53e com.android.simappdialog/10112} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{efc7f9f com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{45ef8ec com.android.internal.display.cutout.emulation.tall/10065} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{ed014b5 com.android.internal.systemui.navbar.threebutton/10068} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{de6274a com.android.systemui.auto_generated_rro_vendor__/10080} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{83376bb com.android.internal.systemui.navbar.twobutton/10017} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{bb8b7d8 com.android.internal.systemui.navbar.gestural_extra_wide_back/10045} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{eba4731 com.android.systemui.emulation.pixel_3/10012} BLOCKED
+12-30 03:53:00.763 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{7e76e16 com.android.systemui.emulation.pixel_4/10034} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{c18c397 com.android.systemui.emulation.pixel_5/10071} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{fed7984 com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{33b256d com.android.systemui.emulation.pixel_7/10072} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{4e455a2 com.android.systemui.emulation.pixel_8/10070} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{49c0233 com.android.nfc.auto_generated_rro_product__/10025} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{58aa9f0 com.android.printspooler/10103} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{b71ab69 com.android.emergency.auto_generated_rro_product__/10041} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{dd629ee com.google.android.connectivity.resources.goldfish.overlay/10078} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{10a8e8f com.android.dreams.basic/10104} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{a88751c com.google.android.networkstack.tethering.emulator/10019} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{f709525 com.android.providers.settings.auto_generated_rro_product__/10002} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{ffef6fa com.google.android.as.oss/10120} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{e2b84ab com.android.traceur.auto_generated_rro_product__/10004} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{235c708 com.google.android.devicelockcontroller/10185} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{bba5ea1 com.android.internal.emulation.pixel_3/10046} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{8b588c6 com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{41bc087 com.android.internal.emulation.pixel_5/10026} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{3e44bb4 com.android.internal.emulation.pixel_6/10037} BLOCKED
+12-30 03:53:00.764 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{87d43dd com.android.internal.emulation.pixel_7/10067} BLOCKED
+12-30 03:53:00.765 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{1f16b52 com.android.internal.emulation.pixel_8/10039} BLOCKED
+12-30 03:53:00.765 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{5e9de23 com.google.android.captiveportallogin/10115} BLOCKED
+12-30 03:53:00.765 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{8546f20 com.android.musicfx/10088} BLOCKED
+12-30 03:53:00.765 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{88f40d9 com.google.android.modulemetadata/10146} BLOCKED
+12-30 03:53:00.765 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{b96ea9e com.google.android.markup/10137} BLOCKED
+12-30 03:53:00.765 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{ef2397f com.android.providers.settings.auto_generated_rro_vendor__/10077} BLOCKED
+12-30 03:53:00.765 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{1e15d4c com.google.android.rkpdapp/10186} BLOCKED
+12-30 03:53:00.765 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{c2a1195 com.android.server.telecom.auto_generated_rro_product__/10029} BLOCKED
+12-30 03:53:00.765 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{d8312aa com.google.android.overlay.googleconfig/10055} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{9faee9b com.android.bips.auto_generated_rro_product__/10032} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{3673211 com.google.android.apps.customization.pixel/10143} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{e57af76 com.google.android.tag/10083} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{e0fd977 com.google.android.overlay.permissioncontroller/10008} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{a0c09e4 com.google.android.partnersetup/10124} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{c7bde4d com.google.android.apps.wallpaper.nexus/10142} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{b074d02 com.google.android.nearby.halfsheet/10173} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{d1e9613 com.android.theme.font.notoserifsource/10066} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{d71e050 com.google.android.safetycenter.resources/10174} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{9b51249 com.android.internal.display.cutout.emulation.waterfall/10040} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{b21374e com.android.internal.systemui.navbar.transparent/10035} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{52806f com.google.android.connectivity.resources/10172} BLOCKED
+12-30 03:53:00.769 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{b1cb17c com.android.providers.contacts.auto_generated_rro_product__/10016} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{b338a05 com.google.android.feedback/10164} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{ddd7a5a com.google.android.printservice.recommendation/10109} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{e30b48b com.android.systemui.emulation.pixel_3a_xl/10018} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{416968 com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{867c181 com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{be8e226 com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{6740e67 com.google.mainline.telemetry/10151} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{677b414 com.android.carrierconfig.auto_generated_rro_product__/10064} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{54df4bd com.android.providers.partnerbookmarks/10102} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{9f0fab2 com.android.wallpaper.livepicker/10090} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{fa92a03 com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{725fd80 com.android.phone.auto_generated_rro_vendor__/10079} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{f6a1fb9 com.google.mainline.adservices/10136} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{7f00ffe com.android.imsserviceentitlement/10117} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{28a635f com.google.android.healthconnect.controller/10189} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{9ad71ac com.android.internal.emulation.pixel_2_xl/10013} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{e83fe75 com.android.internal.emulation.pixel_3_xl/10056} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{9392e0a com.android.internal.emulation.pixel_4_xl/10047} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{f1bd67b com.android.internal.emulation.pixel_fold/10022} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{855fc98 com.android.bookmarkprovider/10113} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{5230cf1 com.google.android.overlay.pixelconfigcommon/10011} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{14420d6 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10050} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{7875f57 com.android.systemui.emulation.pixel_3a/10010} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{7fa4a44 com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{cca872d com.android.systemui.emulation.pixel_6a/10042} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{1397462 com.android.systemui.emulation.pixel_7a/10014} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{cb899f3 com.google.android.settings.intelligence/10118} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{e73c6b0 com.google.android.uwb.resources/10187} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{790d8ab com.android.cts.ctsshim/10181} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{9f56929 com.google.android.wifi.resources/10182} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{23e74ae com.google.android.wifi.dialog/10183} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{8b8e24f com.google.android.apps.wallpaper/10161} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{3c69ddc com.google.android.odad/10121} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{3d26ee5 com.android.settings.auto_generated_rro_product__/10027} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{8812dba com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{2cb546b com.android.bluetoothmidiservice/10107} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{a0dbbc8 com.android.storagemanager.auto_generated_rro_product__/10028} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{bc01461 com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{b046b86 android.auto_generated_rro_product__/10069} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{948cc47 com.android.internal.systemui.navbar.gestural_narrow_back/10052} BLOCKED
+12-30 03:53:00.770 I/AppsFilter(  550): interaction: PackageSetting{cb135bf com.ultron.phone/10193} -> PackageSetting{826cc74 android.auto_generated_rro_vendor__/10075} BLOCKED
+12-30 03:53:00.788 W/om.ultron.phone( 4712): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-30 03:53:00.788 W/om.ultron.phone( 4712): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-30 03:53:00.788 W/om.ultron.phone( 4712): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-30 03:53:00.788 W/om.ultron.phone( 4712): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-30 03:53:00.788 W/om.ultron.phone( 4712): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-30 03:53:00.799 I/cr_VariationsUtils( 4712): Failed reading seed file "/data/user/0/com.ultron.phone/app_webview/variations_seed_new"
+12-30 03:53:00.799 I/cr_VariationsUtils( 4712): Failed reading seed file "/data/user/0/com.ultron.phone/app_webview/variations_seed"
+12-30 03:53:00.854 D/ActivityManager(  550): sync unfroze 3220 com.google.android.webview:webview_service for 6
+12-30 03:53:00.888 I/ActivityManager(  550): Start proc 4769:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.ultron.phone/org.chromium.content.app.SandboxedProcessService0:0}
+12-30 03:53:00.895 E/ocessService0:0( 4769): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:53:00.914 W/chromium( 4712): [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-30 03:53:00.942 I/cr_WebViewApkApp( 4769): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-30 03:53:00.942 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 99000. pid: 4769
+12-30 03:53:00.952 I/ActivityManager(  550): Start proc 4807:com.google.android.webview:webview_apk/u0a133 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-30 03:53:01.016 D/ActivityManager(  550): sync unfroze 1675 com.google.android.ext.services for 6
+12-30 03:53:01.023 E/iew:webview_apk( 4807): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:53:01.024 D/AugmentedAutofillService( 1755): handleOnConnected(): debug=true, verbose=false
+12-30 03:53:01.130 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10133. pid: 4807
+12-30 03:53:01.370 W/cr_AWNetworkFetcherTask( 4807): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-30 03:53:01.521 E/chromium( 4769): [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-30 03:53:01.522 E/chromium( 4769): [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-30 03:53:01.531 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:01.556 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: vaultget
+12-30 03:53:01.557 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronupdate, command: state
+12-30 03:53:01.611 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronshare, command: take
+12-30 03:53:01.811 W/binder_debug(    0): 1 callbacks suppressed
+12-30 03:53:02.169 I/GmsDebugLogger( 1578): [53] +maps_core:-1
+12-30 03:53:02.357 W/libc    ( 1578): Access denied finding property "ro.hardware.chipname"
+12-30 03:53:02.404 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:53:02.410 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:53:02.756 I/PeopleInitIntentOp( 1578): Not initializing debuggability [CONTEXT service_id=5 ]
+12-30 03:53:02.798 I/GmsDebugLogger( 1578): [53] +mlkit.barcode.ui:0
+12-30 03:53:03.175 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:53:03.184 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:53:05.511 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:05.884 W/AllowlistedPackageIdentifiers( 4081): Is debuggable: false
+12-30 03:53:06.193 I/ActivityManager(  550): Start proc 4984:com.google.android.apps.messaging:rcs/u0a131 for service {com.google.android.apps.messaging/com.google.android.ims.service.JibeService}
+12-30 03:53:06.210 D/CarrierSvcBindHelper( 1146): onPackageAdded: com.ultron.phone
+12-30 03:53:06.235 D/ImsResolver( 1146): maybeAddedImsService, packageName: com.ultron.phone
+12-30 03:53:06.272 E/s.messaging:rcs( 4984): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:53:06.443 D/ProfileInstaller( 4712): Installing profile for com.ultron.phone
+12-30 03:53:06.527 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:06.610 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:06.612 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:06.652 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10131. pid: 4984
+12-30 03:53:06.709 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:06.756 W/ActivityManager(  550): Unable to start service Intent { act=com.google.android.play.core.splitinstall.BIND_SPLIT_INSTALL_SERVICE pkg=com.android.vending } U=0: not found
+12-30 03:53:06.862 I/SdkSandboxManager(  550): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10193, mPackageName='com.ultron.phone, mAppProcessToken='null'}
+12-30 03:53:06.994 W/ziparchive( 4769): Unable to open '/data/app/~~HFfuVIaIeA78V-p7ujkxww==/com.ultron.phone-Og2IdKZnhNRVEwKIPOgvkw==/base.dm': No such file or directory
+12-30 03:53:06.994 W/ziparchive( 4769): Unable to open '/data/app/~~HFfuVIaIeA78V-p7ujkxww==/com.ultron.phone-Og2IdKZnhNRVEwKIPOgvkw==/base.dm': No such file or directory
+12-30 03:53:07.017 D/CoreBackPreview(  550): Window{ee03294 u0 com.ultron.phone/com.ultron.phone.MainActivity}: Setting back callback null
+12-30 03:53:07.030 W/InputManager-JNI(  550): Input channel object 'ee03294 com.ultron.phone/com.ultron.phone.MainActivity (client)' was disposed without first being removed with the input manager!
+12-30 03:53:07.128 I/SafetyLabelChangedBroadcastReceiver(  914): received broadcast packageName: com.ultron.phone, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-30 03:53:07.133 D/CoreBackPreview(  550): Window{77ca72f u0 com.ultron.phone/com.ultron.phone.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3260053, mPriority=0, mIsAnimationCallback=false}
+12-30 03:53:07.152 I/WindowManager(  550): finishDrawing of relaunch: Window{77ca72f u0 com.ultron.phone/com.ultron.phone.MainActivity} 148ms
+12-30 03:53:07.192 D/CarrierSvcBindHelper( 1146): onPackageModified: com.ultron.phone
+12-30 03:53:07.205 D/ImsResolver( 1146): maybeAddedImsService, packageName: com.ultron.phone
+12-30 03:53:07.264 E/BugleRcsEngine( 4984): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@9aebec1
+12-30 03:53:07.264 E/BugleRcsEngine( 4984): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+12-30 03:53:07.294 E/ActivityThread( 4984): Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@9aebec1 that was originally registered here. Are you missing a call to unregisterReceiver()?
+12-30 03:53:07.294 E/ActivityThread( 4984): android.app.IntentReceiverLeaked: Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@9aebec1 that was originally registered here. Are you missing a call to unregisterReceiver()?
+12-30 03:53:07.294 E/ActivityThread( 4984): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.a(PG:2)
+12-30 03:53:07.295 I/ImeTracker(  550): com.ultron.phone:2c9f4185: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-30 03:53:07.295 I/ImeTracker(  550): com.ultron.phone:2c9f4185: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-30 03:53:07.307 I/GoogleInputMethodService( 1668): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ultron.phone fieldId=0 fieldName=null extras=null}, false)
+12-30 03:53:07.419 I/AiAiEcho( 1755): AppFetcherImplV2 updateApps package:[com.ultron.phone], userId:[0], reason:[package is added.].
+12-30 03:53:07.500 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:07.509 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: vaultget
+12-30 03:53:07.509 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronupdate, command: state
+12-30 03:53:07.512 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronshare, command: take
+12-30 03:53:07.543 I/ModuleSetMgr( 1578): Download of container feature multipackage_debug is disabled.
+12-30 03:53:07.543 I/ModuleSetMgr( 1578): Download of container feature permissions_debug is disabled.
+12-30 03:53:07.543 I/ModuleSetMgr( 1578): Download of container feature semanticlocation_debug is disabled.
+12-30 03:53:07.911 I/ModuleSetMgr( 1578): Download of container feature multipackage_debug is disabled.
+12-30 03:53:07.911 I/ModuleSetMgr( 1578): Download of container feature permissions_debug is disabled.
+12-30 03:53:07.911 I/ModuleSetMgr( 1578): Download of container feature semanticlocation_debug is disabled.
+12-30 03:53:08.019 I/AiAiEcho( 1755): AppFetcherImpl onPackageChanged com.ultron.phone.
+12-30 03:53:08.020 I/AiAiEcho( 1755): AppIndexer Package:[com.ultron.phone] UserProfile:[0] Enabled:[true].
+12-30 03:53:08.020 I/AiAiEcho( 1755): AppFetcherImplV2 updateApps package:[com.ultron.phone], userId:[0], reason:[package is updated.].
+12-30 03:53:08.120 W/JavaBinder(  550): BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-30 03:53:08.243 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:08.251 I/FontLog ( 1524): Package com.ultron.phone has no metadata [CONTEXT service_id=132 ]
+12-30 03:53:08.354 I/GmsDebugLogger( 1578): [101] +mlkit.ocr.common:1
+12-30 03:53:08.397 I/GmsDebugLogger( 1578): [53] +vision.ocr:-1
+12-30 03:53:08.423 I/ModuleSetMgr( 1578): Download of container feature multipackage_debug is disabled.
+12-30 03:53:08.423 I/ModuleSetMgr( 1578): Download of container feature permissions_debug is disabled.
+12-30 03:53:08.423 I/ModuleSetMgr( 1578): Download of container feature semanticlocation_debug is disabled.
+12-30 03:53:08.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:08.557 I/BlockstoreStorage( 1578): Clearing Blockstore Data for package com.ultron.phone [CONTEXT service_id=258 ]
+12-30 03:53:08.647 I/ModuleSetMgr( 1578): Download of container feature multipackage_debug is disabled.
+12-30 03:53:08.647 I/ModuleSetMgr( 1578): Download of container feature permissions_debug is disabled.
+12-30 03:53:08.647 I/ModuleSetMgr( 1578): Download of container feature semanticlocation_debug is disabled.
+12-30 03:53:09.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:09.384 I/ActivityManager(  550): Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10144; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:CURRENT_INPUT_METHOD; tempAllowListReason:<null>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-30 03:53:09.394 W/ActivityManager(  550): Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-30 03:53:09.422 D/ActivityManager(  550): freezing 1259 com.android.bluetooth
+12-30 03:53:09.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:09.713 D/ActivityManager(  550): freezing 4402 com.android.emergency
+12-30 03:53:09.900 D/ActivityManager(  550): freezing 4429 com.google.android.healthconnect.controller
+12-30 03:53:09.917 D/ActivityManager(  550): freezing 4437 com.google.android.marvin.talkback
+12-30 03:53:10.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:10.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:11.007 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:53:11.018 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:53:11.172 W/ActivityManager(  550): Unable to start service Intent { act=android.settings.hats.START_SERVICE pkg=com.google.android.settings.intelligence (has extras) } U=0: not found
+12-30 03:53:11.193 I/ActivityManager(  550): Start proc 5211:com.google.android.webview/u0a133 for broadcast {com.google.android.webview/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+12-30 03:53:11.222 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:11.232 I/AppsFilter(  550): interaction: PackageSetting{568bc3d com.ultron.phone/10193} -> PackageSetting{b20ec32 com.google.android.settings.intelligence/10118} BLOCKED
+12-30 03:53:11.239 E/ActivityManager(  550): Unable to freeze binder for 4081: -11
+12-30 03:53:11.280 I/ActivityManager(  550): Killing 4081:com.google.android.settings.intelligence/u0a118 (adj 0): change com.google.android.settings.intelligence
+12-30 03:53:11.294 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 1000ms for connection
+12-30 03:53:11.296 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.appsearchindexing.impl.AppSearchIndexUpdateJobService in 10998ms for connection
+12-30 03:53:11.296 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 20998ms for connection
+12-30 03:53:11.327 E/android.webview( 5211): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:53:11.334 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.341 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.370 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.374 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.374 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.385 I/GmsDebugLogger( 1578): [78] 
+12-30 03:53:11.410 V/ActivityManager(  550): Got obituary of 4081:com.google.android.settings.intelligence
+12-30 03:53:11.430 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.432 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.433 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.464 V/SettingsSearchProvider( 1148): com.android.settings.development.WirelessDebuggingFragment$2@6f26b71 tried to add an empty non-indexable key
+12-30 03:53:11.496 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:11.526 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10133. pid: 5211
+12-30 03:53:11.595 I/ActivityManager(  550): Start proc 5237:com.google.android.settings.intelligence/u0a118 for service {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.routines.impl.ComputeNewInferencesJobService}
+12-30 03:53:11.619 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.644 D/PrefCtrlListHelper( 1148): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-30 03:53:11.648 E/gs.intelligence( 5237): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:53:11.686 D/ActivityManager(  550): freezing 4807 com.google.android.webview:webview_apk
+12-30 03:53:11.686 D/ActivityManager(  550): freezing 3220 com.google.android.webview:webview_service
+12-30 03:53:11.722 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.771 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:11.912 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10118. pid: 5237
+12-30 03:53:11.997 I/GmsDebugLogger( 1578): [73] 1801
+12-30 03:53:12.000 I/GmsDebugLogger( 1578): [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-30 03:53:12.007 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:12.178 I/cr_CronetUrlRequestContext( 4403): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@a80df69
+12-30 03:53:12.210 D/ActivityManager(  550): freezing 3184 com.google.android.documentsui
+12-30 03:53:12.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:12.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:12.529 I/GmsDebugLogger( 1578): [46] container:2318189190800
+12-30 03:53:12.532 I/GmsDebugLogger( 1578): [83] 1 []
+12-30 03:53:12.588 I/GmsDebugLogger( 1578): [73] 1801
+12-30 03:53:12.588 D/PrefCtrlListHelper( 1148): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-30 03:53:12.589 I/GmsDebugLogger( 1578): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-30 03:53:12.593 I/GmsDebugLogger( 1578): [83] 1 [tflite_dynamite]
+12-30 03:53:12.595 D/ActivityManager(  550): sync unfroze 4437 com.google.android.marvin.talkback for 3
+12-30 03:53:12.605 W/libc    ( 1148): Access denied finding property "ro.vendor.aware_available"
+12-30 03:53:12.673 I/GmsDebugLogger( 1578): [73] 1801
+12-30 03:53:12.686 I/GmsDebugLogger( 1578): [30] [MapsCoreDynamite.integ:231112103100800]
+12-30 03:53:12.693 I/GmsDebugLogger( 1578): [83] 1 [maps_core]
+12-30 03:53:12.761 I/GmsDebugLogger( 1578): [73] 1801
+12-30 03:53:12.766 I/GmsDebugLogger( 1578): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-30 03:53:12.774 I/GmsDebugLogger( 1578): [83] 1 [mlkit.barcode.ui]
+12-30 03:53:12.829 I/GmsDebugLogger( 1578): [73] 1801
+12-30 03:53:12.834 I/GmsDebugLogger( 1578): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-30 03:53:12.836 I/GmsDebugLogger( 1578): [83] 1 [tflite_dynamite]
+12-30 03:53:12.887 I/GmsDebugLogger( 1578): [73] 1801
+12-30 03:53:12.890 I/GmsDebugLogger( 1578): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:53:12.892 I/GmsDebugLogger( 1578): [83] 1 [vision.ocr]
+12-30 03:53:13.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:13.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:13.944 D/ActivityManager(  550): freezing 3311 com.android.traceur
+12-30 03:53:14.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:14.464 I/ContentCaptureHelper( 1184): Setting logging level to DEBUG
+12-30 03:53:14.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:14.498 I/ActivityTaskManager(  550): Activity reported stop, but no longer stopping: ActivityRecord{dd14db6 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+12-30 03:53:14.805 D/ActivityManager(  550): freezing 3440 com.google.android.onetimeinitializer
+12-30 03:53:14.912 I/GmsDebugLogger( 1578): [73] 1801
+12-30 03:53:14.919 I/GmsDebugLogger( 1578): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:53:14.925 I/GmsDebugLogger( 1578): [83] 1 [vision.ocr]
+12-30 03:53:15.170 D/ActivityManager(  550): freezing 2948 com.android.imsserviceentitlement
+12-30 03:53:15.197 D/ActivityManager(  550): freezing 3506 com.android.camera2
+12-30 03:53:15.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:15.361 D/ActivityManager(  550): freezing 1394 com.google.android.cellbroadcastreceiver
+12-30 03:53:15.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:15.524 D/ActivityManager(  550): freezing 2345 com.android.providers.calendar
+12-30 03:53:16.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:16.438 D/ActivityManager(  550): freezing 3596 com.android.dynsystem:dynsystem
+12-30 03:53:16.462 D/ActivityManager(  550): freezing 3564 com.android.dynsystem
+12-30 03:53:16.462 D/ActivityManager(  550): freezing 2571 com.android.localtransport
+12-30 03:53:16.463 D/ActivityManager(  550): freezing 2001 com.android.keychain
+12-30 03:53:16.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:17.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:17.536 W/binder_debug(    0): 5 callbacks suppressed
+12-30 03:53:17.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:18.220 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:18.501 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:19.135 I/GmsDebugLogger( 1578): [46] container:2318189190800
+12-30 03:53:19.191 I/ActivityManager(  550): Process com.google.android.gms (pid 1578) has died: fg  BFGS
+12-30 03:53:19.194 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.WakeUpService in 1000ms for connection
+12-30 03:53:19.194 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 11000ms for start-requested
+12-30 03:53:19.194 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 21000ms for connection
+12-30 03:53:19.194 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 31000ms for connection
+12-30 03:53:19.194 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 41000ms for connection
+12-30 03:53:19.194 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 51000ms for start-requested
+12-30 03:53:19.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:19.254 I/ActivityManager(  550): Process com.google.android.gms.persistent (pid 1524) has died: fg  BFGS
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 60937ms for connection
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentIntentOperationService in 70937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService in 80937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 90937ms for connection
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService in 100937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 110937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.thunderbird.EmergencyPersistentService in 120937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 130937ms for connection
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.auth.account.authenticator.GoogleAccountAuthenticatorService in 140937ms for connection
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 150937ms for connection
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 160937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 170937ms for connection
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.common.stats.GmsCoreStatsService in 180937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 190937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 200937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 210937ms for connection
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.nearby.sharing.ReceiveSurfaceService in 220937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureMatchingService in 230937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService in 240937ms for start-requested
+12-30 03:53:19.257 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 250937ms for start-requested
+12-30 03:53:19.258 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 260936ms for connection
+12-30 03:53:19.258 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.location.persistent.LocationPersistentService in 270936ms for start-requested
+12-30 03:53:19.258 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService in 280936ms for start-requested
+12-30 03:53:19.258 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 290936ms for connection
+12-30 03:53:19.258 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.nearby.messages.service.NearbyMessagesService in 300936ms for start-requested
+12-30 03:53:19.280 I/ActivityManager(  550): Start proc 5479:com.google.android.gms.persistent/u0a123 for content provider {com.google.android.gms/com.google.android.gms.chimera.container.GmsModuleProvider}
+12-30 03:53:19.287 E/.gms.persistent( 5479): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:53:19.302 W/ActivityManager(  550): Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 892ms for other
+12-30 03:53:19.302 W/ActivityManager(  550): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 10892ms for other
+12-30 03:53:19.302 W/ActivityManager(  550): Rescheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 20892ms for other
+12-30 03:53:19.302 W/ActivityManager(  550): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 30892ms for other
+12-30 03:53:19.302 W/ActivityManager(  550): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 40892ms for other
+12-30 03:53:19.334 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:53:19.334 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:53:19.429 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10123. pid: 5479
+12-30 03:53:19.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:19.749 I/ActivityManager(  550): Start proc 5542:com.google.android.gms/u0a123 for service {com.google.android.gms/com.google.android.gms.checkin.CheckinApiService}
+12-30 03:53:19.772 E/gle.android.gms( 5542): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:53:20.016 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10123. pid: 5542
+12-30 03:53:20.178 D/ActivityManager(  550): freezing 2298 com.google.android.partnersetup
+12-30 03:53:20.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:20.469 I/ActivityManager(  550): Process com.google.android.gms.ui (pid 4431) has died: fg  SVC 
+12-30 03:53:20.470 W/ActivityManager(  550): Scheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 1000ms for start-requested
+12-30 03:53:20.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:21.050 W/ActivityManager(  550): Unable to start service Intent { act=com.google.android.gms.home.service.START pkg=com.google.android.gms } U=0: not found
+12-30 03:53:21.053 W/ActivityManager(  550): Unbind failed: could not find connection for android.os.BinderProxy@4af8428
+12-30 03:53:21.206 D/ActivityManager(  550): freezing 2650 com.google.android.apps.wallpaper
+12-30 03:53:21.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:21.325 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:53:21.328 I/GmsDebugLogger( 5542): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-30 03:53:21.330 I/GmsDebugLogger( 5542): [83] 1 [tflite_dynamite]
+12-30 03:53:21.477 I/ActivityManager(  550): Start proc 5721:com.google.android.gms.ui/u0a123 for service {com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}
+12-30 03:53:21.491 E/.android.gms.ui( 5721): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:53:21.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:21.564 D/ActivityManager(  550): freezing 5211 com.google.android.webview
+12-30 03:53:21.601 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10123. pid: 5721
+12-30 03:53:21.681 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:53:21.681 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:53:22.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:22.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:23.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:23.500 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:23.546 D/ActivityManager(  550): freezing 2892 com.android.chrome
+12-30 03:53:23.703 D/ActivityManager(  550): sync unfroze 2892 com.android.chrome for 5
+12-30 03:53:24.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:24.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:24.678 D/ActivityManager(  550): freezing 1148 com.android.settings
+12-30 03:53:24.884 W/binder_debug(    0): 8 callbacks suppressed
+12-30 03:53:25.033 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:53:25.042 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:53:25.073 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:53:25.154 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:53:25.158 I/GmsDebugLogger( 5542): [30] [MapsCoreDynamite.integ:231112103100800]
+12-30 03:53:25.183 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:53:25.184 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:53:25.202 D/ActivityManager(  550): sync unfroze 1148 com.android.settings for 7
+12-30 03:53:25.206 I/GmsDebugLogger( 5542): [83] 1 [maps_core]
+12-30 03:53:25.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:25.268 W/libc    ( 5542): Access denied finding property "ro.hardware.chipname"
+12-30 03:53:25.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:25.534 I/PeopleInitIntentOp( 5542): Not initializing debuggability [CONTEXT service_id=5 ]
+12-30 03:53:25.687 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:53:25.694 I/GmsDebugLogger( 5542): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-30 03:53:25.705 I/GmsDebugLogger( 5542): [83] 1 [mlkit.barcode.ui]
+12-30 03:53:25.747 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:53:25.747 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:53:25.908 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:53:25.914 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:53:25.919 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:53:25.966 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:53:25.967 I/GmsDebugLogger( 5542): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-30 03:53:25.969 I/GmsDebugLogger( 5542): [83] 1 [tflite_dynamite]
+12-30 03:53:26.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:26.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:27.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:27.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:28.126 I/init    (    0): processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-30 03:53:28.129 I/init    (    0): processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-30 03:53:28.131 I/init    (    0): starting service 'exec 23 (/system/bin/lmkd --reinit)'...
+12-30 03:53:28.153 I/init    (    0): ... started service 'exec 23 (/system/bin/lmkd --reinit)' has pid 5925
+12-30 03:53:27.991 I/lowmemorykiller(  155): lmkd data connection established
+12-30 03:53:28.026 I/lowmemorykiller(  155): Using psi monitors for memory pressure detection
+12-30 03:53:28.198 I/init    (    0): Service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5925) exited with status 0 oneshot service took 0.063000 seconds in background
+12-30 03:53:28.026 I/lowmemorykiller(  155): Properties reinitilized
+12-30 03:53:28.026 I/lowmemorykiller( 5925): lmkd updated properties successfully
+12-30 03:53:28.026 I/lowmemorykiller(  155): lmkd data connection dropped
+12-30 03:53:28.026 I/lowmemorykiller(  155): closing lmkd data connection
+12-30 03:53:28.206 I/init    (    0): Sending signal 9 to service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5925) process group...
+12-30 03:53:28.081 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmaget
+12-30 03:53:28.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:28.414 D/AugmentedAutofillService( 1755): handleOnConnected(): debug=true, verbose=false
+12-30 03:53:28.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:28.899 D/ActivityManager(  550): freezing 3865 com.google.android.projection.gearhead:shared
+12-30 03:53:29.031 D/ActivityManager(  550): freezing 2729 com.google.android.tts
+12-30 03:53:29.224 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:29.281 D/ActivityManager(  550): freezing 1879 com.google.android.apps.youtube.music
+12-30 03:53:29.496 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:30.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:30.226 D/ActivityManager(  550): freezing 4288 com.google.android.googlequicksearchbox
+12-30 03:53:30.317 D/ActivityManager(  550): freezing 4437 com.google.android.marvin.talkback
+12-30 03:53:30.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:30.977 W/JavaBinder(  550): BinderProxy is being destroyed but the application did not call unlinkToDeath to unlink all of its death recipients beforehand.  Releasing leaked death recipient: com.android.server.am.ActivityManagerService$14
+12-30 03:53:31.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:31.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:32.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:32.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:33.142 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:33.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:33.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:34.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:34.449 D/ActivityManager(  550): freezing 2892 com.android.chrome
+12-30 03:53:34.451 D/ActivityManager(  550): freezing 1935 com.google.android.youtube
+12-30 03:53:34.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:35.206 D/ActivityManager(  550): freezing 1148 com.android.settings
+12-30 03:53:35.207 D/ActivityManager(  550): freezing 5237 com.google.android.settings.intelligence
+12-30 03:53:35.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:35.446 D/ActivityManager(  550): freezing 3891 com.google.android.rkpdapp
+12-30 03:53:35.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:35.954 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:53:35.956 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:53:35.959 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:53:36.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:36.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:37.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:37.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:38.165 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:38.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:38.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:39.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:39.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:40.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:40.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:40.568 D/ActivityManager(  550): sync unfroze 2729 com.google.android.tts for 3
+12-30 03:53:40.727 D/ActivityManager(  550): sync unfroze 4288 com.google.android.googlequicksearchbox for 3
+12-30 03:53:40.898 D/ActivityManager(  550): sync unfroze 1935 com.google.android.youtube for 6
+12-30 03:53:40.898 D/ActivityManager(  550): sync unfroze 2892 com.android.chrome for 6
+12-30 03:53:40.942 D/ActivityManager(  550): freezing 3309 com.google.android.gms.unstable
+12-30 03:53:41.151 D/ActivityManager(  550): sync unfroze 3865 com.google.android.projection.gearhead:shared for 3
+12-30 03:53:41.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:41.427 D/ActivityManager(  550): sync unfroze 1879 com.google.android.apps.youtube.music for 6
+12-30 03:53:41.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:42.095 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:53:42.099 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:53:42.102 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:53:42.214 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:42.497 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:43.186 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:43.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:43.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:43.625 W/PhenotypeConfigurationU( 5479): Update for unknown DeviceConfig package com.google.android.gms.chimera_debug [CONTEXT service_id=204 ]
+12-30 03:53:43.625 W/PhenotypeConfigurationU( 5479): bwix: No package exists for config package: com.google.android.gms.chimera_debug
+12-30 03:53:43.796 D/ActivityManager(  550): freezing 5721 com.google.android.gms.ui
+12-30 03:53:44.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:44.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:45.058 D/ActivityManager(  550): sync unfroze 5237 com.google.android.settings.intelligence for 3
+12-30 03:53:45.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:45.504 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:45.624 D/ActivityManager(  550): sync unfroze 4437 com.google.android.marvin.talkback for 3
+12-30 03:53:46.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:46.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:47.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:47.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:47.994 D/ActivityManager(  550): sync unfroze 2650 com.google.android.apps.wallpaper for 3
+12-30 03:53:48.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:48.215 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:48.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:49.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:49.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:50.215 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:50.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:51.047 D/ActivityManager(  550): freezing 2892 com.android.chrome
+12-30 03:53:51.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:51.501 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:51.775 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:53:51.776 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:53:51.796 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:53:52.224 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:52.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:53.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:53.250 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:53.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:54.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:54.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:54.967 D/ActivityManager(  550): freezing 2729 com.google.android.tts
+12-30 03:53:55.033 D/ActivityManager(  550): freezing 1879 com.google.android.apps.youtube.music
+12-30 03:53:55.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:55.243 D/ActivityManager(  550): freezing 5237 com.google.android.settings.intelligence
+12-30 03:53:55.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:55.665 D/ActivityManager(  550): freezing 4288 com.google.android.googlequicksearchbox
+12-30 03:53:55.728 D/ActivityManager(  550): freezing 4437 com.google.android.marvin.talkback
+12-30 03:53:55.773 D/ActivityManager(  550): freezing 3865 com.google.android.projection.gearhead:shared
+12-30 03:53:55.805 D/ActivityManager(  550): freezing 1935 com.google.android.youtube
+12-30 03:53:56.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:56.504 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:57.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:57.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:57.862 D/ActivityManager(  550): freezing 3985 com.google.android.gm
+12-30 03:53:58.005 D/ActivityManager(  550): freezing 2650 com.google.android.apps.wallpaper
+12-30 03:53:58.075 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:53:58.083 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:53:58.085 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:53:58.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:58.292 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:58.364 D/ActivityManager(  550): sync unfroze 3309 com.google.android.gms.unstable for 6
+12-30 03:53:58.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:58.506 D/ActivityManager(  550): sync unfroze 3891 com.google.android.rkpdapp for 6
+12-30 03:53:58.562 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:53:58.563 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:53:59.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:53:59.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:00.214 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:00.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:01.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:01.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:02.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:02.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:03.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:03.320 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:03.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:04.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:04.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:05.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:05.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:06.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:06.497 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:07.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:07.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:08.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:08.343 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:08.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:08.544 D/ActivityManager(  550): freezing 3891 com.google.android.rkpdapp
+12-30 03:54:09.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:09.501 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:10.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:10.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:11.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:11.499 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:12.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:12.517 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:13.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:13.368 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:13.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:13.948 D/ActivityManager(  550): freezing 3309 com.google.android.gms.unstable
+12-30 03:54:14.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:14.502 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:15.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:15.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:15.629 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:54:15.629 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:54:15.638 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:54:15.730 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:54:15.731 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-30 03:54:15.745 D/ActivityManager(  550): freezing 2372 com.google.android.as.oss
+12-30 03:54:16.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:16.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:17.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:17.496 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:17.918 D/ActivityManager(  550): freezing 4403 com.google.android.apps.messaging
+12-30 03:54:18.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:18.395 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:18.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:18.942 D/ActivityManager(  550): freezing 914 com.google.android.permissioncontroller
+12-30 03:54:19.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:19.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:20.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:20.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:21.185 D/ActivityManager(  550): sync unfroze 3309 com.google.android.gms.unstable for 6
+12-30 03:54:21.217 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:21.427 D/ActivityManager(  550): sync unfroze 3891 com.google.android.rkpdapp for 6
+12-30 03:54:21.496 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:21.566 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:54:21.566 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:54:21.751 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:54:21.753 I/GmsDebugLogger( 5542): [30] [MapsCoreDynamite.integ:231112103100800]
+12-30 03:54:21.755 I/GmsDebugLogger( 5542): [83] 1 [maps_core]
+12-30 03:54:21.772 W/libc    ( 5542): Access denied finding property "ro.hardware.chipname"
+12-30 03:54:21.953 I/PeopleInitIntentOp( 5542): Not initializing debuggability [CONTEXT service_id=5 ]
+12-30 03:54:21.960 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:54:21.962 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:54:21.971 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:54:22.130 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:54:22.167 D/ActivityManager(  550): sync unfroze 914 com.google.android.permissioncontroller for 6
+12-30 03:54:22.183 I/GmsDebugLogger( 5542): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-30 03:54:22.188 I/GmsDebugLogger( 5542): [83] 1 [mlkit.barcode.ui]
+12-30 03:54:22.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:22.436 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:54:22.439 I/GmsDebugLogger( 5542): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-30 03:54:22.442 I/GmsDebugLogger( 5542): [83] 1 [tflite_dynamite]
+12-30 03:54:22.475 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:54:22.476 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:54:22.479 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:54:22.497 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:23.215 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:23.426 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:23.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:24.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:24.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:25.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:25.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:26.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:26.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:27.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:27.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:28.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:28.437 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:28.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:29.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:29.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:30.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:30.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:31.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:31.470 D/ActivityManager(  550): freezing 3891 com.google.android.rkpdapp
+12-30 03:54:31.498 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:32.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:32.498 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:32.500 D/ActivityManager(  550): freezing 3309 com.google.android.gms.unstable
+12-30 03:54:32.525 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:54:32.527 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:54:32.532 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:54:33.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:33.451 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:33.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:34.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:34.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:35.214 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:35.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:35.541 W/ActivityManager(  550): Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-30 03:54:36.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:36.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:37.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:37.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:38.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:38.471 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:38.496 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:39.214 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:39.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:40.214 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:40.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:41.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:41.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:42.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:42.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:43.220 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:43.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:43.506 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:44.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:44.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:45.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:45.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:46.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:46.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:47.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:47.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:48.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:48.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:48.540 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:49.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:49.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:50.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:50.496 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:51.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:51.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:51.533 D/ActivityManager(  550): freezing 2172 com.google.android.contacts
+12-30 03:54:52.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:52.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:53.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:53.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:53.559 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:54.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:54.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:55.010 D/ActivityManager(  550): freezing 914 com.google.android.permissioncontroller
+12-30 03:54:55.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:55.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:56.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:56.496 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:57.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:57.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:58.215 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:58.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:58.587 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:59.214 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:54:59.497 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:00.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:00.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:01.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:01.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:02.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:02.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:03.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:03.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:03.608 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:04.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:04.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:05.214 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:05.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:06.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:06.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:07.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:07.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:07.565 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:55:07.567 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:55:07.568 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:55:08.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:08.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:08.631 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:09.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:09.491 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:10.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:10.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:11.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:11.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:12.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:12.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:13.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:13.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:13.650 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:14.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:14.497 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:15.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:15.496 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:16.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:16.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:17.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:17.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:18.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:18.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:18.670 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:19.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:19.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:20.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:20.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:21.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:21.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:21.911 D/ActivityManager(  550): sync unfroze 3309 com.google.android.gms.unstable for 6
+12-30 03:55:21.997 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:55:21.997 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:55:22.078 D/ActivityManager(  550): sync unfroze 3891 com.google.android.rkpdapp for 6
+12-30 03:55:22.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:22.304 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:55:22.304 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:55:22.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:23.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:23.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:23.695 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:24.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:24.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:25.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:25.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:26.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:26.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:27.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:27.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:28.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:28.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:28.718 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:29.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:29.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:30.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:30.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:31.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:31.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:32.118 D/ActivityManager(  550): freezing 3891 com.google.android.rkpdapp
+12-30 03:55:32.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:32.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:33.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:33.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:33.736 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:34.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:34.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:35.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:35.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:36.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:36.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:37.041 D/ActivityManager(  550): freezing 3309 com.google.android.gms.unstable
+12-30 03:55:37.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:37.497 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:38.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:38.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:38.755 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:38.865 D/ActivityManager(  550): freezing 5542 com.google.android.gms
+12-30 03:55:39.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:39.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:40.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:40.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:41.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:41.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:42.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:42.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:43.171 D/ActivityManager(  550): sync unfroze 5721 com.google.android.gms.ui for 3
+12-30 03:55:43.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:43.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:43.770 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:44.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:44.498 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:45.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:45.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:46.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:46.496 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:47.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:47.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:48.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:48.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:48.786 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:49.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:49.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:50.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:50.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:51.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:51.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:52.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:52.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:53.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:53.218 D/ActivityManager(  550): freezing 5721 com.google.android.gms.ui
+12-30 03:55:53.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:53.806 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:54.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:54.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:55.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:55.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:56.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:56.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:57.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:57.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:58.215 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:58.514 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:58.823 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:59.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:55:59.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:00.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:00.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:01.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:01.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:02.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:02.514 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:03.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:03.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:03.836 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:04.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:04.503 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:05.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:05.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:05.597 D/ActivityManager(  550): freezing 1967 com.google.process.gservices
+12-30 03:56:06.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:06.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:07.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:07.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:08.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:08.497 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:08.857 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:09.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:09.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:10.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:10.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:11.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:11.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:12.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:12.501 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:13.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:13.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:13.870 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:14.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:14.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:15.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:15.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:16.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:16.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:16.643 D/ActivityManager(  550): sync unfroze 5542 com.google.android.gms for 6
+12-30 03:56:17.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:17.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:17.614 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:56:17.617 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:56:17.630 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:56:18.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:18.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:18.894 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:19.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:19.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:20.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:20.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:21.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:21.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:22.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:22.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:23.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:23.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:23.914 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:24.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:24.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:25.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:25.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:26.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:26.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:27.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:27.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:28.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:28.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:28.935 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:29.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:29.493 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:30.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:30.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:31.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:31.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:32.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:32.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:33.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:33.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:33.953 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:34.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:34.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:35.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:35.494 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:35.927 V/DownloadManager( 2146): Deleting /storage/emulated/0/Android/data/com.ultron.phone/files/gemma.part via provider delete
+12-30 03:56:36.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:36.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:37.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:37.492 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:38.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:38.495 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:38.963 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:38.991 W/ActivityTaskManager(  550): callingPackage for (uid=2000, pid=6310) has no WPC
+12-30 03:56:38.995 I/ActivityTaskManager(  550): START u0 {act=android.intent.action.SEND typ=text/plain flg=0x10000000 cmp=com.ultron.phone/.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-30 03:56:38.995 D/WindowManagerShell(  911): onActivityRestartAttempt: ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity}
+12-30 03:56:39.004 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronupdate, command: state
+12-30 03:56:39.005 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronshare, command: take
+12-30 03:56:39.014 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 03:56:39.019 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:39.086 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmawarm
+12-30 03:56:39.101 E/om.ultron.phone( 4712): No implementation found for void com.google.ai.edge.litertlm.NativeLibraryLoader.nativeCheckLoaded() (tried Java_com_google_ai_edge_litertlm_NativeLibraryLoader_nativeCheckLoaded and Java_com_google_ai_edge_litertlm_NativeLibraryLoader_nativeCheckLoaded__) - is the library loaded, e.g. System.loadLibrary?
+12-30 03:56:40.268 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.268 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.268 I/tflite  ( 4712): XNNPack weight cache build for '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache' started.
+12-30 03:56:40.268 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache build for '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache' started.
+12-30 03:56:40.303 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.303 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.306 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.306 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.326 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.326 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.343 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.343 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.363 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.363 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.382 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.382 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.401 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.401 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.417 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.417 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.437 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.437 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.456 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.457 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.478 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.479 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.498 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.499 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.516 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.517 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.534 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.535 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.553 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.554 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.573 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.573 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.592 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.592 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.679 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.679 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.770 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.770 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.867 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.867 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.890 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:40.892 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:40.975 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:40.975 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.080 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.080 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.197 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.197 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.236 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:41.333 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.333 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.474 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.474 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.593 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.593 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.731 D/ActivityManager(  550): freezing 5542 com.google.android.gms
+12-30 03:56:41.757 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.759 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.900 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:41.900 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.010 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.011 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.129 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.129 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.232 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:42.325 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.325 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.366 I/om.ultron.phone( 4712): NativeAlloc concurrent copying GC freed 63986(2762KB) AllocSpace objects, 5(1236KB) LOS objects, 49% free, 5096KB/10193KB, paused 1.886ms,16us total 144.723ms
+12-30 03:56:42.467 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.467 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.628 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.628 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.766 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.766 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.908 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:42.909 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:43.081 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:43.082 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:43.240 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:44.302 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:44.670 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:44.671 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.xnnpack_cache'.
+12-30 03:56:45.058 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 03:56:45.058 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronpilot, command: lessons
+12-30 03:56:45.325 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronshare, command: page
+12-30 03:56:45.325 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:46.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:47.060 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:47.068 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemma
+12-30 03:56:47.158 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_encoder.xnnpack_cache'.
+12-30 03:56:47.158 I/tflite  ( 4712): XNNPack weight cache build for '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_encoder.xnnpack_cache' started.
+12-30 03:56:47.158 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_encoder.xnnpack_cache'.
+12-30 03:56:47.158 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache build for '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_encoder.xnnpack_cache' started.
+12-30 03:56:47.169 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_encoder.xnnpack_cache'.
+12-30 03:56:47.169 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_encoder.xnnpack_cache'.
+12-30 03:56:47.216 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:47.627 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_encoder.xnnpack_cache'.
+12-30 03:56:47.627 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_encoder.xnnpack_cache'.
+12-30 03:56:47.672 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_adapter.xnnpack_cache'.
+12-30 03:56:47.672 I/tflite  ( 4712): XNNPack weight cache build for '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_adapter.xnnpack_cache' started.
+12-30 03:56:47.672 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_adapter.xnnpack_cache'.
+12-30 03:56:47.672 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache build for '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_adapter.xnnpack_cache' started.
+12-30 03:56:47.687 I/tflite  ( 4712): XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_adapter.xnnpack_cache'.
+12-30 03:56:47.688 I/RustStdoutStderr( 4712): VERBOSE: XNNPack weight cache: written to '/data/user/0/com.ultron.phone/cache/gemma.litertlm_1798602991_2481831936.vision_adapter.xnnpack_cache'.
+12-30 03:56:48.230 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:49.036 D/ActivityManager(  550): freezing 1614 android.process.acore
+12-30 03:56:49.037 D/ActivityManager(  550): freezing 1821 com.google.process.gapps
+12-30 03:56:49.037 D/ActivityManager(  550): freezing 1690 com.google.android.apps.wellbeing
+12-30 03:56:49.037 D/ActivityManager(  550): freezing 3737 com.google.android.configupdater
+12-30 03:56:49.237 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:50.222 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:51.313 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:52.222 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:53.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:54.308 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:54.374 I/om.ultron.phone( 4712): NativeAlloc concurrent copying GC freed 12786(721KB) AllocSpace objects, 5(3672KB) LOS objects, 49% free, 5179KB/10MB, paused 743us,19us total 119.833ms
+12-30 03:56:55.223 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:56.313 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:57.265 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:58.241 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:59.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:56:59.362 D/ActivityManager(  550): sync unfroze 5542 com.google.android.gms for 6
+12-30 03:57:00.333 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:01.214 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:02.265 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:03.242 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:04.275 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:05.260 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:06.256 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:07.308 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:08.231 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:09.242 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:09.461 D/ActivityManager(  550): freezing 5542 com.google.android.gms
+12-30 03:57:10.221 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:11.250 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:12.252 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:13.238 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:14.323 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:15.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:16.215 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:17.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:18.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:19.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:20.235 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:21.290 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:22.225 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:23.279 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:24.228 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:25.310 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:26.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:27.114 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 03:57:27.516 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:28.259 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:29.264 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:29.483 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 03:57:30.234 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:31.219 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 03:57:31.220 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:32.234 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:32.898 D/ActivityManager(  550): sync unfroze 5542 com.google.android.gms for 6
+12-30 03:57:32.906 D/ActivityManager(  550): sync unfroze 1967 com.google.process.gservices for 7
+12-30 03:57:33.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:34.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:35.209 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:36.216 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:37.215 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:38.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:39.212 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:40.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:40.589 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:57:40.593 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:57:40.594 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:57:40.616 D/ActivityManager(  550): sync unfroze 3309 com.google.android.gms.unstable for 6
+12-30 03:57:40.720 W/libc    ( 3309): Access denied finding property "persist.adb.tls_server.enable"
+12-30 03:57:40.720 W/libc    ( 3309): Access denied finding property "service.adb.tls.port"
+12-30 03:57:41.164 I/RescueParty(  550): Starting to observe: [android], updated namespace: lmkd_native
+12-30 03:57:41.350 I/init    (    0): processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-30 03:57:41.358 I/init    (    0): processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-30 03:57:41.360 I/init    (    0): starting service 'exec 24 (/system/bin/lmkd --reinit)'...
+12-30 03:57:41.382 I/init    (    0): ... started service 'exec 24 (/system/bin/lmkd --reinit)' has pid 6383
+12-30 03:57:41.236 I/lowmemorykiller(  155): lmkd data connection established
+12-30 03:57:41.266 I/lowmemorykiller(  155): Using psi monitors for memory pressure detection
+12-30 03:57:41.266 I/lowmemorykiller(  155): Properties reinitilized
+12-30 03:57:41.266 I/lowmemorykiller( 6383): lmkd updated properties successfully
+12-30 03:57:41.266 I/lowmemorykiller(  155): lmkd data connection dropped
+12-30 03:57:41.266 I/lowmemorykiller(  155): closing lmkd data connection
+12-30 03:57:41.275 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:41.438 I/init    (    0): Service 'exec 24 (/system/bin/lmkd --reinit)' (pid 6383) exited with status 0 oneshot service took 0.075000 seconds in background
+12-30 03:57:41.442 I/init    (    0): Sending signal 9 to service 'exec 24 (/system/bin/lmkd --reinit)' (pid 6383) process group...
+12-30 03:57:41.290 D/AugmentedAutofillService( 1755): handleOnConnected(): debug=true, verbose=false
+12-30 03:57:41.794 I/ContentCaptureHelper( 1184): Setting logging level to DEBUG
+12-30 03:57:41.832 I/ActivityTaskManager(  550): Activity reported stop, but no longer stopping: ActivityRecord{dd14db6 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+12-30 03:57:42.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:43.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:44.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:45.219 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:46.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:46.950 W/ActivityTaskManager(  550): callingPackage for (uid=2000, pid=6401) has no WPC
+12-30 03:57:46.957 I/ActivityTaskManager(  550): START u0 {act=android.intent.action.SEND typ=text/plain flg=0x10000000 cmp=com.ultron.phone/.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-30 03:57:46.962 D/WindowManagerShell(  911): onActivityRestartAttempt: ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity}
+12-30 03:57:47.010 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronupdate, command: state
+12-30 03:57:47.012 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronshare, command: take
+12-30 03:57:47.018 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 03:57:47.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:48.217 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:49.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:50.216 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:51.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:51.882 D/ActivityManager(  550): freezing 2146 android.process.media
+12-30 03:57:52.213 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:52.985 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronshare, command: page
+12-30 03:57:53.216 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:54.061 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 03:57:54.062 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronpilot, command: lessons
+12-30 03:57:54.310 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronshare, command: page
+12-30 03:57:54.311 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:54.561 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:54.755 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemma
+12-30 03:57:55.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:55.749 D/ActivityManager(  550): freezing 3309 com.google.android.gms.unstable
+12-30 03:57:56.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:57.228 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:57.682 D/ActivityManager(  550): freezing 5542 com.google.android.gms
+12-30 03:57:58.264 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:57:59.329 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:58:00.210 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:58:01.260 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:58:02.211 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:58:03.324 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:58:04.214 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:58:05.223 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:58:06.262 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:58:27.030 D/ActivityManager(  550): freezing 2797 com.google.android.dialer
+12-30 03:58:34.124 D/ActivityManager(  550): sync unfroze 5542 com.google.android.gms for 6
+12-30 03:58:34.159 D/ActivityManager(  550): sync unfroze 1614 android.process.acore for 7
+12-30 03:58:34.737 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 03:58:35.639 D/ActivityManager(  550): sync unfroze 4403 com.google.android.apps.messaging for 3
+12-30 03:58:35.641 D/ActivityManager(  550): sync unfroze 1690 com.google.android.apps.wellbeing for 3
+12-30 03:58:35.650 D/ActivityManager(  550): sync unfroze 2729 com.google.android.tts for 3
+12-30 03:58:35.653 D/ActivityManager(  550): sync unfroze 1879 com.google.android.apps.youtube.music for 3
+12-30 03:58:35.907 D/ActivityManager(  550): sync unfroze 5237 com.google.android.settings.intelligence for 3
+12-30 03:58:35.948 D/ActivityManager(  550): sync unfroze 4288 com.google.android.googlequicksearchbox for 3
+12-30 03:58:36.136 D/ActivityManager(  550): sync unfroze 2172 com.google.android.contacts for 3
+12-30 03:58:36.510 D/ActivityManager(  550): sync unfroze 2797 com.google.android.dialer for 3
+12-30 03:58:36.634 D/ActivityManager(  550): sync unfroze 3985 com.google.android.gm for 3
+12-30 03:58:36.766 D/ActivityManager(  550): sync unfroze 4437 com.google.android.marvin.talkback for 3
+12-30 03:58:36.970 D/ActivityManager(  550): sync unfroze 3865 com.google.android.projection.gearhead:shared for 3
+12-30 03:58:37.202 D/ActivityManager(  550): sync unfroze 1935 com.google.android.youtube for 3
+12-30 03:58:37.841 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:58:37.843 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:58:37.844 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:58:39.163 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 03:58:40.599 D/ActivityManager(  550): sync unfroze 914 com.google.android.permissioncontroller for 6
+12-30 03:58:43.958 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 03:58:45.889 D/ActivityManager(  550): freezing 1879 com.google.android.apps.youtube.music
+12-30 03:58:45.924 D/ActivityManager(  550): freezing 2729 com.google.android.tts
+12-30 03:58:46.113 D/ActivityManager(  550): freezing 5237 com.google.android.settings.intelligence
+12-30 03:58:47.069 D/ActivityManager(  550): freezing 4288 com.google.android.googlequicksearchbox
+12-30 03:58:47.122 D/ActivityManager(  550): freezing 4437 com.google.android.marvin.talkback
+12-30 03:58:47.150 D/ActivityManager(  550): freezing 3865 com.google.android.projection.gearhead:shared
+12-30 03:58:47.295 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 03:58:47.615 D/ActivityManager(  550): freezing 1935 com.google.android.youtube
+12-30 03:58:47.642 D/ActivityManager(  550): freezing 2797 com.google.android.dialer
+12-30 03:58:47.666 D/ActivityManager(  550): freezing 3985 com.google.android.gm
+12-30 03:58:50.682 D/ActivityManager(  550): sync unfroze 3865 com.google.android.projection.gearhead:shared for 6
+12-30 03:58:55.403 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:58:55.408 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:58:55.568 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:58:55.881 I/ActivityManager(  550): Force stopping com.google.android.documentsui appid=10098 user=0: from pid 6556
+12-30 03:58:55.919 E/ActivityManager(  550): Unable to freeze binder for 3184: -11
+12-30 03:58:55.923 I/ActivityManager(  550): Killing 3184:com.google.android.documentsui/u0a98 (adj 999): stop com.google.android.documentsui due to from pid 6556
+12-30 03:58:55.946 V/ActivityManager(  550): Got obituary of 3184:com.google.android.documentsui
+12-30 03:58:56.009 W/ActivityTaskManager(  550): callingPackage for (uid=2000, pid=6562) has no WPC
+12-30 03:58:56.030 I/ActivityTaskManager(  550): START u0 {act=android.intent.action.VIEW dat=content://com.android.externalstorage.documents/... typ=vnd.android.document/root flg=0x10000000 cmp=com.google.android.documentsui/com.android.documentsui.files.FilesActivity} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-30 03:58:56.108 W/ActivityManager(  550): Slow operation: 63ms so far, now at startProcess: returned from zygote!
+12-30 03:58:56.108 W/ActivityManager(  550): Slow operation: 63ms so far, now at startProcess: done updating battery stats
+12-30 03:58:56.108 W/ActivityManager(  550): Slow operation: 63ms so far, now at startProcess: building log message
+12-30 03:58:56.108 I/ActivityManager(  550): Start proc 6566:com.google.android.documentsui/u0a98 for next-top-activity {com.google.android.documentsui/com.android.documentsui.files.FilesActivity}
+12-30 03:58:56.108 W/ActivityManager(  550): Slow operation: 63ms so far, now at startProcess: starting to update pids map
+12-30 03:58:56.108 W/ActivityManager(  550): Slow operation: 63ms so far, now at startProcess: done updating pids map
+12-30 03:58:56.140 E/oid.documentsui( 6566): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:58:56.159 D/ActivityManager(  550): sync unfroze 5237 com.google.android.settings.intelligence for 6
+12-30 03:58:56.183 W/AllowlistedPackageIdentifiers( 5237): Is debuggable: false
+12-30 03:58:56.247 V/WindowManager(  550):     info={id=9 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{5be6258 Task{7c16a37 #9 type=standard A=10098:com.google.android.documentsui}}} m=OPEN f=NONE leash=Surface(name=Task=9)/@0x63c2535 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{683652f Task{fd3b0 #8 type=standard A=10193:com.ultron.phone}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0xf4ab909 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-30 03:58:56.249 V/WindowManagerShell(  911):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@352b19a, appThread = android.app.IApplicationThread$Stub$Proxy@36ebacb, debugName = LauncherToDream }}
+12-30 03:58:56.249 V/WindowManagerShell(  911):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@71192a8, appThread = android.app.IApplicationThread$Stub$Proxy@31ad1c1, debugName = QuickstepLaunchHome }}
+12-30 03:58:56.251 D/ActivityManager(  550): sync unfroze 3019 com.android.externalstorage for 7
+12-30 03:58:56.286 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10098. pid: 6566
+12-30 03:58:56.477 I/ActivityManager(  550): Start proc 6613:com.google.android.apps.docs/u0a154 for content provider {com.google.android.apps.docs/com.google.android.apps.docs.common.storagebackend.StorageBackendContentProvider}
+12-30 03:58:56.506 E/droid.apps.docs( 6613): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:58:56.532 D/ActivityManager(  550): sync unfroze 1148 com.android.settings for 7
+12-30 03:58:56.663 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10154. pid: 6613
+12-30 03:58:57.146 I/ActivityTaskManager(  550): Displayed com.google.android.documentsui/com.android.documentsui.files.FilesActivity for user 0: +1s135ms
+12-30 03:59:00.742 D/ActivityManager(  550): freezing 3865 com.google.android.projection.gearhead:shared
+12-30 03:59:04.157 D/AndroidRuntime( 6707): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 03:59:04.161 I/AndroidRuntime( 6707): Using default boot image
+12-30 03:59:04.161 I/AndroidRuntime( 6707): Leaving lock profiling enabled
+12-30 03:59:04.247 D/nativeloader( 6707): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-30 03:59:04.274 W/libc    ( 6707): Access denied finding property "ro.product.name_for_attestation"
+12-30 03:59:04.274 W/libc    ( 6707): Access denied finding property "ro.product.brand_for_attestation"
+12-30 03:59:04.274 W/libc    ( 6707): Access denied finding property "ro.product.model_for_attestation"
+12-30 03:59:04.275 D/AndroidRuntime( 6707): Calling main entry com.android.commands.uiautomator.Launcher
+12-30 03:59:05.356 D/AndroidRuntime( 6707): Shutting down VM
+12-30 03:59:05.356 E/AndroidRuntime( 6707): FATAL EXCEPTION: main
+12-30 03:59:05.356 E/AndroidRuntime( 6707): PID: 6707
+12-30 03:59:05.356 E/AndroidRuntime( 6707): java.lang.NullPointerException: Attempt to invoke virtual method 'java.lang.CharSequence android.view.accessibility.AccessibilityNodeInfo.getContentDescription()' on a null object reference
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:296)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:300)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:300)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.childNafCheck(AccessibilityNodeInfoDumper.java:300)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.nafCheck(AccessibilityNodeInfoDumper.java:276)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:200)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpNodeRec(AccessibilityNodeInfoDumper.java:225)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.uiautomator.core.AccessibilityNodeInfoDumper.dumpWindowToFile(AccessibilityNodeInfoDumper.java:96)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.commands.uiautomator.DumpCommand.run(DumpCommand.java:111)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.commands.uiautomator.Launcher.main(Launcher.java:83)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.internal.os.RuntimeInit.nativeFinishInit(Native Method)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.internal.os.RuntimeInit.main(RuntimeInit.java:359)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): Error reporting crash
+12-30 03:59:05.356 E/AndroidRuntime( 6707): java.lang.RuntimeException: Bad file descriptor
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at android.os.BinderProxy.transactNative(Native Method)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at android.os.BinderProxy.transact(BinderProxy.java:584)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at android.os.IServiceManager$Stub$Proxy.checkService(IServiceManager.java:443)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at android.os.ServiceManagerProxy.getService(ServiceManagerNative.java:63)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at android.os.ServiceManager.rawGetService(ServiceManager.java:378)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at android.os.ServiceManager.getService(ServiceManager.java:147)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at android.app.ActivityManager$3.create(ActivityManager.java:5214)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at android.app.ActivityManager$3.create(ActivityManager.java:5211)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at android.util.Singleton.get(Singleton.java:43)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at android.app.ActivityManager.getService(ActivityManager.java:5202)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException(RuntimeInit.java:160)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1071)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at java.lang.ThreadGroup.uncaughtException(ThreadGroup.java:1066)
+12-30 03:59:05.356 E/AndroidRuntime( 6707): 	at java.lang.Thread.dispatchUncaughtException(Thread.java:2306)
+12-30 03:59:05.414 W/ActivityManager(  550): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-30 03:59:07.164 D/ActivityManager(  550): freezing 2172 com.google.android.contacts
+12-30 03:59:08.416 D/AndroidRuntime( 6728): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 03:59:08.418 I/AndroidRuntime( 6728): Using default boot image
+12-30 03:59:08.418 I/AndroidRuntime( 6728): Leaving lock profiling enabled
+12-30 03:59:08.487 D/nativeloader( 6728): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-30 03:59:08.505 W/libc    ( 6728): Access denied finding property "ro.product.name_for_attestation"
+12-30 03:59:08.505 W/libc    ( 6728): Access denied finding property "ro.product.brand_for_attestation"
+12-30 03:59:08.505 W/libc    ( 6728): Access denied finding property "ro.product.model_for_attestation"
+12-30 03:59:08.506 D/AndroidRuntime( 6728): Calling main entry com.android.commands.uiautomator.Launcher
+12-30 03:59:09.591 D/AndroidRuntime( 6728): Shutting down VM
+12-30 03:59:09.607 W/ActivityManager(  550): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-30 03:59:15.536 D/AndroidRuntime( 6756): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 03:59:15.539 I/AndroidRuntime( 6756): Using default boot image
+12-30 03:59:15.539 I/AndroidRuntime( 6756): Leaving lock profiling enabled
+12-30 03:59:15.577 D/nativeloader( 6756): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-30 03:59:15.596 W/libc    ( 6756): Access denied finding property "ro.product.name_for_attestation"
+12-30 03:59:15.596 W/libc    ( 6756): Access denied finding property "ro.product.brand_for_attestation"
+12-30 03:59:15.596 W/libc    ( 6756): Access denied finding property "ro.product.model_for_attestation"
+12-30 03:59:15.597 D/AndroidRuntime( 6756): Calling main entry com.android.commands.uiautomator.Launcher
+12-30 03:59:16.617 D/AndroidRuntime( 6756): Shutting down VM
+12-30 03:59:16.633 W/ActivityManager(  550): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-30 03:59:17.495 D/AndroidRuntime( 6778): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 03:59:17.497 I/AndroidRuntime( 6778): Using default boot image
+12-30 03:59:17.497 I/AndroidRuntime( 6778): Leaving lock profiling enabled
+12-30 03:59:17.535 D/nativeloader( 6778): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-30 03:59:17.554 W/libc    ( 6778): Access denied finding property "ro.product.name_for_attestation"
+12-30 03:59:17.554 W/libc    ( 6778): Access denied finding property "ro.product.brand_for_attestation"
+12-30 03:59:17.554 W/libc    ( 6778): Access denied finding property "ro.product.model_for_attestation"
+12-30 03:59:17.555 D/AndroidRuntime( 6778): Calling main entry com.android.commands.uiautomator.Launcher
+12-30 03:59:18.580 D/AndroidRuntime( 6778): Shutting down VM
+12-30 03:59:18.593 W/ActivityManager(  550): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-30 03:59:22.797 D/ActivityManager(  550): freezing 914 com.google.android.permissioncontroller
+12-30 03:59:24.935 D/AndroidRuntime( 6804): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 03:59:24.937 I/AndroidRuntime( 6804): Using default boot image
+12-30 03:59:24.937 I/AndroidRuntime( 6804): Leaving lock profiling enabled
+12-30 03:59:24.977 D/nativeloader( 6804): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-30 03:59:24.995 W/libc    ( 6804): Access denied finding property "ro.product.name_for_attestation"
+12-30 03:59:24.995 W/libc    ( 6804): Access denied finding property "ro.product.brand_for_attestation"
+12-30 03:59:24.995 W/libc    ( 6804): Access denied finding property "ro.product.model_for_attestation"
+12-30 03:59:24.996 D/AndroidRuntime( 6804): Calling main entry com.android.commands.uiautomator.Launcher
+12-30 03:59:26.016 D/AndroidRuntime( 6804): Shutting down VM
+12-30 03:59:26.029 W/ActivityManager(  550): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-30 03:59:26.423 D/ActivityManager(  550): freezing 4403 com.google.android.apps.messaging
+12-30 03:59:26.424 D/ActivityManager(  550): freezing 5237 com.google.android.settings.intelligence
+12-30 03:59:26.424 D/ActivityManager(  550): freezing 1690 com.google.android.apps.wellbeing
+12-30 03:59:26.902 I/ActivityTaskManager(  550): START u0 {act=android.intent.action.CHOOSER cmp=com.android.intentresolver/.ChooserActivity (has extras)} with LAUNCH_MULTIPLE from uid 10098 (BAL_ALLOW_VISIBLE_WINDOW) result code=0
+12-30 03:59:26.912 I/ActivityManager(  550): Start proc 6833:com.android.intentresolver/u0a92 for next-top-activity {com.android.intentresolver/com.android.intentresolver.ChooserActivity}
+12-30 03:59:26.963 E/.intentresolver( 6833): Not starting debugger since process cannot load the jdwp agent.
+12-30 03:59:27.043 I/ActivityManager(  550): Flag disabled. Ignoring finishAttachApplication from uid: 10092. pid: 6833
+12-30 03:59:27.085 I/APSResolverComparator( 6833): handleSortedAppTargets, sortedAppTargets #0: ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity}
+12-30 03:59:27.093 I/ResolverListAdapter( 6833): Add DisplayResolveInfo component: ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity}, intent component: ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity}
+12-30 03:59:27.094 D/ImagePreviewImageLoader( 6833): 	at android.app.IActivityManager$Stub$Proxy.getContentProvider(IActivityManager.java:5906)
+12-30 03:59:27.120 D/ImagePreviewImageLoader( 6833): 	at android.app.IActivityManager$Stub$Proxy.getContentProvider(IActivityManager.java:5906)
+12-30 03:59:27.173 D/ImagePreviewImageLoader( 6833): 	at android.app.IActivityManager$Stub$Proxy.getContentProvider(IActivityManager.java:5906)
+12-30 03:59:27.359 D/ImagePreviewImageLoader( 6833): 	at android.app.IActivityManager$Stub$Proxy.getContentProvider(IActivityManager.java:5906)
+12-30 03:59:27.362 V/WindowManagerShell(  911):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@352b19a, appThread = android.app.IApplicationThread$Stub$Proxy@36ebacb, debugName = LauncherToDream }}
+12-30 03:59:27.362 V/WindowManagerShell(  911):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@71192a8, appThread = android.app.IApplicationThread$Stub$Proxy@31ad1c1, debugName = QuickstepLaunchHome }}
+12-30 03:59:27.363 I/ActivityTaskManager(  550): Displayed com.android.intentresolver/.ChooserActivity for user 0: +471ms
+12-30 03:59:30.495 D/ActivityManager(  550): freezing 5542 com.google.android.gms
+12-30 03:59:30.574 D/ActivityManager(  550): sync unfroze 5542 com.google.android.gms for 3
+12-30 03:59:30.658 I/GmsDebugLogger( 5542): [73] 1801
+12-30 03:59:30.660 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 03:59:30.667 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 03:59:30.965 D/AndroidRuntime( 6883): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-30 03:59:30.969 I/AndroidRuntime( 6883): Using default boot image
+12-30 03:59:30.969 I/AndroidRuntime( 6883): Leaving lock profiling enabled
+12-30 03:59:31.091 D/nativeloader( 6883): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-30 03:59:31.142 W/libc    ( 6883): Access denied finding property "ro.product.name_for_attestation"
+12-30 03:59:31.142 W/libc    ( 6883): Access denied finding property "ro.product.brand_for_attestation"
+12-30 03:59:31.143 W/libc    ( 6883): Access denied finding property "ro.product.model_for_attestation"
+12-30 03:59:31.147 D/AndroidRuntime( 6883): Calling main entry com.android.commands.uiautomator.Launcher
+12-30 03:59:32.517 D/AndroidRuntime( 6883): Shutting down VM
+12-30 03:59:32.541 W/ActivityManager(  550): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-30 03:59:33.387 D/ChooserActivity( 6833): ResolveInfo Package is com.ultron.phone
+12-30 03:59:33.392 I/ActivityTaskManager(  550): Ignoring FLAG_ACTIVITY_NEW_DOCUMENT, launchMode is "singleInstance" or "singleTask"
+12-30 03:59:33.395 I/ActivityTaskManager(  550): START u0 {act=android.intent.action.SEND cat=[android.intent.category.DEFAULT] typ=image/jpeg flg=0xb080001 cmp=com.ultron.phone/.MainActivity clip={image/jpeg {U(content)}} (has extras)} with LAUNCH_SINGLE_TASK from uid 10098 (realCallingUid=10092) (BAL_ALLOW_VISIBLE_WINDOW) result code=2
+12-30 03:59:33.396 V/WindowManagerShell(  911): Transition requested: android.os.BinderProxy@4ddcfac TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.ultron.phone/.MainActivity } baseActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} topActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} origActivity=null realActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} numActivities=1 lastActiveTime=410818 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@2c00475} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{49bbc0a com.ultron.phone.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-30 03:59:33.397 D/WindowManagerShell(  911): onActivityRestartAttempt: ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity}
+12-30 03:59:33.570 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronupdate, command: state
+12-30 03:59:33.574 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronshare, command: take
+12-30 03:59:35.608 W/LastMileLogger(  550): Failed to read event trace: /sys/kernel/debug/tracing/instances/wifi/trace
+12-30 03:59:35.921 D/ActivityManager(  550): sync unfroze 4403 com.google.android.apps.messaging for 7
+12-30 03:59:36.024 D/ActivityManager(  550): freezing 6613 com.google.android.apps.docs
+12-30 03:59:36.588 D/ActivityManager(  550): sync unfroze 5237 com.google.android.settings.intelligence for 3
+12-30 03:59:37.573 V/WindowManagerShell(  911):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@352b19a, appThread = android.app.IApplicationThread$Stub$Proxy@36ebacb, debugName = LauncherToDream }}
+12-30 03:59:37.573 W/ziparchive(  550): Unable to open '/data/app/~~HFfuVIaIeA78V-p7ujkxww==/com.ultron.phone-Og2IdKZnhNRVEwKIPOgvkw==/base.dm': No such file or directory
+12-30 03:59:37.573 V/WindowManagerShell(  911):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@71192a8, appThread = android.app.IApplicationThread$Stub$Proxy@31ad1c1, debugName = QuickstepLaunchHome }}
+12-30 03:59:37.577 V/WindowManager(  550): Sent Transition #11 createdAt=12-30 03:59:33.392 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.ultron.phone/.MainActivity } baseActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} topActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} origActivity=null realActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} numActivities=1 lastActiveTime=410818 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{683652f Task{fd3b0 #8 type=standard A=10193:com.ultron.phone}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{20973c com.ultron.phone.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-30 03:59:37.577 V/WindowManager(  550):     info={id=11 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{683652f Task{fd3b0 #8 type=standard A=10193:com.ultron.phone}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=8)/@0xf4ab909 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{5be6258 Task{7c16a37 #9 type=standard A=10098:com.google.android.documentsui}}} m=TO_BACK f=NONE leash=Surface(name=Task=9)/@0x63c2535 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-30 03:59:37.581 W/system_server(  550): Long monitor contention with owner android.anim (574) at android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int)(ActivityTaskManagerService.java:1133) waiters=0 in void com.android.server.wm.WindowManagerService$H.handleMessage(android.os.Message) for 4.024s
+12-30 03:59:37.587 W/system_server(  550): Long monitor contention with owner android.anim (574) at android.content.res.Configuration com.android.server.wm.ActivityTaskManagerService.getGlobalConfigurationForPid(int)(ActivityTaskManagerService.java:1133) waiters=3 in void com.android.server.wm.TaskPersister$TaskWriteQueueItem.process() for 1.188s
+12-30 03:59:37.752 I/ImeTracker(  550): com.ultron.phone:68095953: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-30 03:59:37.753 I/ImeTracker(  550): com.ultron.phone:68095953: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-30 03:59:37.791 I/GoogleInputMethodService( 1668): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ultron.phone fieldId=0 fieldName=null extras=null}, false)
+12-30 03:59:37.840 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 03:59:41.531 D/ActivityManager(  550): freezing 1614 android.process.acore
+12-30 03:59:41.531 D/ActivityManager(  550): freezing 1148 com.android.settings
+12-30 03:59:43.671 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 03:59:43.673 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronpilot, command: lessons
+12-30 03:59:43.800 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 03:59:43.882 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemma
+12-30 03:59:47.620 D/ActivityManager(  550): freezing 6833 com.android.intentresolver
+12-30 03:59:53.093 D/ActivityManager(  550): freezing 5542 com.google.android.gms
+12-30 03:59:59.487 W/LastMileLogger(  550): Failed to open free_buffer pseudo-file: /sys/kernel/debug/tracing/instances/wifi/free_buffer: open failed: ENOENT (No such file or directory)
+12-30 04:00:00.034 D/ActivityManager(  550): sync unfroze 1148 com.android.settings for 3
+12-30 04:00:00.042 D/ActivityManager(  550): sync unfroze 3596 com.android.dynsystem:dynsystem for 10
+12-30 04:00:00.042 D/ActivityManager(  550): sync unfroze 3564 com.android.dynsystem for 10
+12-30 04:00:00.042 D/ActivityManager(  550): sync unfroze 2571 com.android.localtransport for 10
+12-30 04:00:00.044 D/ActivityManager(  550): sync unfroze 2001 com.android.keychain for 10
+12-30 04:00:00.070 W/LastMileLogger(  550): Failed to stop event tracing: /sys/kernel/debug/tracing/instances/wifi/tracing_on: open failed: ENOENT (No such file or directory)
+12-30 04:00:19.027 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 04:00:20.109 D/ActivityManager(  550): freezing 1148 com.android.settings
+12-30 04:00:20.110 D/ActivityManager(  550): freezing 3019 com.android.externalstorage
+12-30 04:00:20.110 D/ActivityManager(  550): freezing 3596 com.android.dynsystem:dynsystem
+12-30 04:00:20.111 D/ActivityManager(  550): freezing 3564 com.android.dynsystem
+12-30 04:00:20.111 D/ActivityManager(  550): freezing 2571 com.android.localtransport
+12-30 04:00:20.111 D/ActivityManager(  550): freezing 2001 com.android.keychain
+12-30 04:00:22.922 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 04:00:35.307 D/ActivityManager(  550): freezing 5237 com.google.android.settings.intelligence
+12-30 04:00:37.080 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 04:00:37.093 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronpilot, command: lessons
+12-30 04:00:37.253 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 04:00:37.376 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemma
+12-30 04:00:37.892 D/ActivityManager(  550): sync unfroze 3309 com.google.android.gms.unstable for 3
+12-30 04:00:37.893 D/ActivityManager(  550): sync unfroze 5721 com.google.android.gms.ui for 3
+12-30 04:00:40.678 D/ActivityManager(  550): sync unfroze 2797 com.google.android.dialer for 6
+12-30 04:00:40.734 D/ActivityManager(  550): sync unfroze 5542 com.google.android.gms for 3
+12-30 04:00:40.942 I/GmsDebugLogger( 5542): [73] 1801
+12-30 04:00:40.944 I/GmsDebugLogger( 5542): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-30 04:00:40.946 I/GmsDebugLogger( 5542): [83] 1 [vision.ocr]
+12-30 04:00:47.929 D/ActivityManager(  550): freezing 3309 com.google.android.gms.unstable
+12-30 04:00:47.929 D/ActivityManager(  550): freezing 5721 com.google.android.gms.ui
+12-30 04:00:50.813 D/ActivityManager(  550): freezing 4403 com.google.android.apps.messaging
+12-30 04:00:50.941 D/ActivityManager(  550): freezing 2797 com.google.android.dialer
+12-30 04:00:58.015 D/ActivityManager(  550): freezing 5542 com.google.android.gms
+12-30 04:01:11.997 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 04:01:21.155 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 04:01:30.592 W/ActivityTaskManager(  550): callingPackage for (uid=2000, pid=7002) has no WPC
+12-30 04:01:30.597 I/ActivityTaskManager(  550): START u0 {act=android.intent.action.SEND typ=text/plain flg=0x10000000 cmp=com.ultron.phone/.MainActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=3
+12-30 04:01:30.602 D/WindowManagerShell(  911): onActivityRestartAttempt: ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity}
+12-30 04:01:30.657 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronupdate, command: state
+12-30 04:01:30.659 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronshare, command: take
+12-30 04:01:30.661 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 04:01:36.610 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 04:01:36.612 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronpilot, command: lessons
+12-30 04:01:36.618 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 04:01:36.624 I/om.ultron.phone( 4712): Waiting for a blocking GC NativeAlloc
+12-30 04:01:36.653 I/om.ultron.phone( 4712): WaitForGcToComplete blocked NativeAlloc on NativeAlloc for 29.478ms
+12-30 04:01:36.655 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemma
+12-30 04:01:40.701 D/ActivityManager(  550): freezing 6566 com.google.android.documentsui
+12-30 04:01:40.702 D/ActivityManager(  550): freezing 1967 com.google.process.gservices
+12-30 04:01:46.203 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 04:01:47.717 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 04:01:57.939 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 04:01:57.940 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronpilot, command: lessons
+12-30 04:01:57.990 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 04:01:57.997 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemma
+12-30 04:02:11.528 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 04:02:12.660 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 04:02:27.328 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: stop
+12-30 04:02:27.331 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronpilot, command: lessons
+12-30 04:02:27.538 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-30 04:02:27.562 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronbrain, command: gemma
+12-30 04:02:38.729 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 04:02:41.484 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
+12-30 04:02:43.155 V/Tauri/Plugin( 4712): Tauri plugin: pluginId: ultronvoice, command: speak
