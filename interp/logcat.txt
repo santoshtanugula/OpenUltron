@@ -1,0 +1,621 @@
+12-31 15:24:26.662 I/AiAiEcho( 1791): AppFetcherImpl onPackageChanged com.ultron.phone.
+12-31 15:24:26.694 I/AiAiEcho( 1791): AppIndexer Package:[com.ultron.phone] UserProfile:[0] Enabled:[true].
+12-31 15:24:26.694 I/AiAiEcho( 1791): AppFetcherImplV2 updateApps package:[com.ultron.phone], userId:[0], reason:[package is updated.].
+12-31 15:24:26.844 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:24:26.844 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:24:27.039 I/FontLog ( 1519): Package com.ultron.phone has no metadata [CONTEXT service_id=132 ]
+12-31 15:24:27.085 I/ModuleSetMgr( 1589): Download of container feature multipackage_debug is disabled.
+12-31 15:24:27.085 I/ModuleSetMgr( 1589): Download of container feature permissions_debug is disabled.
+12-31 15:24:27.087 I/ModuleSetMgr( 1589): Download of container feature semanticlocation_debug is disabled.
+12-31 15:24:27.437 I/ModuleSetMgr( 1589): Download of container feature multipackage_debug is disabled.
+12-31 15:24:27.437 I/ModuleSetMgr( 1589): Download of container feature permissions_debug is disabled.
+12-31 15:24:27.437 I/ModuleSetMgr( 1589): Download of container feature semanticlocation_debug is disabled.
+12-31 15:24:27.722 I/GmsDebugLogger( 1589): [53] +vision.ocr:-1
+12-31 15:24:27.813 I/GmsDebugLogger( 1589): [101] +mlkit.ocr.common:1
+12-31 15:24:28.858 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:24:28.871 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:24:29.374 D/ActivityManager(  548): freezing 1251 com.android.bluetooth
+12-31 15:24:29.522 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:24:29.534 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:24:30.412 I/ModuleSetMgr( 1589): Download of container feature multipackage_debug is disabled.
+12-31 15:24:30.412 I/ModuleSetMgr( 1589): Download of container feature permissions_debug is disabled.
+12-31 15:24:30.412 I/ModuleSetMgr( 1589): Download of container feature semanticlocation_debug is disabled.
+12-31 15:24:30.597 I/ModuleSetMgr( 1589): Download of container feature multipackage_debug is disabled.
+12-31 15:24:30.598 I/ModuleSetMgr( 1589): Download of container feature permissions_debug is disabled.
+12-31 15:24:30.598 I/ModuleSetMgr( 1589): Download of container feature semanticlocation_debug is disabled.
+12-31 15:24:30.939 W/AllowlistedPackageIdentifiers( 4260): Is debuggable: false
+12-31 15:24:31.249 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:31.338 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:31.353 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:31.359 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:24:31.360 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:24:33.637 D/ActivityManager(  548): sync unfroze 3337 com.google.android.tts for 3
+12-31 15:24:33.641 I/ActivityManager(  548): Start proc 4821:com.google.android.googlequicksearchbox/u0a132 for broadcast {com.google.android.googlequicksearchbox/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+12-31 15:24:33.687 E/equicksearchbox( 4821): Not starting debugger since process cannot load the jdwp agent.
+12-31 15:24:33.948 I/ActivityManager(  548): Flag disabled. Ignoring finishAttachApplication from uid: 10132. pid: 4821
+12-31 15:24:34.078 W/ActivityManager(  548): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-31 15:24:34.111 W/ActivityManager(  548): Unable to start service Intent { cmp=com.google.android.apps.tachyon/.clientapi.ClientApiService } U=0: not found
+12-31 15:24:35.048 D/ActivityManager(  548): freezing 3379 com.google.android.documentsui
+12-31 15:24:35.836 I/ActivityManager(  548): Background started FGS: Allowed [callingPackage: com.google.android.googlequicksearchbox; callingUid: 10132; uidState: BTOP; uidBFSL: [BFSL]; intent: Intent { cmp=com.google.android.googlequicksearchbox/com.google.android.libraries.mdi.download.foreground.sting.ForegroundDownloadService (has extras) }; code:ACTIVITY_STARTER; tempAllowListReason:<null>; targetSdkVersion:31; callerTargetSdkVersion:31; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-31 15:24:36.432 D/ActivityManager(  548): freezing 3499 com.android.traceur
+12-31 15:24:36.747 D/ActivityManager(  548): freezing 3542 com.google.android.onetimeinitializer
+12-31 15:24:37.204 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:24:37.204 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:24:37.489 D/ActivityManager(  548): freezing 4420 com.android.emergency
+12-31 15:24:37.519 D/ActivityManager(  548): freezing 4464 com.google.android.healthconnect.controller
+12-31 15:24:37.519 D/ActivityManager(  548): freezing 4462 com.google.android.marvin.talkback
+12-31 15:24:37.927 I/cr_CronetUrlRequestContext( 4437): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@ac44612
+12-31 15:24:38.728 I/BlockstoreStorage( 1589): Clearing Blockstore Data for package com.ultron.phone [CONTEXT service_id=258 ]
+12-31 15:24:38.874 D/ActivityManager(  548): freezing 3622 com.android.camera2
+12-31 15:24:39.023 I/ActivityManager(  548): Start proc 4956:com.google.android.apps.messaging:rcs/u0a131 for service {com.google.android.apps.messaging/com.google.android.ims.service.JibeService}
+12-31 15:24:39.056 E/s.messaging:rcs( 4956): Not starting debugger since process cannot load the jdwp agent.
+12-31 15:24:39.359 I/ActivityManager(  548): Flag disabled. Ignoring finishAttachApplication from uid: 10131. pid: 4956
+12-31 15:24:39.369 D/ActivityManager(  548): freezing 2751 com.android.imsserviceentitlement
+12-31 15:24:39.684 D/ActivityManager(  548): freezing 1364 com.google.android.cellbroadcastreceiver
+12-31 15:24:40.153 E/BugleRcsEngine( 4956): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@8a6c51
+12-31 15:24:40.153 E/BugleRcsEngine( 4956): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+12-31 15:24:40.156 E/ActivityThread( 4956): Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@8a6c51 that was originally registered here. Are you missing a call to unregisterReceiver()?
+12-31 15:24:40.156 E/ActivityThread( 4956): android.app.IntentReceiverLeaked: Service com.google.android.ims.service.JibeService has leaked IntentReceiver com.google.android.ims.receiver.sip.DebugOptionsReceiver@8a6c51 that was originally registered here. Are you missing a call to unregisterReceiver()?
+12-31 15:24:40.156 E/ActivityThread( 4956): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.a(PG:2)
+12-31 15:24:40.184 D/ActivityManager(  548): freezing 2388 com.android.providers.calendar
+12-31 15:24:40.970 E/BugleRcsEngine( 4956): [2] JibeService.onDestroy: JibeService: onDestroy() unregister factory exception: java.lang.IllegalArgumentException: Receiver not registered: com.google.android.ims.receiver.sip.DebugOptionsReceiver@8a6c51
+12-31 15:24:40.970 E/BugleRcsEngine( 4956): 	at com.google.android.ims.receiver.sip.DebugOptionsReceiver.b(PG:1)
+12-31 15:24:41.110 W/ActivityManager(  548): Unable to start service Intent { act=com.google.android.play.core.splitinstall.BIND_SPLIT_INSTALL_SERVICE pkg=com.android.vending } U=0: not found
+12-31 15:24:41.401 D/ActivityManager(  548): freezing 3734 com.android.dynsystem:dynsystem
+12-31 15:24:41.401 D/ActivityManager(  548): freezing 3673 com.android.dynsystem
+12-31 15:24:41.403 D/ActivityManager(  548): freezing 2549 com.android.localtransport
+12-31 15:24:41.404 D/ActivityManager(  548): freezing 2039 com.android.keychain
+12-31 15:24:41.822 D/ActivityManager(  548): sync unfroze 1702 com.google.android.ext.services for 6
+12-31 15:24:42.236 I/ActivityManager(  548): Background started FGS: Allowed [callingPackage: com.google.android.inputmethod.latin; callingUid: 10149; uidState: IMPB; uidBFSL: n/a; intent: Intent { cmp=com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService }; code:CURRENT_INPUT_METHOD; tempAllowListReason:<null>; targetSdkVersion:33; callerTargetSdkVersion:33; startForegroundCount:0; bindFromPackage:null: isBindService:false]
+12-31 15:24:42.243 W/ActivityManager(  548): Foreground service started from background can not have location/camera/microphone access: service com.google.android.inputmethod.latin/com.google.android.apps.inputmethod.libs.dataservice.superpacks.SuperpacksForegroundTaskService
+12-31 15:24:42.466 I/ActivityManager(  548): Start proc 5073:com.google.android.webview/u0a133 for broadcast {com.google.android.webview/com.google.android.libraries.phenotype.client.stable.PhenotypeUpdateBackgroundBroadcastReceiver}
+12-31 15:24:42.480 E/android.webview( 5073): Not starting debugger since process cannot load the jdwp agent.
+12-31 15:24:42.567 I/ActivityManager(  548): Flag disabled. Ignoring finishAttachApplication from uid: 10133. pid: 5073
+12-31 15:24:43.350 D/ActivityManager(  548): freezing 3977 com.google.android.projection.gearhead:shared
+12-31 15:24:43.614 W/ActivityManager(  548): Unable to start service Intent { act=android.settings.hats.START_SERVICE pkg=com.google.android.settings.intelligence (has extras) } U=0: not found
+12-31 15:24:43.618 D/ActivityManager(  548): freezing 2883 com.android.chrome
+12-31 15:24:43.618 D/ActivityManager(  548): freezing 1924 com.google.android.youtube
+12-31 15:24:43.654 I/AppsFilter(  548): interaction: PackageSetting{b63a886 com.ultron.phone/10193} -> PackageSetting{46bc547 com.google.android.settings.intelligence/10118} BLOCKED
+12-31 15:24:43.670 E/ActivityManager(  548): Unable to freeze binder for 4260: -11
+12-31 15:24:43.675 I/ActivityManager(  548): Killing 4260:com.google.android.settings.intelligence/u0a118 (adj 0): change com.google.android.settings.intelligence
+12-31 15:24:43.682 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.PruneDatabaseJobService in 1000ms for connection
+12-31 15:24:43.683 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.ComputeNewInferencesJobService in 10999ms for connection
+12-31 15:24:43.683 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.settings.intelligence/.modules.routines.impl.RoutinesJobIntentService in 20999ms for connection
+12-31 15:24:43.785 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:43.890 E/VoiceInputHelper( 1145): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-31 15:24:43.890 E/VoiceInputHelper( 1145): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-31 15:24:43.892 E/VoiceInputHelper( 1145): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-31 15:24:43.892 E/VoiceInputHelper( 1145): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-31 15:24:43.892 V/OnDeviceRecognitionPreferenceController( 1145): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-31 15:24:43.919 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:43.935 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:43.948 V/ActivityManager(  548): Got obituary of 4260:com.google.android.settings.intelligence
+12-31 15:24:43.981 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:44.012 D/ActivityManager(  548): freezing 4455 com.google.android.gms.ui
+12-31 15:24:44.096 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:44.101 E/VoiceInputHelper( 1145): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-31 15:24:44.101 E/VoiceInputHelper( 1145): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-31 15:24:44.102 D/PrefCtrlListHelper( 1145): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-31 15:24:44.111 E/VoiceInputHelper( 1145): 	at com.android.settings.language.VoiceInputHelper.parseRecognitionServiceXmlMetadata(VoiceInputHelper.java:189)
+12-31 15:24:44.111 E/VoiceInputHelper( 1145): 	at com.android.settings.language.VoiceInputHelper.validRecognitionServices(VoiceInputHelper.java:150)
+12-31 15:24:44.111 V/OnDeviceRecognitionPreferenceController( 1145): Recognition service not in the same package as the default on-device recognizer: com.google.android.tts/com.google.android.apps.speech.tts.googletts.service.GoogleTTSRecognitionService.
+12-31 15:24:44.136 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:44.142 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:44.242 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:44.308 D/ActivityManager(  548): sync unfroze 4462 com.google.android.marvin.talkback for 3
+12-31 15:24:44.364 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:44.624 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:44.702 I/ActivityManager(  548): Start proc 5114:com.google.android.settings.intelligence/u0a118 for service {com.google.android.settings.intelligence/com.google.android.settings.intelligence.modules.routines.impl.PruneDatabaseJobService}
+12-31 15:24:44.777 E/gs.intelligence( 5114): Not starting debugger since process cannot load the jdwp agent.
+12-31 15:24:44.782 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:44.892 D/PrefCtrlListHelper( 1145): Could not find Context-only controller for pref: com.google.android.settings.applications.specialaccess.DebuggingDataPreferenceController
+12-31 15:24:44.995 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:45.022 W/libc    ( 1145): Access denied finding property "ro.vendor.aware_available"
+12-31 15:24:45.041 D/ActivityManager(  548): sync unfroze 3977 com.google.android.projection.gearhead:shared for 3
+12-31 15:24:45.115 E/AppOps  (  548): 	at com.android.server.wm.ActivityTaskManagerService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:1076)
+12-31 15:24:45.115 E/AppOps  (  548): 	at com.android.server.wm.ActivityTaskManagerService$LocalService.hasSystemAlertWindowPermission(ActivityTaskManagerService.java:7006)
+12-31 15:24:45.115 E/AppOps  (  548): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13404)
+12-31 15:24:45.115 E/AppOps  (  548): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13368)
+12-31 15:24:45.116 E/AppOps  (  548): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13404)
+12-31 15:24:45.116 E/AppOps  (  548): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13368)
+12-31 15:24:45.116 E/AppOps  (  548): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13404)
+12-31 15:24:45.116 E/AppOps  (  548): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13368)
+12-31 15:24:45.116 E/AppOps  (  548): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13404)
+12-31 15:24:45.116 E/AppOps  (  548): 	at com.android.server.am.ActivityManagerService.bindServiceInstance(ActivityManagerService.java:13368)
+12-31 15:24:45.133 I/ActivityManager(  548): Flag disabled. Ignoring finishAttachApplication from uid: 10118. pid: 5114
+12-31 15:24:45.865 V/SettingsSearchProvider( 1145): com.android.settings.development.WirelessDebuggingFragment$2@2c7d239 tried to add an empty non-indexable key
+12-31 15:24:46.007 D/ActivityManager(  548): sync unfroze 2883 com.android.chrome for 3
+12-31 15:24:46.355 D/ActivityManager(  548): freezing 2999 com.google.android.apps.wallpaper
+12-31 15:24:47.037 D/ActivityManager(  548): sync unfroze 1924 com.google.android.youtube for 3
+12-31 15:24:47.041 D/ActivityManager(  548): freezing 3666 com.google.android.rkpdapp
+12-31 15:24:49.092 D/ActivityManager(  548): sync unfroze 3666 com.google.android.rkpdapp for 6
+12-31 15:24:49.366 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:24:49.366 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:24:50.558 I/init    (    0): processing action (persist.device_config.lmkd_native.thrashing_limit_critical=*) from (/system/etc/init/lmkd.rc:44)
+12-31 15:24:50.562 I/init    (    0): processing action (lmkd.reinit=1) from (/system/etc/init/lmkd.rc:10)
+12-31 15:24:50.567 I/init    (    0): starting service 'exec 23 (/system/bin/lmkd --reinit)'...
+12-31 15:24:50.571 I/init    (    0): ... started service 'exec 23 (/system/bin/lmkd --reinit)' has pid 5281
+12-31 15:24:50.368 I/lowmemorykiller(  152): lmkd data connection established
+12-31 15:24:50.404 I/lowmemorykiller(  152): Using psi monitors for memory pressure detection
+12-31 15:24:50.404 I/lowmemorykiller(  152): Properties reinitilized
+12-31 15:24:50.404 I/lowmemorykiller( 5281): lmkd updated properties successfully
+12-31 15:24:50.404 I/lowmemorykiller(  152): lmkd data connection dropped
+12-31 15:24:50.404 I/lowmemorykiller(  152): closing lmkd data connection
+12-31 15:24:50.620 I/init    (    0): Service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5281) exited with status 0 oneshot service took 0.049000 seconds in background
+12-31 15:24:50.623 I/init    (    0): Sending signal 9 to service 'exec 23 (/system/bin/lmkd --reinit)' (pid 5281) process group...
+12-31 15:24:50.918 D/AugmentedAutofillService( 1791): handleOnConnected(): debug=true, verbose=false
+12-31 15:24:51.905 I/ModuleSetMgr( 1589): Download of container feature multipackage_debug is disabled.
+12-31 15:24:51.905 I/ModuleSetMgr( 1589): Download of container feature permissions_debug is disabled.
+12-31 15:24:51.906 I/ModuleSetMgr( 1589): Download of container feature semanticlocation_debug is disabled.
+12-31 15:24:52.072 I/GmsDebugLogger( 1589): [46] container:2318189190800
+12-31 15:24:52.096 I/ActivityManager(  548): Process com.google.android.gms.persistent (pid 1519) has died: fg  BTOP
+12-31 15:24:52.101 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.fused.FusedLocationService in 1000ms for connection
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureMatchingService in 11000ms for start-requested
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiService in 21000ms for connection
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentBoundBrokerService in 31000ms for connection
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.common.stats.GmsCoreStatsService in 41000ms for start-requested
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/com.google.android.contextmanager.service.ContextManagerService in 50999ms for start-requested
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.nearby.exposurenotification.service.ExposureNotificationInternalService in 60999ms for start-requested
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.geotimezone.GeoTimeZoneService in 70999ms for connection
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentDirectBootAwareApiService in 80999ms for connection
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.GoogleLocationService in 90999ms for start-requested
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.gcm.GcmService in 100999ms for start-requested
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.location.persistent.LocationPersistentService in 110999ms for start-requested
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.lockbox.service.LockboxBrokerService in 120999ms for connection
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.network.NetworkLocationService in 130999ms for connection
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.nearby.messages.service.NearbyMessagesService in 140999ms for start-requested
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.nearby.sharing.ReceiveSurfaceService in 150999ms for start-requested
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.server.HardwareArProviderService in 160999ms for connection
+12-31 15:24:52.102 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.auth.setup.devicesignals.LockScreenService in 170999ms for start-requested
+12-31 15:24:52.103 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.gcm.nts.SchedulerService in 180999ms for start-requested
+12-31 15:24:52.103 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentApiServiceNoInstantApps in 190999ms for connection
+12-31 15:24:52.103 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.chimera.PersistentIntentOperationService in 200999ms for start-requested
+12-31 15:24:52.103 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/com.google.android.location.internal.GoogleLocationManagerService in 210999ms for start-requested
+12-31 15:24:52.103 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.location.geocode.GeocodeService in 220999ms for connection
+12-31 15:24:52.103 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.thunderbird.EmergencyPersistentService in 230999ms for start-requested
+12-31 15:24:52.103 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.clearcut.debug.ClearcutDebugDumpService in 240998ms for start-requested
+12-31 15:24:52.103 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.deviceconnection.service.DeviceConnectionWatcherService in 250998ms for start-requested
+12-31 15:24:52.112 I/ActivityManager(  548): Start proc 5318:com.google.android.gms.persistent/u0a124 for service {com.google.android.gms/com.google.android.gms.chimera.PersistentBoundBrokerService}
+12-31 15:24:52.327 W/binder_debug(    0): 8 callbacks suppressed
+12-31 15:24:52.117 I/ActivityManager(  548): Process com.google.android.gms (pid 1589) has died: fg  BTOP
+12-31 15:24:52.118 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 260983ms for start-requested
+12-31 15:24:52.118 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 270983ms for connection
+12-31 15:24:52.118 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.icing.service.IndexWorkerService in 280983ms for start-requested
+12-31 15:24:52.119 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 290983ms for connection
+12-31 15:24:52.119 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 300983ms for connection
+12-31 15:24:52.119 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 310982ms for start-requested
+12-31 15:24:52.144 E/.gms.persistent( 5318): Not starting debugger since process cannot load the jdwp agent.
+12-31 15:24:52.157 W/ActivityManager(  548): Rescheduling restart of crashed service com.google.android.gms/.chimera.container.ExternalFileApkService in 962ms for other
+12-31 15:24:52.157 W/ActivityManager(  548): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsBoundBrokerService in 10962ms for other
+12-31 15:24:52.157 W/ActivityManager(  548): Rescheduling restart of crashed service com.google.android.gms/.icing.service.IndexWorkerService in 20962ms for other
+12-31 15:24:52.157 W/ActivityManager(  548): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsApiService in 30962ms for other
+12-31 15:24:52.157 W/ActivityManager(  548): Rescheduling restart of crashed service com.google.android.gms/.icing.service.AppIndexingService in 40962ms for other
+12-31 15:24:52.157 W/ActivityManager(  548): Rescheduling restart of crashed service com.google.android.gms/.chimera.GmsIntentOperationService in 50962ms for other
+12-31 15:24:52.229 I/ActivityManager(  548): Flag disabled. Ignoring finishAttachApplication from uid: 10124. pid: 5318
+12-31 15:24:52.596 D/ActivityManager(  548): sync unfroze 4455 com.google.android.gms.ui for 6
+12-31 15:24:52.603 D/ActivityManager(  548): freezing 5073 com.google.android.webview
+12-31 15:24:52.631 I/ActivityManager(  548): Process com.google.android.gms.ui (pid 4455) has died: fg  SVC 
+12-31 15:24:52.632 W/ActivityManager(  548): Scheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 60487ms for start-requested
+12-31 15:24:52.690 I/ActivityManager(  548): Start proc 5412:com.google.android.gms/u0a124 for service {com.google.android.gms/com.google.android.gms.nearby.sharing.SharingTileService}
+12-31 15:24:52.716 E/gle.android.gms( 5412): Not starting debugger since process cannot load the jdwp agent.
+12-31 15:24:52.726 W/ActivityManager(  548): Rescheduling restart of crashed service com.google.android.gms/.chimera.UiIntentOperationService in 905ms for other
+12-31 15:24:52.917 I/ActivityManager(  548): Flag disabled. Ignoring finishAttachApplication from uid: 10124. pid: 5412
+12-31 15:24:53.096 W/ActivityManager(  548): Unable to start service Intent { act=com.google.android.gms.home.service.START pkg=com.google.android.gms } U=0: not found
+12-31 15:24:53.096 W/ActivityManager(  548): Unbind failed: could not find connection for android.os.BinderProxy@d9e8028
+12-31 15:24:53.493 W/libc    ( 5412): Access denied finding property "ro.hardware.chipname"
+12-31 15:24:53.668 I/ActivityManager(  548): Start proc 5548:com.google.android.gms.ui/u0a124 for service {com.google.android.gms/com.google.android.gms.chimera.UiIntentOperationService}
+12-31 15:24:53.712 E/.android.gms.ui( 5548): Not starting debugger since process cannot load the jdwp agent.
+12-31 15:24:53.766 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:24:53.772 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-31 15:24:54.004 I/ActivityManager(  548): Flag disabled. Ignoring finishAttachApplication from uid: 10124. pid: 5548
+12-31 15:24:54.264 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:24:54.264 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:24:54.540 I/GmsDebugLogger( 5412): [46] container:2318189190800
+12-31 15:24:54.544 I/GmsDebugLogger( 5412): [83] 1 [maps_core, mlkit.barcode.ui, mlkit.ocr.common, tflite_dynamite, vision.ocr]
+12-31 15:24:54.587 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:24:54.588 I/GmsDebugLogger( 5412): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-31 15:24:54.591 I/GmsDebugLogger( 5412): [83] 1 [tflite_dynamite]
+12-31 15:24:54.657 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:24:54.658 I/GmsDebugLogger( 5412): [30] [MapsCoreDynamite.integ:231112103100800]
+12-31 15:24:54.660 I/GmsDebugLogger( 5412): [83] 1 [maps_core]
+12-31 15:24:54.689 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:24:54.690 I/GmsDebugLogger( 5412): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-31 15:24:54.693 I/GmsDebugLogger( 5412): [83] 1 [mlkit.barcode.ui]
+12-31 15:24:54.731 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:24:54.732 I/GmsDebugLogger( 5412): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-31 15:24:54.734 I/GmsDebugLogger( 5412): [83] 1 [tflite_dynamite]
+12-31 15:24:54.776 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:24:54.779 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:24:54.783 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:24:54.847 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:24:54.848 I/GmsDebugLogger( 5412): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-31 15:24:54.851 I/GmsDebugLogger( 5412): [83] 1 [tflite_dynamite]
+12-31 15:24:54.882 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:24:54.887 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:24:54.891 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:24:55.944 D/ActivityManager(  548): freezing 5114 com.google.android.settings.intelligence
+12-31 15:24:55.972 D/ActivityManager(  548): freezing 4462 com.google.android.marvin.talkback
+12-31 15:24:56.284 D/ActivityManager(  548): freezing 3977 com.google.android.projection.gearhead:shared
+12-31 15:24:56.299 D/ActivityManager(  548): freezing 2883 com.android.chrome
+12-31 15:24:56.299 D/ActivityManager(  548): freezing 2163 com.google.android.partnersetup
+12-31 15:24:59.184 D/ActivityManager(  548): freezing 3337 com.google.android.tts
+12-31 15:24:59.510 D/ActivityManager(  548): freezing 4821 com.google.android.googlequicksearchbox
+12-31 15:24:59.545 D/ActivityManager(  548): freezing 1910 com.google.android.apps.youtube.music
+12-31 15:24:59.546 D/ActivityManager(  548): freezing 1924 com.google.android.youtube
+12-31 15:25:00.185 D/ActivityManager(  548): freezing 4021 com.google.android.gm
+12-31 15:25:01.699 D/ActivityManager(  548): sync unfroze 1910 com.google.android.apps.youtube.music for 6
+12-31 15:25:02.056 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:02.057 I/GmsDebugLogger( 5412): [30] [MapsCoreDynamite.integ:231112103100800]
+12-31 15:25:02.061 I/GmsDebugLogger( 5412): [83] 1 [maps_core]
+12-31 15:25:02.102 D/ActivityManager(  548): sync unfroze 5114 com.google.android.settings.intelligence for 3
+12-31 15:25:02.138 W/libc    ( 5412): Access denied finding property "ro.hardware.chipname"
+12-31 15:25:02.432 I/PeopleInitIntentOp( 5412): Not initializing debuggability [CONTEXT service_id=5 ]
+12-31 15:25:02.484 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:02.487 I/GmsDebugLogger( 5412): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-31 15:25:02.489 I/GmsDebugLogger( 5412): [83] 1 [mlkit.barcode.ui]
+12-31 15:25:02.554 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:25:02.554 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:25:02.767 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:02.774 I/GmsDebugLogger( 5412): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-31 15:25:02.777 I/GmsDebugLogger( 5412): [83] 1 [tflite_dynamite]
+12-31 15:25:02.844 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:02.845 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:25:02.849 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:25:03.156 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:25:03.156 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:25:11.836 D/ActivityManager(  548): freezing 1910 com.google.android.apps.youtube.music
+12-31 15:25:12.123 D/ActivityManager(  548): freezing 5114 com.google.android.settings.intelligence
+12-31 15:25:12.768 D/ActivityManager(  548): freezing 3666 com.google.android.rkpdapp
+12-31 15:25:13.745 D/ActivityManager(  548): sync unfroze 3337 com.google.android.tts for 3
+12-31 15:25:13.748 D/ActivityManager(  548): sync unfroze 1910 com.google.android.apps.youtube.music for 3
+12-31 15:25:13.956 D/ActivityManager(  548): sync unfroze 5114 com.google.android.settings.intelligence for 3
+12-31 15:25:14.080 D/ActivityManager(  548): sync unfroze 4821 com.google.android.googlequicksearchbox for 3
+12-31 15:25:14.384 D/ActivityManager(  548): sync unfroze 4021 com.google.android.gm for 3
+12-31 15:25:14.515 D/ActivityManager(  548): sync unfroze 4462 com.google.android.marvin.talkback for 3
+12-31 15:25:14.577 D/ActivityManager(  548): sync unfroze 3977 com.google.android.projection.gearhead:shared for 3
+12-31 15:25:14.599 D/ActivityManager(  548): sync unfroze 1924 com.google.android.youtube for 3
+12-31 15:25:14.601 D/ActivityManager(  548): sync unfroze 2883 com.android.chrome for 6
+12-31 15:25:15.707 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:15.710 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:25:15.732 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:25:18.164 D/ActivityManager(  548): freezing 1145 com.android.settings
+12-31 15:25:18.193 W/PhenotypeConfigurationU( 5318): Update for unknown DeviceConfig package com.google.android.gms.chimera_debug [CONTEXT service_id=204 ]
+12-31 15:25:18.193 W/PhenotypeConfigurationU( 5318): bwix: No package exists for config package: com.google.android.gms.chimera_debug
+12-31 15:25:18.367 D/ActivityManager(  548): freezing 3192 com.google.android.gms.unstable
+12-31 15:25:19.249 D/ActivityManager(  548): sync unfroze 2999 com.google.android.apps.wallpaper for 3
+12-31 15:25:20.808 D/ActivityManager(  548): freezing 5548 com.google.android.gms.ui
+12-31 15:25:21.084 W/ActivityManager(  548): Unable to start service Intent { act=com.google.android.gms.drive.ApiService.RESET_AFTER_BOOT flg=0x4 cmp=com.google.android.gms/.drive.api.ApiService (has extras) } U=0: not found
+12-31 15:25:22.883 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:22.885 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:25:22.889 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:25:24.179 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:24.180 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:25:24.185 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:25:24.813 D/ActivityManager(  548): freezing 2883 com.android.chrome
+12-31 15:25:26.705 W/ActivityTaskManager(  548): callingPackage for (uid=2000, pid=5899) has no WPC
+12-31 15:25:26.714 V/WindowManagerShell(  918): Transition requested: android.os.BinderProxy@3d25620 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.ultron.phone/.MainActivity } baseActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} topActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} origActivity=null realActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} numActivities=1 lastActiveTime=132160 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@38c9bd9} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{d30a99e com.ultron.phone.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-31 15:25:26.714 I/ActivityTaskManager(  548): START u0 {flg=0x10000000 cmp=com.ultron.phone/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-31 15:25:26.725 I/ActivityManager(  548): Start proc 5902:com.ultron.phone/u0a193 for next-top-activity {com.ultron.phone/com.ultron.phone.MainActivity}
+12-31 15:25:26.738 D/CoreBackPreview(  548): Window{8f4fdf8 u0 Splash Screen com.ultron.phone}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c7801a4, mPriority=0, mIsAnimationCallback=false}
+12-31 15:25:26.743 V/WindowManager(  548): Sent Transition #6 createdAt=12-31 15:25:26.709 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.ultron.phone/.MainActivity } baseActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} topActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} origActivity=null realActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} numActivities=1 lastActiveTime=132160 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{625c0d3 Task{fbc9912 #8 type=standard A=10193:com.ultron.phone}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{5059410 com.ultron.phone.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-31 15:25:26.743 V/WindowManager(  548):     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{625c0d3 Task{fbc9912 #8 type=standard A=10193:com.ultron.phone}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x870db0d sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{add1b09 Task{59e3859 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xb8785c6 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-31 15:25:26.744 V/WindowManagerShell(  918):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f33e80d, appThread = android.app.IApplicationThread$Stub$Proxy@dbf3c2, debugName = LauncherToDream }}
+12-31 15:25:26.744 V/WindowManagerShell(  918):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@bf815d3, appThread = android.app.IApplicationThread$Stub$Proxy@379c510, debugName = QuickstepLaunchHome }}
+12-31 15:25:26.762 I/om.ultron.phone( 5902): Late-enabling -Xcheck:jni
+12-31 15:25:26.777 I/om.ultron.phone( 5902): Using CollectorTypeCC GC.
+12-31 15:25:26.777 W/om.ultron.phone( 5902): Unexpected CPU variant for x86: x86_64.
+12-31 15:25:26.777 W/om.ultron.phone( 5902): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+12-31 15:25:26.818 W/ziparchive( 5902): Unable to open '/data/app/~~-hMPxXqrRYwEZa_o4fp8ww==/com.ultron.phone-ZekqFtQstnGg726ai6YMHA==/base.dm': No such file or directory
+12-31 15:25:26.818 W/ziparchive( 5902): Unable to open '/data/app/~~-hMPxXqrRYwEZa_o4fp8ww==/com.ultron.phone-ZekqFtQstnGg726ai6YMHA==/base.dm': No such file or directory
+12-31 15:25:26.987 D/nativeloader( 5902): Configuring clns-6 for other apk /data/app/~~-hMPxXqrRYwEZa_o4fp8ww==/com.ultron.phone-ZekqFtQstnGg726ai6YMHA==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~-hMPxXqrRYwEZa_o4fp8ww==/com.ultron.phone-ZekqFtQstnGg726ai6YMHA==/lib/x86_64:/data/app/~~-hMPxXqrRYwEZa_o4fp8ww==/com.ultron.phone-ZekqFtQstnGg726ai6YMHA==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.ultron.phone
+12-31 15:25:26.994 V/GraphicsEnvironment( 5902): ANGLE GameManagerService for com.ultron.phone: false
+12-31 15:25:26.994 V/GraphicsEnvironment( 5902): com.ultron.phone is not listed in per-application setting
+12-31 15:25:27.007 I/ActivityManager(  548): Flag disabled. Ignoring finishAttachApplication from uid: 10193. pid: 5902
+12-31 15:25:27.136 W/om.ultron.phone( 5902): Accessing hidden method Landroid/view/ViewGroup;->makeOptionalFitsSystemWindows()V (unsupported, reflection, allowed)
+12-31 15:25:27.157 D/CoreBackPreview(  548): Window{9af1434 u0 com.ultron.phone/com.ultron.phone.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@7a0a3, mPriority=0, mIsAnimationCallback=false}
+12-31 15:25:27.280 W/ziparchive(  548): Unable to open '/data/app/~~-hMPxXqrRYwEZa_o4fp8ww==/com.ultron.phone-ZekqFtQstnGg726ai6YMHA==/base.dm': No such file or directory
+12-31 15:25:27.286 I/ActivityTaskManager(  548): Displayed com.ultron.phone/.MainActivity for user 0: +575ms
+12-31 15:25:27.294 D/CoreBackPreview(  548): Window{8f4fdf8 u0 Splash Screen com.ultron.phone EXITING}: Setting back callback null
+12-31 15:25:27.295 W/InputManager-JNI(  548): Input channel object '8f4fdf8 Splash Screen com.ultron.phone (client)' was disposed without first being removed with the input manager!
+12-31 15:25:27.329 I/ImeTracker(  548): com.ultron.phone:33ef8555: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-31 15:25:27.329 I/ImeTracker(  548): com.ultron.phone:33ef8555: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-31 15:25:27.338 I/GoogleInputMethodService( 1681): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ultron.phone fieldId=0 fieldName=null extras=null}, false)
+12-31 15:25:27.360 W/om.ultron.phone( 5902): Entry not found
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{50bc94 com.android.cts.priv.ctsshim/10190} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{a4d933d com.android.internal.display.cutout.emulation.corner/10022} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{4127732 com.android.internal.display.cutout.emulation.double/10048} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{eda2c83 com.google.android.onetimeinitializer/10125} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{cc70e00 com.google.android.ext.shared/10100} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{b052639 com.android.internal.systemui.navbar.gestural_wide_back/10004} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{becd47e com.android.virtualmachine.res/10179} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{4090ddf com.google.android.federatedcompute/10186} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{38f0a2c com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{308ecf5 com.android.carrierconfig.auto_generated_rro_vendor__/10075} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{d7dba8a com.android.systemui.emulation.pixel_3_xl/10031} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{e1aa8fb com.android.systemui.emulation.pixel_4_xl/10059} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{df89d18 com.android.systemui.emulation.pixel_fold/10006} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{b486371 com.android.simappdialog.auto_generated_rro_product__/10027} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{684f556 com.android.htmlviewer/10114} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{fe0d9d7 com.google.android.health.connect.backuprestore/10173} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{86672c4 com.android.systemui.auto_generated_rro_product__/10028} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{22ec5ad com.google.android.soundpicker/10137} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{ef310e2 com.google.android.marvin.talkbackoverlay/10079} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{d6f3c73 com.google.android.configupdater/10129} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{b9f730 com.android.internal.emulation.pixel_3a_xl/10041} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{79f0fa9 com.android.internal.emulation.pixel_6_pro/10035} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{b35592e com.android.internal.emulation.pixel_7_pro/10014} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{e772ccf com.android.internal.emulation.pixel_8_pro/10058} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{f7f565c com.android.internal.emulation.pixel_3a/10053} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{caffd65 com.android.internal.emulation.pixel_4a/10008} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{741da3a com.android.internal.emulation.pixel_6a/10020} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{a63c6eb com.android.internal.emulation.pixel_7a/10030} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{7d97c48 com.google.android.overlay.googlewebview/10049} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{3280ae1 com.google.android.hotspot2.osulogin/10182} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{6636006 com.android.simappdialog/10112} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{a35e6c7 com.android.internal.display.cutout.emulation.hole/10073} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{a2e14f4 com.android.internal.display.cutout.emulation.tall/10065} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{8b9741d com.android.internal.systemui.navbar.threebutton/10070} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{3c57692 com.android.systemui.auto_generated_rro_vendor__/10076} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{c202863 com.android.internal.systemui.navbar.twobutton/10034} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{5918c60 com.android.internal.systemui.navbar.gestural_extra_wide_back/10042} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{9fe3519 com.android.systemui.emulation.pixel_3/10012} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{fc069de com.android.systemui.emulation.pixel_4/10036} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{4e2e7bf com.android.systemui.emulation.pixel_5/10068} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{3f30e8c com.android.systemui.emulation.pixel_6/10074} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{93409d5 com.android.systemui.emulation.pixel_7/10069} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{5e545ea com.android.systemui.emulation.pixel_8/10067} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{ae840db com.android.nfc.auto_generated_rro_product__/10024} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{d088778 com.android.printspooler/10104} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{4b86e51 com.android.emergency.auto_generated_rro_product__/10043} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{7c9d6b6 com.google.android.connectivity.resources.goldfish.overlay/10077} BLOCKED
+12-31 15:25:27.369 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{7200fb7 com.android.dreams.basic/10102} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{bfaa324 com.google.android.networkstack.tethering.emulator/10019} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{9449e8d com.android.providers.settings.auto_generated_rro_product__/10003} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{894a842 com.google.android.as.oss/10121} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{79bf053 com.android.traceur.auto_generated_rro_product__/10033} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{3d0cd90 com.google.android.devicelockcontroller/10176} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{be99689 com.android.internal.emulation.pixel_3/10046} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{549068e com.android.internal.emulation.pixel_4/10060} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{feb3eaf com.android.internal.emulation.pixel_5/10009} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{e9d32bc com.android.internal.emulation.pixel_6/10037} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{7cc1245 com.android.internal.emulation.pixel_7/10064} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{5d2fd9a com.android.internal.emulation.pixel_8/10039} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{33716cb com.google.android.captiveportallogin/10113} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{368bea8 com.android.musicfx/10088} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{ba08dc1 com.google.android.modulemetadata/10146} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{2d35966 com.google.android.markup/10135} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{41e54a7 com.android.providers.settings.auto_generated_rro_vendor__/10081} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{edf1d54 com.google.android.rkpdapp/10180} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{2e744fd com.android.server.telecom.auto_generated_rro_product__/10029} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{c2ba5f2 com.google.android.overlay.googleconfig/10052} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{6519443 com.android.bips.auto_generated_rro_product__/10032} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{ababac0 com.google.android.apps.customization.pixel/10144} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{6e833f9 com.google.android.tag/10083} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{c4a2f3e com.google.android.overlay.permissioncontroller/10002} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{def319f com.google.android.partnersetup/10126} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{ff0c2ec com.google.android.apps.wallpaper.nexus/10141} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{36f16b5 com.google.android.nearby.halfsheet/10185} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{436014a com.android.theme.font.notoserifsource/10071} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{89f48bb com.google.android.safetycenter.resources/10170} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{f9d21d8 com.android.internal.display.cutout.emulation.waterfall/10040} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{b476931 com.android.internal.systemui.navbar.transparent/10026} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{c5ae816 com.google.android.connectivity.resources/10184} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{c6fb597 com.android.providers.contacts.auto_generated_rro_product__/10016} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{eae8384 com.google.android.feedback/10164} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{878676d com.google.android.printservice.recommendation/10110} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{6156fa2 com.android.systemui.emulation.pixel_3a_xl/10018} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{8701433 com.android.systemui.emulation.pixel_6_pro/10063} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{5253f0 com.android.systemui.emulation.pixel_7_pro/10054} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{4410d69 com.android.systemui.emulation.pixel_8_pro/10001} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{9fee3ee com.google.mainline.telemetry/10151} BLOCKED
+12-31 15:25:27.370 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{30dc08f com.android.carrierconfig.auto_generated_rro_product__/10072} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{b20bf1c com.android.providers.partnerbookmarks/10101} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{2d41725 com.android.wallpaper.livepicker/10090} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{ef950fa com.android.providers.telephony.auto_generated_rro_product__/10062} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{22fd6ab com.android.phone.auto_generated_rro_vendor__/10080} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{508b108 com.google.mainline.adservices/10136} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{ed400a1 com.android.imsserviceentitlement/10117} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{5fb82c6 com.google.android.healthconnect.controller/10172} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{9133287 com.android.internal.emulation.pixel_2_xl/10013} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{1fbd5b4 com.android.internal.emulation.pixel_3_xl/10056} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{8f05dd com.android.internal.emulation.pixel_4_xl/10044} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{69d0552 com.android.internal.emulation.pixel_fold/10017} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{7e67023 com.android.bookmarkprovider/10115} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{15a9920 com.google.android.overlay.pixelconfigcommon/10011} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{cfb22d9 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10050} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{862249e com.android.systemui.emulation.pixel_3a/10010} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{925eb7f com.android.systemui.emulation.pixel_4a/10000} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{620274c com.android.systemui.emulation.pixel_6a/10045} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{8721395 com.android.systemui.emulation.pixel_7a/10015} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{46bc547 com.google.android.settings.intelligence/10118} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{4c7ecaa com.google.android.uwb.resources/10178} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{40b3cc9 com.android.cts.ctsshim/10191} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{8b7c09b com.google.android.wifi.resources/10181} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{5ce6c38 com.google.android.wifi.dialog/10183} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{92d5411 com.google.android.apps.wallpaper/10161} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{e102976 com.google.android.odad/10122} BLOCKED
+12-31 15:25:27.371 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{c7cb77 com.android.settings.auto_generated_rro_product__/10025} BLOCKED
+12-31 15:25:27.372 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{a1a13e4 com.android.internal.systemui.navbar.gestural/10051} BLOCKED
+12-31 15:25:27.372 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{582204d com.android.bluetoothmidiservice/10107} BLOCKED
+12-31 15:25:27.372 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{6cd6702 com.android.storagemanager.auto_generated_rro_product__/10023} BLOCKED
+12-31 15:25:27.372 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{863a813 com.android.phone.auto_generated_rro_product__/10061} BLOCKED
+12-31 15:25:27.372 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{1568a50 android.auto_generated_rro_product__/10066} BLOCKED
+12-31 15:25:27.372 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{9dd7449 com.android.internal.systemui.navbar.gestural_narrow_back/10055} BLOCKED
+12-31 15:25:27.372 I/AppsFilter(  548): interaction: PackageSetting{861e8e7 com.ultron.phone/10193} -> PackageSetting{62ef14e android.auto_generated_rro_vendor__/10078} BLOCKED
+12-31 15:25:27.408 W/om.ultron.phone( 5902): Accessing hidden method Landroid/os/Trace;->isTagEnabled(J)Z (unsupported, reflection, allowed)
+12-31 15:25:27.408 W/om.ultron.phone( 5902): Accessing hidden method Landroid/os/Trace;->traceBegin(JLjava/lang/String;)V (unsupported, reflection, allowed)
+12-31 15:25:27.408 W/om.ultron.phone( 5902): Accessing hidden method Landroid/os/Trace;->traceEnd(J)V (unsupported, reflection, allowed)
+12-31 15:25:27.408 W/om.ultron.phone( 5902): Accessing hidden method Landroid/os/Trace;->asyncTraceBegin(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-31 15:25:27.408 W/om.ultron.phone( 5902): Accessing hidden method Landroid/os/Trace;->asyncTraceEnd(JLjava/lang/String;I)V (unsupported, reflection, allowed)
+12-31 15:25:27.419 I/ContentCaptureHelper( 1188): Setting logging level to DEBUG
+12-31 15:25:27.433 I/cr_VariationsUtils( 5902): Failed reading seed file "/data/user/0/com.ultron.phone/app_webview/variations_seed_new"
+12-31 15:25:27.433 I/cr_VariationsUtils( 5902): Failed reading seed file "/data/user/0/com.ultron.phone/app_webview/variations_seed"
+12-31 15:25:27.440 D/ActivityManager(  548): sync unfroze 3247 com.google.android.webview:webview_service for 6
+12-31 15:25:27.497 I/ActivityTaskManager(  548): Activity reported stop, but no longer stopping: ActivityRecord{e1dd378 u0 com.google.android.apps.nexuslauncher/.NexusLauncherActivity t7} STOPPED
+12-31 15:25:27.508 E/ocessService0:0( 5959): Not starting debugger since process cannot load the jdwp agent.
+12-31 15:25:27.516 W/ActivityManager(  548): Slow operation: 53ms so far, now at startProcess: returned from zygote!
+12-31 15:25:27.516 W/ActivityManager(  548): Slow operation: 53ms so far, now at startProcess: done updating battery stats
+12-31 15:25:27.516 W/ActivityManager(  548): Slow operation: 53ms so far, now at startProcess: building log message
+12-31 15:25:27.516 I/ActivityManager(  548): Start proc 5959:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {com.ultron.phone/org.chromium.content.app.SandboxedProcessService0:0}
+12-31 15:25:27.516 W/ActivityManager(  548): Slow operation: 54ms so far, now at startProcess: starting to update pids map
+12-31 15:25:27.517 W/ActivityManager(  548): Slow operation: 54ms so far, now at startProcess: done updating pids map
+12-31 15:25:27.544 W/chromium( 5902): [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-31 15:25:27.568 I/cr_WebViewApkApp( 5959): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-31 15:25:27.569 I/ActivityManager(  548): Flag disabled. Ignoring finishAttachApplication from uid: 99000. pid: 5959
+12-31 15:25:27.641 I/ActivityManager(  548): Start proc 5997:com.google.android.webview:webview_apk/u0a133 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-31 15:25:27.671 E/iew:webview_apk( 5997): Not starting debugger since process cannot load the jdwp agent.
+12-31 15:25:27.772 I/ActivityManager(  548): Flag disabled. Ignoring finishAttachApplication from uid: 10133. pid: 5997
+12-31 15:25:27.967 W/cr_AWNetworkFetcherTask( 5997): 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-567263637:48)
+12-31 15:25:28.133 E/chromium( 5959): [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-31 15:25:28.133 E/chromium( 5959): [ERROR:tile_manager.cc(835)] WARNING: tile memory limits exceeded, some content may not draw
+12-31 15:25:28.139 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:28.155 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: vaultget
+12-31 15:25:28.168 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronupdate, command: state
+12-31 15:25:29.278 D/ActivityManager(  548): freezing 2999 com.google.android.apps.wallpaper
+12-31 15:25:30.181 D/ActivityManager(  548): freezing 1910 com.google.android.apps.youtube.music
+12-31 15:25:31.019 D/ActivityManager(  548): freezing 4821 com.google.android.googlequicksearchbox
+12-31 15:25:31.069 D/ActivityManager(  548): freezing 4021 com.google.android.gm
+12-31 15:25:31.116 D/ActivityManager(  548): freezing 3977 com.google.android.projection.gearhead:shared
+12-31 15:25:31.116 D/ActivityManager(  548): freezing 4462 com.google.android.marvin.talkback
+12-31 15:25:31.400 D/ActivityManager(  548): freezing 1924 com.google.android.youtube
+12-31 15:25:31.723 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:32.138 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:32.854 D/ProfileInstaller( 5902): Installing profile for com.ultron.phone
+12-31 15:25:33.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:34.138 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:35.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:36.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:36.426 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:36.427 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:25:36.431 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:25:36.500 D/ActivityManager(  548): sync unfroze 3192 com.google.android.gms.unstable for 6
+12-31 15:25:36.640 D/ActivityManager(  548): sync unfroze 3666 com.google.android.rkpdapp for 6
+12-31 15:25:36.730 D/ActivityManager(  548): freezing 3886 com.google.android.configupdater
+12-31 15:25:36.998 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:25:36.998 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:25:37.138 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:38.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:38.607 D/ActivityManager(  548): freezing 5997 com.google.android.webview:webview_apk
+12-31 15:25:38.608 D/ActivityManager(  548): freezing 3247 com.google.android.webview:webview_service
+12-31 15:25:39.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:40.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:41.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:42.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:42.342 W/ProcessStats(  548): Tracking association SourceState{6dcc84 com.ultron.phone/10193 BTop #12162} whose proc state 2 is better than process ProcessState{4a4dd00 com.google.android.gms.persistent/10124 pkg=com.google.android.gms} proc state 4 (1015 skipped)
+12-31 15:25:43.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:44.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:45.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:45.881 D/ActivityManager(  548): freezing 2363 com.google.android.as.oss
+12-31 15:25:46.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:46.649 D/ActivityManager(  548): freezing 3666 com.google.android.rkpdapp
+12-31 15:25:47.139 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:48.139 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:49.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:50.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:51.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:52.049 D/ActivityManager(  548): freezing 3192 com.google.android.gms.unstable
+12-31 15:25:52.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:52.343 D/ActivityManager(  548): freezing 2477 com.google.android.contacts
+12-31 15:25:53.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:54.137 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:54.152 D/ActivityManager(  548): sync unfroze 3192 com.google.android.gms.unstable for 6
+12-31 15:25:54.260 D/ActivityManager(  548): sync unfroze 3666 com.google.android.rkpdapp for 6
+12-31 15:25:54.282 W/libc    ( 5412): Access denied finding property "ro.hardware.chipname"
+12-31 15:25:54.331 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:54.338 I/GmsDebugLogger( 5412): [30] [MapsCoreDynamite.integ:231112103100800]
+12-31 15:25:54.351 I/GmsDebugLogger( 5412): [83] 1 [maps_core]
+12-31 15:25:54.386 D/ActivityManager(  548): freezing 919 com.google.android.permissioncontroller
+12-31 15:25:54.592 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:54.594 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:25:54.601 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:25:54.688 I/PeopleInitIntentOp( 5412): Not initializing debuggability [CONTEXT service_id=5 ]
+12-31 15:25:54.853 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:54.854 I/GmsDebugLogger( 5412): [30] [VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitBarcodeUi.optional:231818100000]
+12-31 15:25:54.871 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:25:54.871 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:25:54.880 I/GmsDebugLogger( 5412): [83] 1 [mlkit.barcode.ui]
+12-31 15:25:54.963 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:55.101 D/ActivityManager(  548): sync unfroze 919 com.google.android.permissioncontroller for 6
+12-31 15:25:55.493 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:55.495 I/GmsDebugLogger( 5412): [30] [TfliteDynamiteDynamite.integ:264010405100800]
+12-31 15:25:55.533 I/GmsDebugLogger( 5412): [83] 1 [tflite_dynamite]
+12-31 15:25:55.719 D/ActivityManager(  548): sync unfroze 2477 com.google.android.contacts for 6
+12-31 15:25:55.771 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:55.777 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:25:55.781 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:25:56.604 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:25:56.609 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[VisionBarcode.optional:231818100800],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800],[MapsCoreDynamite.integ:231112103100800],[MlkitBarcodeUi.optional:231818100000]
+12-31 15:25:56.965 D/ActivityManager(  548): freezing 5114 com.google.android.settings.intelligence
+12-31 15:25:56.966 D/ActivityManager(  548): freezing 1713 com.google.android.apps.wellbeing
+12-31 15:25:58.239 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: voices
+12-31 15:25:58.503 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: vaultget
+12-31 15:25:58.507 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:25:58.514 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronupdate, command: state
+12-31 15:25:58.875 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: vaultset
+12-31 15:26:04.301 D/ActivityManager(  548): freezing 3666 com.google.android.rkpdapp
+12-31 15:26:05.564 D/ActivityManager(  548): freezing 3192 com.google.android.gms.unstable
+12-31 15:26:07.870 E/cr_CronetUrlRequestContext( 1921): 	at org.chromium.net.impl.r.run(PG:5)
+12-31 15:26:12.479 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: stop
+12-31 15:26:12.483 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: stop
+12-31 15:26:12.737 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: voices
+12-31 15:26:13.355 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:26:13.361 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:26:13.369 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:26:19.508 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: stop
+12-31 15:26:22.006 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:26:24.295 D/ActivityManager(  548): freezing 2477 com.google.android.contacts
+12-31 15:26:27.798 D/ActivityManager(  548): freezing 919 com.google.android.permissioncontroller
+12-31 15:26:38.247 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:26:38.253 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:26:38.259 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:26:47.027 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: speak
+12-31 15:26:48.250 D/ActivityManager(  548): freezing 4437 com.google.android.apps.messaging
+12-31 15:26:48.251 D/ActivityManager(  548): freezing 1609 android.process.acore
+12-31 15:26:53.579 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:26:55.122 D/ActivityManager(  548): sync unfroze 3192 com.google.android.gms.unstable for 6
+12-31 15:26:55.706 D/ActivityManager(  548): sync unfroze 3666 com.google.android.rkpdapp for 6
+12-31 15:26:55.791 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:26:55.791 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:26:55.859 W/libc    ( 3192): Access denied finding property "persist.adb.tls_server.enable"
+12-31 15:26:55.859 W/libc    ( 3192): Access denied finding property "service.adb.tls.port"
+12-31 15:27:00.345 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: speak
+12-31 15:27:05.765 D/ActivityManager(  548): freezing 3666 com.google.android.rkpdapp
+12-31 15:27:08.820 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:27:10.858 D/ActivityManager(  548): freezing 3192 com.google.android.gms.unstable
+12-31 15:27:12.939 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: speak
+12-31 15:27:17.592 D/ActivityManager(  548): sync unfroze 5548 com.google.android.gms.ui for 3
+12-31 15:27:27.598 D/ActivityManager(  548): freezing 5548 com.google.android.gms.ui
+12-31 15:27:31.032 D/ActivityManager(  548): freezing 1810 com.google.process.gservices
+12-31 15:27:34.478 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: stop
+12-31 15:27:36.837 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: voices
+12-31 15:27:39.151 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: stop
+12-31 15:27:41.635 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronbrain, command: gemmastatus
+12-31 15:27:48.443 I/GmsDebugLogger( 5412): [73] 1801
+12-31 15:27:48.448 I/GmsDebugLogger( 5412): [30] [VisionOcrDynamite.integ:231602402100000],[TfliteDynamiteDynamite.integ:264010405100800],[MlkitOcrCommon.optional:231818100800]
+12-31 15:27:48.454 I/GmsDebugLogger( 5412): [83] 1 [vision.ocr]
+12-31 15:27:48.849 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: speak
+12-31 15:28:14.447 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: stop
+12-31 15:28:15.509 I/ActivityTaskManager(  548): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.google.android.apps.nexuslauncher/.NexusLauncherActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=2
+12-31 15:28:15.542 I/ContentCaptureHelper( 1921): Setting logging level to DEBUG
+12-31 15:28:15.558 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: stop
+12-31 15:28:15.756 V/WindowManagerShell(  918):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@3f5f68e, appThread = android.app.IApplicationThread$Stub$Proxy@ad6eaf, debugName = LauncherToDream }}
+12-31 15:28:15.760 V/WindowManager(  548):     info={id=7 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{add1b09 Task{59e3859 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xb8785c6 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{625c0d3 Task{fbc9912 #8 type=standard A=10193:com.ultron.phone}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x870db0d sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{4ba27fc token=android.os.Binder@9b9c0ef})/@0xc8ea64b sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-31 15:28:15.760 V/WindowManagerShell(  918):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@beba2bc, appThread = android.app.IApplicationThread$Stub$Proxy@851c245, debugName = QuickstepLaunchHome }}
+12-31 15:28:15.761 D/RemoteTransitionHandler(  918): Found filterPair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@beba2bc, appThread = android.app.IApplicationThread$Stub$Proxy@851c245, debugName = QuickstepLaunchHome }}
+12-31 15:28:15.761 V/WindowManagerShell(  918):  Delegate animation for #7 to RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@beba2bc, appThread = android.app.IApplicationThread$Stub$Proxy@851c245, debugName = QuickstepLaunchHome }
+12-31 15:28:15.810 D/ActivityManager(  548): sync unfroze 1810 com.google.process.gservices for 7
+12-31 15:28:19.506 W/ActivityTaskManager(  548): callingPackage for (uid=2000, pid=6474) has no WPC
+12-31 15:28:19.511 I/ActivityTaskManager(  548): START u0 {flg=0x10000000 cmp=com.ultron.phone/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=2
+12-31 15:28:19.511 V/WindowManagerShell(  918): Transition requested: android.os.BinderProxy@5ec46cb TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.ultron.phone/.MainActivity } baseActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} topActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} origActivity=null realActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} numActivities=1 lastActiveTime=300935 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@f2e2ea8} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{6d13dc1 com.ultron.phone.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-31 15:28:19.511 D/WindowManagerShell(  918): onActivityRestartAttempt: ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity}
+12-31 15:28:19.531 V/WindowManager(  548): Sent Transition #8 createdAt=12-31 15:28:19.508 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.ultron.phone/.MainActivity } baseActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} topActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} origActivity=null realActivity=ComponentInfo{com.ultron.phone/com.ultron.phone.MainActivity} numActivities=1 lastActiveTime=300935 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{625c0d3 Task{fbc9912 #8 type=standard A=10193:com.ultron.phone}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{5059410 com.ultron.phone.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-31 15:28:19.531 V/WindowManager(  548):     info={id=8 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{625c0d3 Task{fbc9912 #8 type=standard A=10193:com.ultron.phone}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=8)/@0x870db0d sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{add1b09 Task{59e3859 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xb8785c6 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-31 15:28:19.532 V/WindowManagerShell(  918):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@3f5f68e, appThread = android.app.IApplicationThread$Stub$Proxy@ad6eaf, debugName = LauncherToDream }}
+12-31 15:28:19.532 V/WindowManagerShell(  918):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity}},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@beba2bc, appThread = android.app.IApplicationThread$Stub$Proxy@851c245, debugName = QuickstepLaunchHome }}
+12-31 15:28:19.577 W/ziparchive(  548): Unable to open '/data/app/~~-hMPxXqrRYwEZa_o4fp8ww==/com.ultron.phone-ZekqFtQstnGg726ai6YMHA==/base.dm': No such file or directory
+12-31 15:28:19.589 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronupdate, command: state
+12-31 15:28:19.609 I/ImeTracker(  548): com.ultron.phone:f641a481: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+12-31 15:28:19.609 I/ImeTracker(  548): com.ultron.phone:f641a481: onCancelled at PHASE_SERVER_SHOULD_HIDE
+12-31 15:28:19.610 I/GoogleInputMethodService( 1681): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.ultron.phone fieldId=0 fieldName=null extras=null}, false)
+12-31 15:28:22.961 V/Tauri/Plugin( 5902): Tauri plugin: pluginId: ultronvoice, command: stop
+12-31 15:28:25.564 D/ActivityManager(  548): freezing 2241 android.process.media
