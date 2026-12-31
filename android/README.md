@@ -83,6 +83,15 @@ until you say "bye" or tap **Hang up**.
 - "When will you call me?", "cancel my call at 7", "stop ringing me". It survives a restart and a new time zone.
 - New permissions: notifications, asked for the first time you want a call. Exact alarms, full screen and start after a restart are granted by Android without asking.
 
+## Notifications
+
+*"Read my notifications"*, *"Any messages from Ravi?"* and *"Reply to Ravi that I'm on my way"* work without an AI
+(`NoticePlugin.kt`, `frontend/src/lib/notices.ts`). Android asks you to allow it the first time you use it.
+
+- It looks only when you ask. Nothing is stored, and nothing is sent to an AI or a PC.
+- A reply goes out only after "yes" or a tap on **Send it**, through the message's own Reply button. The question expires after a minute, and saying anything else drops it.
+- Login codes are not read aloud. Bank and password apps are left out, as with Pilot.
+
 ## Without your PC
 
 The phone looks things up itself, with any AI, Gemma too: "weather in Pune", "what's in the news", "search for …",
