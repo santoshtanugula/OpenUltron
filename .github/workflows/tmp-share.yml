@@ -6,7 +6,7 @@ jobs:
     runs-on: ubuntu-latest
     continue-on-error: true
     timeout-minutes: 75
-    strategy: { fail-fast: false, matrix: { include: [ { name: share, res: share441b, api: 34, ref: a2cf02b2d224167660cb9723eb43fd520b859b3b } ] } }
+    strategy: { fail-fast: false, matrix: { include: [ { name: interp, res: interp5, q: quality, api: 34, ref: c7a9006747e769c46a45ca9b920bc7e44e72b926 } ] } }
     steps:
       - uses: actions/checkout@v7
         with: { path: t }
